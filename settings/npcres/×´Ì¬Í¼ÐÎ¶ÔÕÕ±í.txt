@@ -251,4 +251,4 @@ Status249	\spr\danhieukidfp\vongsang\vongsangdep3.spr	Foot	Loop	0	0	12	1	12	1	Vo
 Status250	\spr\danhieukidfp\vongsang\vongsangdep4.spr	Foot	Loop	0	0	12	1	12	1	Vong Sang Trung Sinh 
 Status251	\spr\danhieukidfp\vongsang\vongsangdep5.spr	Foot	Loop	0	0	12	1	12	1	Vong Sang Trung Sinh 
 Status252	\spr\danhieukidfp\vongsang\cs9.spr	Foot	Loop	0	0	12	1	12	1	Vong Sang Trung Sinh 
-Status253	\spr\danhhieu\vip-diamond.spr	Head	Loop	0	0	30	1	30	1	danh hieu dep
+Status253	\spr\skill\pham_vi_danh.spr	Body	Loop	0	1	1	1	1	1	§éc thuÉn
