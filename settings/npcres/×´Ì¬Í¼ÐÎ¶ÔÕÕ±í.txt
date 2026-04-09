@@ -243,7 +243,7 @@ Status241	\spr\vongsang\vongsang_8_20.spr	Foot	Loop	0	0	15	1	15	1	Vong Sang Vip
 Status242	\spr\vongsang\vongsang_9_15.spr	Foot	Loop	0	0	15	1	15	1	Vong Sang Vip 
 Status243	\spr\vongsang\jx35.spr	Head	Loop	0	0	20	1	20	1	Vong Sang Vip 
 Status244	\spr\vongsang\vangdanh.spr	Head	Loop	0	0	20	1	20	1	Vong Sang Vip 
-Status245	\spr\vongsang\vip10.spr	Head	Loop	0	0	20	1	20	1	Vong Sang Vip 
+Status245	\spr\DeVuong.spr	Head	Loop	0	0	8	1	8	1	Vong Sang Vip 
 Status246	\spr\danhieukidfp\vongsang\vip8.spr	Head	Loop	0	0	15	1	15	1	Vong Sang Vip 
 Status247	\spr\danhieukidfp\vongsang\vip9.spr	Head	Loop	0	0	15	1	15	1	Vong Sang Vip 
 Status248	\spr\danhieukidfp\vongsang\vip10.spr	Head	Loop	0	0	15	1	15	1	Vong Sang Vip 
@@ -251,4 +251,5 @@ Status249	\spr\danhieukidfp\vongsang\vongsangdep3.spr	Foot	Loop	0	0	12	1	12	1	Vo
 Status250	\spr\danhieukidfp\vongsang\vongsangdep4.spr	Foot	Loop	0	0	12	1	12	1	Vong Sang Trung Sinh 
 Status251	\spr\danhieukidfp\vongsang\vongsangdep5.spr	Foot	Loop	0	0	12	1	12	1	Vong Sang Trung Sinh 
 Status252	\spr\danhieukidfp\vongsang\cs9.spr	Foot	Loop	0	0	12	1	12	1	Vong Sang Trung Sinh 
-Status253	\spr\skill\pham_vi_danh.spr	Body	Loop	0	1	1	1	1	1	ßÈc thu…n
+Status38	\spr\skill\tui_y_te_than_long.spr	Foot	Loop	0	0	20	1	20	1	Vﬂng trﬂn V‚ L©m ßπi HÈi 1
+Status38	\spr\skill\∂Î·“\mag_em_07_◊Ìœ…Õ˚‘¬.spr	Foot	Loop	0	0	16	1	16	1	TÛy Ti™n V‰ng Nguy÷t

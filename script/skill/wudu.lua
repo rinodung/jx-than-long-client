@@ -101,12 +101,34 @@ SKILLS={
 		skill_attackradius={{{1,384},{20,448}}},
 		skill_cost_v={{{1,40},{20,40}}}
 	},
-	wuxing_gu={ --V« H×nh §éc	Vßng trßn  hç trî c«ng kÝch	69
+	wuxing_gu={ --V« H×nh §éc	Vßng trßn  hç trî c«ng kÝch	69		
 		fastwalkrun_p={{{1,-10},{25,-50},{26,-50}},{{1,18*2},{20,18*2}}},
 		poisondamage_v={
 			[1]={{1,5},{20,25}},
 			[2]={{1,20},{20,20}},
 			[3]={{1,25},{2,25}}
+		},
+		skill_attackradius={{{1,484},{20,548}}},
+		
+	},
+
+	wuxing_gu_buff={ --V« H×nh §éc	Vßng trßn  hç trî c«ng kÝch	69		
+		fastwalkrun_p={{{1,0},{20,0}},{{1,18},{20,18}}},
+		poisondamage_v={
+			[1]={{1,5},{20,25}},
+			[2]={{1,20},{20,20}},
+			[3]={{1,25},{2,25}}
+		},
+		skill_attackradius={{{1,484},{20,548}}},
+		
+	},
+
+	wuxing_gu_boss={ --V« H×nh §éc	Vßng trßn  hç trî c«ng kÝch	69
+		fastwalkrun_p={{{1,-10},{25,-50},{26,-50}},{{1,18*2},{20,18*2}}},
+		poisondamage_v={
+			[1]={{1,250},{20,250}},
+			[2]={{1,250},{20,250}},
+			[3]={{1,250},{2,250}}
 		},
 		skill_attackradius={{{1,484},{20,548}}},
 		
@@ -122,7 +144,7 @@ SKILLS={
 		skill_cost_v={{{1,10},{20,60}}}
 	},
 	wangu_shixin={ --V¹n §éc Thùc T©m	Chñ ®éng hç trî c«ng kÝch	73
-		poisontimereduce_p={{{1,-100},{20,-400}},{{1,18*45},{20,18*120}}},
+		poisontimereduce_p={{{1,-100},{20,-200}},{{1,18*45},{20,18*120}}},
 		skill_cost_v={{{1,40},{20,40}}}
 	},
 	tiangang_disha={ --Thiªn C­¬ng §Þa S¸t	C«ng kÝch néi c«ng 	71
@@ -390,7 +412,48 @@ SKILLS={
 		skill_cost_v={{{1,10},{20,60}}}
 	},
 	wudu120={ --HÊp Tinh YÓm	hç trî bÞ ®éng 	711 - Kü n¨ng 120 Ngò §éc
-		autoattackskill={{{1,719*256 + 1},{20,719*256 + 20},{21,719*256 + 21}},{{1,-1},{20,-1}},{{1,10*18*256 + 1},{15,10*18*256 + 12},{20,10*18*256 + 15},{21,10*18*256 + 15}}},
+		autoattackskill={
+			{{1,719*256 + 1},{20,719*256 + 20},{21,719*256 + 21}},
+			{{1,-1},{20,-1}},
+			{{1,10*18*256 + 1},{15,10*18*256 + 12},{20,10*18*256 + 15},{21,10*18*256 + 15}}
+		},
+		skill_desc=
+			function(level)
+				return "X¸c suÊt <color=orange>"..floor(Link(level,SKILLS.wudu120.autoattackskill[3]) - 10*18*256).."%<color> khiÕn cho ®èi th­¬ng bÞ ®éc s¸t\n"..
+				", ®ång thêi lµm gi¶m <color=orange>"..floor(Link(level,SKILLS.wudu120zuzhou.poison2decmana_p[1])).."%<color> néi lùc ®èi ph­¬ng"..
+				" trong <color=orange>"..floor(Link(level,SKILLS.wudu120zuzhou.poison2decmana_p[2]) / 18).." gi©y<color>\n"..
+				" <color=orange>"..floor((Link(level,SKILLS.wudu120.autoattackskill[3]) / (18*256))).." gi©y<color> sau míi cã thÓ thi triÓn tiÕp"
+			end,
+		skill_skillexp_v={{	
+			{1,2000000000},
+			{2,2000000000},
+			{3,2000000000},
+			{4,2000000000},
+			{5,2000000000},
+			{6,2000000000},
+			{7,2000000000},
+			{8,2000000000},
+			{9,2000000000},
+			{10,2000000000},
+			{11,2000000000},
+			{12,2000000000},
+			{13,2000000000},
+			{14,2000000000},
+			{15,2000000000},
+			{16,2000000000},
+			{17,2000000000},
+			{18,2000000000},
+			{19,2000000000},
+			{20,2000000000},
+		}},	
+	},
+
+	wudu120_new={ --HÊp Tinh YÓm	hç trî bÞ ®éng 	1972 - Kü n¨ng 120 Ngò §éc Míi 
+		autoattackskill={
+			{{1,719*256 + 1},{20,719*256 + 20},{21,719*256 + 21}},
+			{{1,-1},{20,-1}},
+			{{1,10*18*256 + 1},{15,10*18*256 + 12},{20,10*18*256 + 15},{21,10*18*256 + 15}}
+		},
 		skill_desc=
 			function(level)
 				return "X¸c suÊt <color=orange>"..floor(Link(level,SKILLS.wudu120.autoattackskill[3]) - 10*18*256).."%<color> khiÕn cho ®èi th­¬ng bÞ ®éc s¸t\n"..
@@ -422,7 +485,10 @@ SKILLS={
 		}},	
 	},
 	wudu120zuzhou={ --HÊp Tinh YÓm_QuyÕt Chó	Chó thuËt	719
-		poison2decmana_p={{{1,30},{15,80},{20,85},{21,85}},{{1,3*18},{15,5*18},{20,6*18},{21,6*18}}},
+		poison2decmana_p={
+			{{1,30},{15,80},{20,85},{21,85}},
+			{{1,3*18},{15,5*18},{20,6*18},{21,6*18}}
+		},
 	},
 }
 -----------------------------------------------
