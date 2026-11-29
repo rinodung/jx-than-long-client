@@ -1,0 +1,5 @@
+# Preserve exact legacy GBK/TCVN3 and binary client bytes across Windows checkouts
+* -text
+.gitignore text eol=lf
+.gitattributes text eol=lf
+README.md text eol=lf
