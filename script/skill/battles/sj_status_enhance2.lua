@@ -1,10 +1,14 @@
--- 增加血量、内力等状态量的技能级别公式
--- 状态量增加（数值）公式：逐级持续增加400点状态量（持续回复性）
+-------------------------------------------------------------------------
+-- FileName		:	sj_state_enhance.lua t╪g di chuy觧 (T鑞g Kim) 		493	 skills.txt
+-- Author		:	jxdocs.com
+-- CreateTime	:	2005-04-06 23:17:18
+-- Desc			:	jxser/server1/script/skill/battles/sj_state_enhance.lua
+-------------------------------------------------------------------------
 
 Include("\\script\\skill\\param2string.lua")
 
-DEFAULT_ENHANCE_TIME = 30*18;	-- 默认状态量提高状态维持时间（30秒），可根据具体使用需要在调用AddSkillState时指定时间
-VALUE_ENHANCE_PER_LEVEL = 100;	-- 一级技能对应的状态量持续增加
+DEFAULT_ENHANCE_TIME = 30*18;	
+VALUE_ENHANCE_PER_LEVEL = 100;	
 
 function GetSkillLevelData(levelname, data, level)
 		if (levelname == "lifereplenish_v") then
@@ -17,7 +21,6 @@ function GetSkillLevelData(levelname, data, level)
 	return strNull
 end
 
--- 状态量增加（数值）公式
 function GetStatusEnhance_V(level)
 	local enhance_value = VALUE_ENHANCE_PER_LEVEL * level;
 	return Param2String(enhance_value, DEFAULT_ENHANCE_TIME, 0);

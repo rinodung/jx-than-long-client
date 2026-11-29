@@ -33,4 +33,4 @@ function GetSkillLevelData(levelname, data, level)
     function Getskill_cost_v(level)
     result = 0
     return Param2String(result,0,0)
-end;
+    end;

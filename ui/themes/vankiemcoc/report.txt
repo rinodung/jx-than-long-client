@@ -1,0 +1,15 @@
+AT-v2.0 Isolated Theme Export Report
+====================================
+Theme Slug  : vankiemcoc
+Source      : F:\1.jx-linux-6.0-thanlong\vlthanlong-2026-agent\Full_VanKiemCoc_Pass123456
+Output Root : F:\1.jx-linux-6.0-thanlong\vlthanlong-2026-agent\AT-v2.0\Client.dev
+Slots       : ui3 (800x600), ui4 (1024x768)
+Total Files : 1823 (52.47 MB)
+  UI files  : {'ui3': 152, 'ui4': 152} + root=32
+  Assets    : shared=1483, per-resolution overrides=4
+Errors      : 0
+Elapsed     : 63.72s
+
+Launch CLI  :
+  game_y.exe --theme=vankiemcoc --res=800x600
+  game_y.exe --theme=vankiemcoc --res=1024x768

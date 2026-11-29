@@ -1,42 +1,41 @@
+-------------------------------------------------------------------------
+-- FileName		:	tianzi.lua
+-- Author		:	jxdocs.com
+-- CreateTime	:	2005-04-06 23:17:18
+-- Desc			:	jxser/server1/script/skill/special/tianzi.lua
+-------------------------------------------------------------------------
 TAB_SKILL = {
-	-- Ìì×Ó¼¼ÄÜ
+	-- Thiªn Tö
 	emperor =
 	{
-		allres_p 	= {5, -1, -1},		-- Ìá¸ßÈ«¿¹5%£¨ÎŞÏŞÊ±£©
-		allskill_v  = {1, -1, 0},		-- È«Ïµ¼¼ÄÜ£«1
+		allres_p 	= {5, -1, -1},		-- Kh¸ng tÊt c¶ 5%
+		allskill_v  = {1, -1, 0},		-- Céng kü n¨ng vèn cã + 1
 	},
-	-- »ÊµÛ£¨¹úÖ÷£©¼¼ÄÜ
+	-- Hoµng §Õ
 	king =
 	{
-		allskill_v = {1, -1, 0},		-- È«Ïµ¼¼ÄÜ£«1
+		allskill_v = {1, -1, 0},		-- Céng kü n¨ng vèn cã + 1
 	},
-	-- ´óØ©Ïà¼¼ÄÜ
+	-- Thõa T­íng
 	minister =
 	{
-		lifemax_p = {3, -1, -1},		-- ÑªÁ¿ÌáÉı3%
-		manamax_p = {3, -1, -1},		-- ÄÚÁ¦ÌáÉı3%
+		lifemax_p = {3, -1, -1},		-- Sinh lùc tèi ®a +3%
+		manamax_p = {3, -1, -1},		-- Néi lùc tèi ®a +%
 	},
-	-- ±øÂí´óÔªË§¼¼ÄÜ
+	--  Nguyªn So¸i
 	marshal =
 	{
-		physicsres_p = {20, -1, -1},	-- Ìá¸ßÆÕ·À20%
-		allskill_v	 = {1, -1, 0},		-- È«Ïµ¼¼ÄÜ£«1
+		physicsres_p = {20, -1, -1},	-- Phßng thñ vËt lı 20%
+		allskill_v	 = {1, -1, 0},		-- Céng kü n¨ng vèn cã + 1
 	},
-	-- ÏÈ·æ¹Ù¼¼ÄÜ
+	-- Tiªn PhongÙ
 	pioneer =
 	{
-		allskill_v	= {1, -1, 0},		-- È«Ïµ¼¼ÄÜ£«1
+		allskill_v	= {1, -1, 0},		-- Céng kü n¨ng vèn cã + 1
 	},
 }
 
------------------------------------------------------------
---º¯ÊıGetSkillLevelData(levelname, data, level)
---levelname£ºÄ§·¨ÊôĞÔÃû³Æ
---data£º¼¼ÄÜÃû³Æ
---level£º¼¼ÄÜµÈ¼¶
---return£ºµ±¼¼ÄÜÃû³ÆÎªdata£¬¼¼ÄÜµÈ¼¶Îªlevel
---			Ê±µÄÄ§·¨ÊôĞÔlevelnameËùĞèÇóµÄÈı¸ö²ÎÊıµÄ¾ßÌåÖµ
------------------------------------------------------------
+
 function GetSkillLevelData(levelname, data, level)
 	local skill = TAB_SKILL[data]
 	if (not skill) then

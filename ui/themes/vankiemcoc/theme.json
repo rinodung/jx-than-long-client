@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "format": "at-v2-isolated-theme",
+  "theme_slug": "vankiemcoc",
+  "source_client": "Full_VanKiemCoc_Pass123456",
+  "supported_slots": [
+    "ui3",
+    "ui4"
+  ],
+  "supported_resolutions": [
+    "800x600",
+    "1024x768"
+  ],
+  "launch_examples": [
+    "game_y.exe --theme=vankiemcoc --res=800x600",
+    "game_y.exe --theme=vankiemcoc --res=1024x768"
+  ],
+  "config_ini_snippet": "[Theme]\nName=vankiemcoc",
+  "counts": {
+    "total_files": 1823,
+    "ui_by_slot": {
+      "ui3": 152,
+      "ui4": 152
+    },
+    "ui_root": 32,
+    "shared_assets": 1483,
+    "resolution_override_assets": 4
+  },
+  "total_bytes": 55022339,
+  "pak_bundle": null,
+  "errors_count": 0,
+  "elapsed_sec": 63.72
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "format": "at-v2-isolated-theme",
+  "theme_slug": "xoyo",
+  "source_client": "jxcn",
+  "supported_slots": [
+    "ui3",
+    "ui4"
+  ],
+  "supported_resolutions": [
+    "800x600",
+    "1024x768"
+  ],
+  "launch_examples": [
+    "game_y.exe --theme=xoyo --res=800x600",
+    "game_y.exe --theme=xoyo --res=1024x768"
+  ],
+  "config_ini_snippet": "[Theme]\nName=xoyo",
+  "counts": {
+    "total_files": 2039,
+    "ui_by_slot": {
+      "ui3": 147,
+      "ui4": 147
+    },
+    "ui_root": 39,
+    "shared_assets": 1706,
+    "resolution_override_assets": 0
+  },
+  "total_bytes": 84353360,
+  "pak_bundle": null,
+  "errors_count": 0,
+  "elapsed_sec": 49.99
+}

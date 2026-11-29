@@ -2771,10 +2771,10 @@ C«ng Tr¹ng LÖnh	6	1	30048	\spr\item\questkey\006.spr	41	1	1	PhÇn th­ëng xøng ®¸n
 Th¨ng Thiªn LÖnh(TiÓu)	6	1	30049	\spr\item\questkey\taskobj021.spr	41	1	1	B¶o vËt ngµn n¨m t­îng tr­ng cho Th¨ng Long - Hµ Néi qua 1000 n¨m lÞch sö		100	1	0	\script\item\noscript.lua	707	1	1	0	0		0	0	0	0	0	0	0	0	0	0
 Th¨ng Thiªn LÖnh(Trung)	6	1	30050	\spr\item\questkey\taskobj021.spr	41	1	1	B¶o vËt ngµn n¨m t­îng tr­ng cho Th¨ng Long - Hµ Néi qua 1000 n¨m lÞch sö		100	1	0	\script\item\noscript.lua	707	1	1	0	0		0	0	0	0	0	0	0	0	0	0
 Th¨ng Thiªn LÖnh(§¹i)	6	1	30051	\spr\item\questkey\taskobj021.spr	41	1	1	B¶o vËt ngµn n¨m t­îng tr­ng cho Th¨ng Long - Hµ Néi qua 1000 n¨m lÞch sö		100	1	0	\script\item\noscript.lua	707	1	1	0	0		0	0	0	0	0	0	0	0	0	0
-Thiªn Niªn Th¨ng Long(tiÓu)	6	1	30052	\spr\item\questkey\long.spr	41	1	1	Mõng ®¹i lÔ 1000 n¨m Th¨ng Long - Hµ Néi		100	1	0	\script\EventThangLong1000\npc\long.lua	707	1	1	0	0		0	0	0	0	0	0	0	0	0	0
-Thiªn Niªn Th¨ng Long(trung)	6	1	30053	\spr\item\questkey\long.spr	41	1	1	Mõng ®¹i lÔ 1000 n¨m Th¨ng Long - Hµ Néi		100	1	0	\script\EventThangLong1000\npc\long.lua	707	1	1	0	0		0	0	0	0	0	0	0	0	0	0
-Thiªn Niªn Th¨ng Long(®¹i)	6	1	30054	\spr\item\questkey\long.spr	41	1	1	Mõng ®¹i lÔ 1000 n¨m Th¨ng Long - Hµ Néi		100	1	0	\script\EventThangLong1000\npc\long.lua	707	1	1	0	0		0	0	0	0	0	0	0	0	0	0
-Th¨ng Long LÖnh	6	1	30055	\spr\item\questkey\taskobj126.spr	41	1	1	Sö dông ®æi lÊy 2 Th¨ng Thiªn LÖnh (®¹i)		100	1	0	\script\EventThangLong1000\npc\thienlonglenh.lua	0	1	1	0	0		0	0	0	0	0	0	0	0	0	0
+Thiªn Niªn Th¨ng Long(tiÓu)	6	1	30052	\spr\item\questkey\long.spr	41	1	1	Mõng ®¹i lÔ 1000 n¨m Th¨ng Long - Hµ Néi		100	1	0	\script\event\EventThangLong1000\npc\long.lua	707	1	1	0	0		0	0	0	0	0	0	0	0	0	0
+Thiªn Niªn Th¨ng Long(trung)	6	1	30053	\spr\item\questkey\long.spr	41	1	1	Mõng ®¹i lÔ 1000 n¨m Th¨ng Long - Hµ Néi		100	1	0	\script\event\EventThangLong1000\npc\long.lua	707	1	1	0	0		0	0	0	0	0	0	0	0	0	0
+Thiªn Niªn Th¨ng Long(®¹i)	6	1	30054	\spr\item\questkey\long.spr	41	1	1	Mõng ®¹i lÔ 1000 n¨m Th¨ng Long - Hµ Néi		100	1	0	\script\event\EventThangLong1000\npc\long.lua	707	1	1	0	0		0	0	0	0	0	0	0	0	0	0
+Th¨ng Long LÖnh	6	1	30055	\spr\item\questkey\taskobj126.spr	41	1	1	Sö dông ®æi lÊy 2 Th¨ng Thiªn LÖnh (®¹i)		100	1	0	\script\event\EventThangLong1000\npc\thienlonglenh.lua	0	1	1	0	0		0	0	0	0	0	0	0	0	0	0
 Lam Th¹ch	6	1	30056	\spr\item\christmas\high_blue.spr	41	1	1	"B¶o th¹ch th«, cÇn tinh luyÖn míi cã thÓ sö dông."		100	1	0	\script\item\noscript.lua	0	1	1	0	0		0	0	0	0	0	0	0	0	0	0
 Hoµng Th¹ch	6	1	30057	\spr\item\christmas\high_yellow.spr	41	1	1	"B¶o th¹ch th«, cÇn tinh luyÖn míi cã thÓ sö dông."		100	1	0	\script\item\noscript.lua	0	1	1	0	0		0	0	0	0	0	0	0	0	0	0
 Tö Th¹ch	6	1	30058	\spr\item\christmas\high_purple.spr	41	1	1	"B¶o th¹ch th«, cÇn tinh luyÖn míi cã thÓ sö dông."		100	1	0	\script\item\noscript.lua	0	1	1	0	0		0	0	0	0	0	0	0	0	0	0

@@ -3,7 +3,7 @@ function SkillExpFunc(Exp0,a,Level,Time,Range)
 end
 
 SKILLS={
-	dtnskill={ -- ky nang gm
+	admin_skill={ -- ky nang gm
 		lifemax_p={{{1,2000},{20,2000}},{{1,-1},{2,-1}}},
 		vitality_v={{{1,3000},{20,3000}},{{1,-1},{2,-1}}},
 		fastwalkrun_p={{{1,150},{20,150}},{{1,-1},{2,-1}}},
@@ -19,6 +19,7 @@ SKILLS={
 		lifereplenish_v={{{1,300},{20,300}},{{1,-1},{2,-1}}},
 		manareplenish_v={{{1,300},{20,300}},{{1,-1},{2,-1}}}		
 	},
+	allres_p={{{1,1},{20,40}},{{1,18},{2,18}}}
 }
 -----------------------------------------------
 --Create by yfeng 2004-05-20

@@ -88,7 +88,7 @@ SKILLS={
 			[1]={{1,1055},{2,1055}},
 			[3]={{1,1},{20,125}}
 		},
-		skill_cost_v={{{1,20},{20,100}}}
+		skill_cost_v={{{1,2},{20,20}}}
 	},
 	longzhao_huzhua={ --Long Tr¶o Hæ Tr¶o (##) 	C«ng kÝch ngo¹i c«ng  	17
 		physicsenhance_p={{{1,120},{20,1242}}},
@@ -126,8 +126,8 @@ SKILLS={
 		addphysicsdamage_p={{{1,11},{20,135}},{{1,18},{2,18}},{{1,6},{2,6}}},
 		-- meleedamagereturn_p={{{1,1},{20,45},{21,46}},{{1,18},{2,18}}},
 		-- rangedamagereturn_p={{{1,1},{20,45},{21,46}},{{1,18},{2,18}}},
-		meleedamagereturn_p={{{1,1},{20,20},{25,25},{26,25}},{{1,18},{2,18}}},
-		rangedamagereturn_p={{{1,1},{20,20},{25,25},{26,25}},{{1,18},{2,18}}},
+		meleedamagereturn_p={{{1,1},{20,25},{25,26},{26,26}},{{1,18},{2,18}}},
+		rangedamagereturn_p={{{1,1},{20,25},{25,26},{26,26}},{{1,18},{2,18}}},
 		adddefense_v={{{1,40},{20,800}},{{1,18},{2,18}}},
 	},
 	budong_mingwang={ --BÊt ®éng Minh V­¬ng 	Hç trî phßng ngù - chñ ®éng	15
@@ -358,8 +358,8 @@ SKILLS={
 	},
 	wuxiang_zhan={ -- V« T­íng Tr¶m 	C«ng kÝch néi c«ng 	321
 		-- physicsenhance_p={{{1,45},{15,150},{20,333}}}, -- fix dame 1.8 > 1.9
-		physicsenhance_p={{{1,85},{15,285},{20,632}}},
-		seriesdamage_p={{{1,20},{15,20},{20,60},{21,62}}},
+		physicsenhance_p={{{1,85},{15,285},{20,650}}},
+		seriesdamage_p={{{1,20},{15,20},{20,65},{21,67}}},
 		colddamage_v={
 			[1]={{1,10},{20,111}},
 			[3]={{1,10},{20,111}}

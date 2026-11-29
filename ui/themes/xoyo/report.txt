@@ -1,0 +1,15 @@
+AT-v2.0 Isolated Theme Export Report
+====================================
+Theme Slug  : xoyo
+Source      : F:\1.SeasunSSGos\Game\jxcn
+Output Root : F:\1.jx-linux-6.0-thanlong\vlthanlong-2026-agent\AT-v2.0\Client.dev
+Slots       : ui3 (800x600), ui4 (1024x768)
+Total Files : 2039 (80.45 MB)
+  UI files  : {'ui3': 147, 'ui4': 147} + root=39
+  Assets    : shared=1706, per-resolution overrides=0
+Errors      : 0
+Elapsed     : 49.99s
+
+Launch CLI  :
+  game_y.exe --theme=xoyo --res=800x600
+  game_y.exe --theme=xoyo --res=1024x768

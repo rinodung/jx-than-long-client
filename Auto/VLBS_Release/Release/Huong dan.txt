@@ -1,0 +1,3 @@
+1. Chay run as admin file VLBS_Launcher.exe. Chon VBS 1.9 hoac 1.3
+2. Neu bi chuong trinh diet virus bao, vui long tao 1 thu muc moi, vd D:/Game/VLTK, sau do them thu muc nay vao mc "exclusion folder" trong chuong trinh diet virus de no khoi quet
+3. Bi loi font tieng viet, vui long click phai vao Vn.fon, chon install font

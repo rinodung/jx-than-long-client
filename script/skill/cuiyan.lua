@@ -86,7 +86,7 @@ SKILLS={--Thóy yªn
 		skill_cost_v={{{1,21},{20,40}}}
 	},
 	yuda_lihua={ --Vò §¶ Lª Hoa
-		physicsenhance_p={{{1,10},{20,140}}},
+		physicsenhance_p={{{1,10},{20,100}}},
 		seriesdamage_p={{{1,5},{20,30}}},
 		addskilldamage1={
 			[1]={{1,382},{2,382}},

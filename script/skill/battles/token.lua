@@ -1,13 +1,16 @@
---迭代函数，用于计算技能熟练度
---具体方法：
---根据1级熟练度，升级加速度，级数，重复伤害次数，范围，计算出相应等级熟练度
+-------------------------------------------------------------------------
+-- FileName		:	sj_status_max.lua t╪g di chuy觧 (T鑞g Kim) 		493	 skills.txt
+-- Author		:	jxdocs.com
+-- CreateTime	:	2005-04-06 23:17:18
+-- Desc			:	jxser/server1/script/skill/battles/sj_status_max.lua
+-------------------------------------------------------------------------
 -- SkillExp(i) = Exp1*a^(i-1)*time*range
 function SkillExpFunc(Exp0,a,Level,Time,Range)
 	return floor(Exp0*(a^(Level-1))*Time*Range/2)
 end
 
 SKILLS={
-	add_runspeed={ --梯云纵
+	add_runspeed={
 		fastwalkrun_p={{{1,30},{20,60}},{{1,18*180},{20,18*180}}},
 	},
 	add_attackspeed={
