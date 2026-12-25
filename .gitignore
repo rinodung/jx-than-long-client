@@ -4,3 +4,4 @@ data/*
 !data/VLTKUI_1024x768.pak
 !data/serverlist.pak
 !data/slistcache.pak
+.ic/
