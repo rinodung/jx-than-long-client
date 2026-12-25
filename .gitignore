@@ -1,6 +1,5 @@
 # Only skip heavy base data/ directory (~5.7 GB); keep small patch paks tracked
 data/*
-!data/vlthanlong_com.pak
 !data/VLTKUI_1024x768.pak
 !data/serverlist.pak
 !data/slistcache.pak
