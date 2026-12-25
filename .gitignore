@@ -5,3 +5,5 @@ data/*
 !data/serverlist.pak
 !data/slistcache.pak
 .ic/
+Logs/
+RewardNumberEffect.log
