@@ -1,0 +1,3237 @@
+[98271218] PAINT_ENTER enabled=1 x=46000 y=103233 height=130
+[98271218] LOAD ini=1
+[98271234] SPR_READY kind=0 glyph=0 width=24 frames=6
+[98271250] SPR_READY kind=0 glyph=1 width=24 frames=6
+[98271250] SPR_READY kind=0 glyph=2 width=24 frames=6
+[98271265] SPR_READY kind=0 glyph=3 width=24 frames=6
+[98271281] SPR_READY kind=0 glyph=4 width=24 frames=6
+[98271296] SPR_READY kind=0 glyph=5 width=24 frames=6
+[98271296] SPR_READY kind=0 glyph=6 width=24 frames=6
+[98271296] SPR_READY kind=0 glyph=7 width=24 frames=6
+[98271296] SPR_READY kind=0 glyph=8 width=24 frames=6
+[98271312] SPR_READY kind=0 glyph=9 width=24 frames=6
+[98271312] SPR_READY kind=0 glyph=10 width=24 frames=6
+[98271328] SPR_READY kind=0 glyph=11 width=83 frames=6
+[98271328] SPR_READY kind=1 glyph=0 width=24 frames=6
+[98271328] SPR_READY kind=1 glyph=1 width=24 frames=6
+[98271328] SPR_READY kind=1 glyph=2 width=24 frames=6
+[98271328] SPR_READY kind=1 glyph=3 width=24 frames=6
+[98271343] SPR_READY kind=1 glyph=4 width=24 frames=6
+[98271343] SPR_READY kind=1 glyph=5 width=24 frames=6
+[98271343] SPR_READY kind=1 glyph=6 width=24 frames=6
+[98271359] SPR_READY kind=1 glyph=7 width=24 frames=6
+[98271359] SPR_READY kind=1 glyph=8 width=24 frames=6
+[98271359] SPR_READY kind=1 glyph=9 width=24 frames=6
+[98271359] SPR_READY kind=1 glyph=10 width=24 frames=6
+[98271359] SPR_READY kind=1 glyph=11 width=30 frames=6
+[98271515] PAINT_ENTER enabled=1 x=46000 y=103233 height=130
+[98285718] WIRE kind=0 amount=1538 enabled=1
+[98285718] QUEUED kind=0 amount=1538 start=98285718
+[98285734] DRAW kind=0 amount=1538 x=45955 y=103229 height=92
+[98285765] DRAW kind=0 amount=1538 x=45955 y=103229 height=92
+[98285796] DRAW kind=0 amount=1538 x=45955 y=103229 height=92
+[98285828] DRAW kind=0 amount=1538 x=45955 y=103229 height=92
+[98285859] DRAW kind=0 amount=1538 x=45955 y=103229 height=92
+[98285890] DRAW kind=0 amount=1538 x=45955 y=103229 height=92
+[98285921] DRAW kind=0 amount=1538 x=45955 y=103229 height=92
+[98285968] DRAW kind=0 amount=1538 x=45955 y=103229 height=92
+[98295781] WIRE kind=0 amount=1537 enabled=1
+[98295781] QUEUED kind=0 amount=1537 start=98295781
+[98296046] WIRE kind=0 amount=969 enabled=1
+[98296046] QUEUED kind=0 amount=969 start=98296131
+[98296437] WIRE kind=0 amount=1538 enabled=1
+[98296437] QUEUED kind=0 amount=1538 start=98296481
+[114977953] PAINT_ENTER enabled=1 x=51002 y=103176 height=130
+[114977968] LOAD ini=1
+[114977968] SPR_READY kind=0 glyph=0 width=24 frames=6
+[114977984] SPR_READY kind=0 glyph=1 width=24 frames=6
+[114977984] SPR_READY kind=0 glyph=2 width=24 frames=6
+[114978000] SPR_READY kind=0 glyph=3 width=24 frames=6
+[114978000] SPR_READY kind=0 glyph=4 width=24 frames=6
+[114978000] SPR_READY kind=0 glyph=5 width=24 frames=6
+[114978000] SPR_READY kind=0 glyph=6 width=24 frames=6
+[114978015] SPR_READY kind=0 glyph=7 width=24 frames=6
+[114978015] SPR_READY kind=0 glyph=8 width=24 frames=6
+[114978031] SPR_READY kind=0 glyph=9 width=24 frames=6
+[114978031] SPR_READY kind=0 glyph=10 width=24 frames=6
+[114978031] SPR_READY kind=0 glyph=11 width=83 frames=6
+[114978031] SPR_READY kind=1 glyph=0 width=24 frames=6
+[114978031] SPR_READY kind=1 glyph=1 width=24 frames=6
+[114978046] SPR_READY kind=1 glyph=2 width=24 frames=6
+[114978046] SPR_READY kind=1 glyph=3 width=24 frames=6
+[114978046] SPR_READY kind=1 glyph=4 width=24 frames=6
+[114978046] SPR_READY kind=1 glyph=5 width=24 frames=6
+[114978046] SPR_READY kind=1 glyph=6 width=24 frames=6
+[114978062] SPR_READY kind=1 glyph=7 width=24 frames=6
+[114978062] SPR_READY kind=1 glyph=8 width=24 frames=6
+[114978062] SPR_READY kind=1 glyph=9 width=24 frames=6
+[114978062] SPR_READY kind=1 glyph=10 width=24 frames=6
+[114978078] SPR_READY kind=1 glyph=11 width=30 frames=6
+[114978171] PAINT_ENTER enabled=1 x=51002 y=103176 height=130
+[133101718] PAINT_ENTER enabled=1 x=44536 y=104516 height=130
+[133101734] LOAD ini=1
+[133101750] SPR_READY kind=0 glyph=0 width=24 frames=6
+[133101765] SPR_READY kind=0 glyph=1 width=24 frames=6
+[133101765] SPR_READY kind=0 glyph=2 width=24 frames=6
+[133101765] SPR_READY kind=0 glyph=3 width=24 frames=6
+[133101765] SPR_READY kind=0 glyph=4 width=24 frames=6
+[133101781] SPR_READY kind=0 glyph=5 width=24 frames=6
+[133101781] SPR_READY kind=0 glyph=6 width=24 frames=6
+[133101796] SPR_READY kind=0 glyph=7 width=24 frames=6
+[133101796] SPR_READY kind=0 glyph=8 width=24 frames=6
+[133101812] SPR_READY kind=0 glyph=9 width=24 frames=6
+[133101812] SPR_READY kind=0 glyph=10 width=24 frames=6
+[133101812] SPR_READY kind=0 glyph=11 width=83 frames=6
+[133101812] SPR_READY kind=1 glyph=0 width=24 frames=6
+[133101812] SPR_READY kind=1 glyph=1 width=24 frames=6
+[133101812] SPR_READY kind=1 glyph=2 width=24 frames=6
+[133101812] SPR_READY kind=1 glyph=3 width=24 frames=6
+[133101828] SPR_READY kind=1 glyph=4 width=24 frames=6
+[133101828] SPR_READY kind=1 glyph=5 width=24 frames=6
+[133101828] SPR_READY kind=1 glyph=6 width=24 frames=6
+[133101843] SPR_READY kind=1 glyph=7 width=24 frames=6
+[133101843] SPR_READY kind=1 glyph=8 width=24 frames=6
+[133101843] SPR_READY kind=1 glyph=9 width=24 frames=6
+[133101843] SPR_READY kind=1 glyph=10 width=24 frames=6
+[133101843] SPR_READY kind=1 glyph=11 width=30 frames=6
+[133102046] PAINT_ENTER enabled=1 x=44536 y=104516 height=130
+[135378078] PAINT_ENTER enabled=1 x=42780 y=106395 height=130
+[135378078] LOAD ini=1
+[135378078] SPR_READY kind=0 glyph=0 width=24 frames=6
+[135378093] SPR_READY kind=0 glyph=1 width=24 frames=6
+[135378093] SPR_READY kind=0 glyph=2 width=24 frames=6
+[135378093] SPR_READY kind=0 glyph=3 width=24 frames=6
+[135378093] SPR_READY kind=0 glyph=4 width=24 frames=6
+[135378093] SPR_READY kind=0 glyph=5 width=24 frames=6
+[135378093] SPR_READY kind=0 glyph=6 width=24 frames=6
+[135378093] SPR_READY kind=0 glyph=7 width=24 frames=6
+[135378093] SPR_READY kind=0 glyph=8 width=24 frames=6
+[135378093] SPR_READY kind=0 glyph=9 width=24 frames=6
+[135378093] SPR_READY kind=0 glyph=10 width=24 frames=6
+[135378093] SPR_READY kind=0 glyph=11 width=83 frames=6
+[135378093] SPR_READY kind=1 glyph=0 width=24 frames=6
+[135378093] SPR_READY kind=1 glyph=1 width=24 frames=6
+[135378093] SPR_READY kind=1 glyph=2 width=24 frames=6
+[135378093] SPR_READY kind=1 glyph=3 width=24 frames=6
+[135378093] SPR_READY kind=1 glyph=4 width=24 frames=6
+[135378093] SPR_READY kind=1 glyph=5 width=24 frames=6
+[135378093] SPR_READY kind=1 glyph=6 width=24 frames=6
+[135378093] SPR_READY kind=1 glyph=7 width=24 frames=6
+[135378093] SPR_READY kind=1 glyph=8 width=24 frames=6
+[135378093] SPR_READY kind=1 glyph=9 width=24 frames=6
+[135378093] SPR_READY kind=1 glyph=10 width=24 frames=6
+[135378093] SPR_READY kind=1 glyph=11 width=30 frames=6
+[135378109] PAINT_ENTER enabled=1 x=42780 y=106395 height=130
+[135496828] PAINT_ENTER enabled=1 x=42849 y=106592 height=130
+[135496828] LOAD ini=1
+[135496828] SPR_READY kind=0 glyph=0 width=24 frames=6
+[135496828] SPR_READY kind=0 glyph=1 width=24 frames=6
+[135496828] SPR_READY kind=0 glyph=2 width=24 frames=6
+[135496828] SPR_READY kind=0 glyph=3 width=24 frames=6
+[135496828] SPR_READY kind=0 glyph=4 width=24 frames=6
+[135496828] SPR_READY kind=0 glyph=5 width=24 frames=6
+[135496828] SPR_READY kind=0 glyph=6 width=24 frames=6
+[135496828] SPR_READY kind=0 glyph=7 width=24 frames=6
+[135496828] SPR_READY kind=0 glyph=8 width=24 frames=6
+[135496828] SPR_READY kind=0 glyph=9 width=24 frames=6
+[135496828] SPR_READY kind=0 glyph=10 width=24 frames=6
+[135496828] SPR_READY kind=0 glyph=11 width=83 frames=6
+[135496828] SPR_READY kind=1 glyph=0 width=24 frames=6
+[135496828] SPR_READY kind=1 glyph=1 width=24 frames=6
+[135496828] SPR_READY kind=1 glyph=2 width=24 frames=6
+[135496828] SPR_READY kind=1 glyph=3 width=24 frames=6
+[135496828] SPR_READY kind=1 glyph=4 width=24 frames=6
+[135496828] SPR_READY kind=1 glyph=5 width=24 frames=6
+[135496828] SPR_READY kind=1 glyph=6 width=24 frames=6
+[135496828] SPR_READY kind=1 glyph=7 width=24 frames=6
+[135496828] SPR_READY kind=1 glyph=8 width=24 frames=6
+[135496828] SPR_READY kind=1 glyph=9 width=24 frames=6
+[135496828] SPR_READY kind=1 glyph=10 width=24 frames=6
+[135496828] SPR_READY kind=1 glyph=11 width=30 frames=6
+[135496843] PAINT_ENTER enabled=1 x=42849 y=106592 height=130
+[135593812] PAINT_ENTER enabled=1 x=42816 y=106486 height=130
+[135593812] LOAD ini=1
+[135593812] SPR_READY kind=0 glyph=0 width=24 frames=6
+[135593812] SPR_READY kind=0 glyph=1 width=24 frames=6
+[135593812] SPR_READY kind=0 glyph=2 width=24 frames=6
+[135593812] SPR_READY kind=0 glyph=3 width=24 frames=6
+[135593812] SPR_READY kind=0 glyph=4 width=24 frames=6
+[135593812] SPR_READY kind=0 glyph=5 width=24 frames=6
+[135593812] SPR_READY kind=0 glyph=6 width=24 frames=6
+[135593812] SPR_READY kind=0 glyph=7 width=24 frames=6
+[135593812] SPR_READY kind=0 glyph=8 width=24 frames=6
+[135593812] SPR_READY kind=0 glyph=9 width=24 frames=6
+[135593812] SPR_READY kind=0 glyph=10 width=24 frames=6
+[135593812] SPR_READY kind=0 glyph=11 width=83 frames=6
+[135593812] SPR_READY kind=1 glyph=0 width=24 frames=6
+[135593812] SPR_READY kind=1 glyph=1 width=24 frames=6
+[135593812] SPR_READY kind=1 glyph=2 width=24 frames=6
+[135593812] SPR_READY kind=1 glyph=3 width=24 frames=6
+[135593812] SPR_READY kind=1 glyph=4 width=24 frames=6
+[135593812] SPR_READY kind=1 glyph=5 width=24 frames=6
+[135593812] SPR_READY kind=1 glyph=6 width=24 frames=6
+[135593812] SPR_READY kind=1 glyph=7 width=24 frames=6
+[135593812] SPR_READY kind=1 glyph=8 width=24 frames=6
+[135593812] SPR_READY kind=1 glyph=9 width=24 frames=6
+[135593812] SPR_READY kind=1 glyph=10 width=24 frames=6
+[135593812] SPR_READY kind=1 glyph=11 width=30 frames=6
+[135593828] PAINT_ENTER enabled=1 x=42816 y=106486 height=130
+[135987640] WIRE kind=0 amount=10829 enabled=1
+[135987640] QUEUED kind=0 amount=10829 start=135987640
+[135987656] DRAW kind=0 amount=10829 x=41216 y=104307 height=92
+[135987687] DRAW kind=0 amount=10829 x=41216 y=104307 height=92
+[135987718] DRAW kind=0 amount=10829 x=41216 y=104307 height=92
+[135987750] DRAW kind=0 amount=10829 x=41216 y=104307 height=92
+[135987781] DRAW kind=0 amount=10829 x=41216 y=104307 height=92
+[135987828] DRAW kind=0 amount=10829 x=41216 y=104307 height=92
+[135987859] DRAW kind=0 amount=10829 x=41216 y=104307 height=92
+[135987890] DRAW kind=0 amount=10829 x=41216 y=104307 height=92
+[135988093] WIRE kind=0 amount=10822 enabled=1
+[135988093] QUEUED kind=0 amount=10822 start=135988093
+[135988421] WIRE kind=0 amount=10822 enabled=1
+[135988421] QUEUED kind=0 amount=10822 start=135988443
+[135989765] WIRE kind=0 amount=10850 enabled=1
+[135989765] QUEUED kind=0 amount=10850 start=135989765
+[135991593] WIRE kind=0 amount=10836 enabled=1
+[135991593] QUEUED kind=0 amount=10836 start=135991593
+[135999140] WIRE kind=0 amount=10850 enabled=1
+[135999140] QUEUED kind=0 amount=10850 start=135999140
+[136002921] WIRE kind=0 amount=10773 enabled=1
+[136002921] QUEUED kind=0 amount=10773 start=136002921
+[136004093] WIRE kind=0 amount=10780 enabled=1
+[136004093] QUEUED kind=0 amount=10780 start=136004093
+[136004593] WIRE kind=0 amount=10850 enabled=1
+[136004593] QUEUED kind=0 amount=10850 start=136004593
+[136005421] WIRE kind=0 amount=10773 enabled=1
+[136005437] QUEUED kind=0 amount=10773 start=136005437
+[136005437] WIRE kind=0 amount=10773 enabled=1
+[136005437] QUEUED kind=0 amount=10773 start=136005787
+[136007984] WIRE kind=0 amount=10878 enabled=1
+[136007984] QUEUED kind=0 amount=10878 start=136007984
+[136009812] WIRE kind=0 amount=10864 enabled=1
+[136009812] QUEUED kind=0 amount=10864 start=136009812
+[136016421] WIRE kind=0 amount=10759 enabled=1
+[136016421] QUEUED kind=0 amount=10759 start=136016421
+[136023593] WIRE kind=0 amount=10780 enabled=1
+[136023593] QUEUED kind=0 amount=10780 start=136023593
+[136023859] WIRE kind=0 amount=10766 enabled=1
+[136023859] QUEUED kind=0 amount=10766 start=136023943
+[136023859] WIRE kind=0 amount=10780 enabled=1
+[136023859] QUEUED kind=0 amount=10780 start=136024293
+[136025140] WIRE kind=0 amount=10787 enabled=1
+[136025140] QUEUED kind=0 amount=10787 start=136025140
+[136025203] WIRE kind=0 amount=10766 enabled=1
+[136025203] QUEUED kind=0 amount=10766 start=136025490
+[136029203] WIRE kind=0 amount=10815 enabled=1
+[136029203] QUEUED kind=0 amount=10815 start=136029203
+[136029921] WIRE kind=0 amount=10759 enabled=1
+[136029921] QUEUED kind=0 amount=10759 start=136029921
+[136032375] WIRE kind=1 amount=161 enabled=1
+[136032375] QUEUED kind=1 amount=161 start=136032375
+[136035984] WIRE kind=0 amount=469 enabled=1
+[136035984] QUEUED kind=0 amount=469 start=136035984
+[136036984] WIRE kind=0 amount=10759 enabled=1
+[136036984] QUEUED kind=0 amount=10759 start=136036984
+[136061203] WIRE kind=0 amount=861 enabled=1
+[136061203] QUEUED kind=0 amount=861 start=136061203
+[136088937] WIRE kind=0 amount=10878 enabled=1
+[136088937] QUEUED kind=0 amount=10878 start=136088937
+[136090078] WIRE kind=0 amount=10927 enabled=1
+[136090078] QUEUED kind=0 amount=10927 start=136090078
+[136090140] WIRE kind=0 amount=10892 enabled=1
+[136090140] QUEUED kind=0 amount=10892 start=136090428
+[136090203] WIRE kind=0 amount=10878 enabled=1
+[136090203] QUEUED kind=0 amount=10878 start=136090778
+[136091421] WIRE kind=0 amount=10871 enabled=1
+[136091421] QUEUED kind=0 amount=10871 start=136091421
+[136096156] WIRE kind=0 amount=10892 enabled=1
+[136096156] QUEUED kind=0 amount=10892 start=136096156
+[136096156] WIRE kind=0 amount=10878 enabled=1
+[136096156] QUEUED kind=0 amount=10878 start=136096506
+[136099140] WIRE kind=0 amount=10920 enabled=1
+[136099140] QUEUED kind=0 amount=10920 start=136099140
+[136099140] WIRE kind=0 amount=10822 enabled=1
+[136099140] QUEUED kind=0 amount=10822 start=136099490
+[136099250] WIRE kind=0 amount=10948 enabled=1
+[136099250] QUEUED kind=0 amount=10948 start=136099840
+[136101250] WIRE kind=0 amount=10766 enabled=1
+[136101250] QUEUED kind=0 amount=10766 start=136101250
+[136106140] WIRE kind=0 amount=1855 enabled=1
+[136106140] QUEUED kind=0 amount=1855 start=136106140
+[136108484] WIRE kind=0 amount=10815 enabled=1
+[136108484] QUEUED kind=0 amount=10815 start=136108484
+[136109484] WIRE kind=0 amount=10766 enabled=1
+[136109484] QUEUED kind=0 amount=10766 start=136109484
+[136109656] WIRE kind=0 amount=10766 enabled=1
+[136109656] QUEUED kind=0 amount=10766 start=136109834
+[136111984] WIRE kind=0 amount=10773 enabled=1
+[136111984] QUEUED kind=0 amount=10773 start=136111984
+[136111984] WIRE kind=0 amount=10780 enabled=1
+[136111984] QUEUED kind=0 amount=10780 start=136112334
+[136113250] WIRE kind=0 amount=10780 enabled=1
+[136113250] QUEUED kind=0 amount=10780 start=136113250
+[136113703] WIRE kind=0 amount=10773 enabled=1
+[136113703] QUEUED kind=0 amount=10773 start=136113703
+[136114140] WIRE kind=0 amount=7469 enabled=1
+[136114140] QUEUED kind=0 amount=7469 start=136114140
+[136120203] WIRE kind=0 amount=10766 enabled=1
+[136120203] QUEUED kind=0 amount=10766 start=136120203
+[136120203] WIRE kind=0 amount=10766 enabled=1
+[136120203] QUEUED kind=0 amount=10766 start=136120553
+[136120812] WIRE kind=0 amount=10766 enabled=1
+[136120812] QUEUED kind=0 amount=10766 start=136120903
+[136122765] WIRE kind=0 amount=10780 enabled=1
+[136122765] QUEUED kind=0 amount=10780 start=136122765
+[136131484] WIRE kind=0 amount=10892 enabled=1
+[136131484] QUEUED kind=0 amount=10892 start=136131484
+[136132203] WIRE kind=0 amount=10815 enabled=1
+[136132203] QUEUED kind=0 amount=10815 start=136132203
+[136133031] WIRE kind=0 amount=10962 enabled=1
+[136133031] QUEUED kind=0 amount=10962 start=136133031
+[136133140] WIRE kind=0 amount=10829 enabled=1
+[136133140] QUEUED kind=0 amount=10829 start=136133381
+[136133812] WIRE kind=0 amount=10892 enabled=1
+[136133812] QUEUED kind=0 amount=10892 start=136133812
+[136134250] WIRE kind=0 amount=10780 enabled=1
+[136134250] QUEUED kind=0 amount=10780 start=136134250
+[136135359] WIRE kind=0 amount=10402 enabled=1
+[136135359] QUEUED kind=0 amount=10402 start=136135359
+[136136031] WIRE kind=0 amount=10815 enabled=1
+[136136031] QUEUED kind=0 amount=10815 start=136136031
+[136136859] WIRE kind=0 amount=10822 enabled=1
+[136136859] QUEUED kind=0 amount=10822 start=136136859
+[136140031] WIRE kind=0 amount=10794 enabled=1
+[136140031] QUEUED kind=0 amount=10794 start=136140031
+[136145265] WIRE kind=0 amount=10766 enabled=1
+[136145265] QUEUED kind=0 amount=10766 start=136145265
+[136145312] WIRE kind=0 amount=10766 enabled=1
+[136145312] QUEUED kind=0 amount=10766 start=136145615
+[136147859] WIRE kind=0 amount=10773 enabled=1
+[136147859] QUEUED kind=0 amount=10773 start=136147859
+[136149078] WIRE kind=0 amount=10766 enabled=1
+[136199781] PAINT_ENTER enabled=1 x=51886 y=101659 height=130
+[136199781] LOAD ini=1
+[136199781] SPR_READY kind=0 glyph=0 width=24 frames=6
+[136199781] SPR_READY kind=0 glyph=1 width=24 frames=6
+[136199781] SPR_READY kind=0 glyph=2 width=24 frames=6
+[136199781] SPR_READY kind=0 glyph=3 width=24 frames=6
+[136199781] SPR_READY kind=0 glyph=4 width=24 frames=6
+[136199781] SPR_READY kind=0 glyph=5 width=24 frames=6
+[136199781] SPR_READY kind=0 glyph=6 width=24 frames=6
+[136199781] SPR_READY kind=0 glyph=7 width=24 frames=6
+[136199781] SPR_READY kind=0 glyph=8 width=24 frames=6
+[136199781] SPR_READY kind=0 glyph=9 width=24 frames=6
+[136199781] SPR_READY kind=0 glyph=10 width=24 frames=6
+[136199781] SPR_READY kind=0 glyph=11 width=83 frames=6
+[136199781] SPR_READY kind=1 glyph=0 width=24 frames=6
+[136199781] SPR_READY kind=1 glyph=1 width=24 frames=6
+[136199781] SPR_READY kind=1 glyph=2 width=24 frames=6
+[136199781] SPR_READY kind=1 glyph=3 width=24 frames=6
+[136199781] SPR_READY kind=1 glyph=4 width=24 frames=6
+[136199781] SPR_READY kind=1 glyph=5 width=24 frames=6
+[136199781] SPR_READY kind=1 glyph=6 width=24 frames=6
+[136199781] SPR_READY kind=1 glyph=7 width=24 frames=6
+[136199781] SPR_READY kind=1 glyph=8 width=24 frames=6
+[136199781] SPR_READY kind=1 glyph=9 width=24 frames=6
+[136199781] SPR_READY kind=1 glyph=10 width=24 frames=6
+[136199781] SPR_READY kind=1 glyph=11 width=30 frames=6
+[136199796] PAINT_ENTER enabled=1 x=51886 y=101659 height=130
+[136828000] WIRE kind=0 amount=1 enabled=1
+[136828000] QUEUED kind=0 amount=1 start=136828000
+[136828093] DRAW kind=0 amount=1 x=52694 y=105844 height=130
+[136828109] DRAW kind=0 amount=1 x=52694 y=105844 height=130
+[136828140] DRAW kind=0 amount=1 x=52694 y=105844 height=130
+[136828156] DRAW kind=0 amount=1 x=52694 y=105844 height=130
+[136828171] DRAW kind=0 amount=1 x=52694 y=105844 height=130
+[136828187] DRAW kind=0 amount=1 x=52694 y=105844 height=130
+[136828218] DRAW kind=0 amount=1 x=52694 y=105844 height=130
+[136828250] DRAW kind=0 amount=1 x=52694 y=105844 height=130
+[136831671] WIRE kind=0 amount=1 enabled=1
+[136831671] QUEUED kind=0 amount=1 start=136831671
+[136847437] WIRE kind=0 amount=1 enabled=1
+[136847437] QUEUED kind=0 amount=1 start=136847437
+[136849218] WIRE kind=0 amount=1 enabled=1
+[136849218] QUEUED kind=0 amount=1 start=136849218
+[136863328] WIRE kind=0 amount=1 enabled=1
+[136863328] QUEUED kind=0 amount=1 start=136863328
+[136865875] WIRE kind=0 amount=1 enabled=1
+[136865875] QUEUED kind=0 amount=1 start=136865875
+[136876171] WIRE kind=0 amount=1 enabled=1
+[136876171] QUEUED kind=0 amount=1 start=136876171
+[136876218] WIRE kind=0 amount=1 enabled=1
+[136876218] QUEUED kind=0 amount=1 start=136876521
+[136877218] WIRE kind=0 amount=1 enabled=1
+[136877218] QUEUED kind=0 amount=1 start=136877218
+[137127437] WIRE kind=0 amount=1 enabled=1
+[137127437] QUEUED kind=0 amount=1 start=137127437
+[137130390] WIRE kind=0 amount=1 enabled=1
+[137130390] QUEUED kind=0 amount=1 start=137130390
+[137132218] WIRE kind=0 amount=1 enabled=1
+[137132218] QUEUED kind=0 amount=1 start=137132218
+[137429781] WIRE kind=0 amount=1 enabled=1
+[137429781] QUEUED kind=0 amount=1 start=137429781
+[137430890] WIRE kind=0 amount=1 enabled=1
+[137430890] QUEUED kind=0 amount=1 start=137430890
+[137433171] WIRE kind=0 amount=1 enabled=1
+[137433171] QUEUED kind=0 amount=1 start=137433171
+[137436046] WIRE kind=0 amount=1 enabled=1
+[137436046] QUEUED kind=0 amount=1 start=137436046
+[137437609] WIRE kind=0 amount=1 enabled=1
+[137437609] QUEUED kind=0 amount=1 start=137437609
+[137439046] WIRE kind=0 amount=1 enabled=1
+[137439046] QUEUED kind=0 amount=1 start=137439046
+[137443671] WIRE kind=0 amount=1 enabled=1
+[137443671] QUEUED kind=0 amount=1 start=137443671
+[137446109] WIRE kind=0 amount=1 enabled=1
+[137446109] QUEUED kind=0 amount=1 start=137446109
+[137448328] WIRE kind=0 amount=1 enabled=1
+[137448328] QUEUED kind=0 amount=1 start=137448328
+[137474062] WIRE kind=0 amount=1 enabled=1
+[137474062] QUEUED kind=0 amount=1 start=137474062
+[137475265] WIRE kind=0 amount=1 enabled=1
+[137475265] QUEUED kind=0 amount=1 start=137475265
+[137477109] WIRE kind=0 amount=1 enabled=1
+[137477109] QUEUED kind=0 amount=1 start=137477109
+[137479218] WIRE kind=0 amount=1 enabled=1
+[137479218] QUEUED kind=0 amount=1 start=137479218
+[137482328] WIRE kind=0 amount=1 enabled=1
+[137482328] QUEUED kind=0 amount=1 start=137482328
+[137483562] WIRE kind=0 amount=1 enabled=1
+[137483562] QUEUED kind=0 amount=1 start=137483562
+[137485281] WIRE kind=0 amount=1 enabled=1
+[137485281] QUEUED kind=0 amount=1 start=137485281
+[137486828] WIRE kind=0 amount=1 enabled=1
+[137486828] QUEUED kind=0 amount=1 start=137486828
+[137491828] WIRE kind=0 amount=1 enabled=1
+[137491828] QUEUED kind=0 amount=1 start=137491828
+[137491828] WIRE kind=0 amount=1 enabled=1
+[137491828] QUEUED kind=0 amount=1 start=137492178
+[137494328] WIRE kind=0 amount=1 enabled=1
+[137494328] QUEUED kind=0 amount=1 start=137494328
+[140256953] WIRE kind=0 amount=1 enabled=1
+[140256953] QUEUED kind=0 amount=1 start=140256953
+[140256953] WIRE kind=0 amount=1 enabled=1
+[140256953] QUEUED kind=0 amount=1 start=140257303
+[140256953] WIRE kind=0 amount=1 enabled=1
+[140256953] QUEUED kind=0 amount=1 start=140257653
+[140256953] WIRE kind=0 amount=1 enabled=1
+[140256953] QUEUED kind=0 amount=1 start=140258003
+[140256953] WIRE kind=0 amount=1 enabled=1
+[140256953] QUEUED kind=0 amount=1 start=140258353
+[140256953] WIRE kind=0 amount=1 enabled=1
+[140256953] QUEUED kind=0 amount=1 start=140258703
+[140256953] WIRE kind=0 amount=1 enabled=1
+[140256953] QUEUED kind=0 amount=1 start=140256953
+[140256953] WIRE kind=0 amount=1 enabled=1
+[140256953] QUEUED kind=0 amount=1 start=140257303
+[147222453] WIRE kind=0 amount=1 enabled=1
+[147222468] QUEUED kind=0 amount=1 start=147222468
+[147222500] WIRE kind=0 amount=1 enabled=1
+[147222500] QUEUED kind=0 amount=1 start=147222818
+[147222500] WIRE kind=0 amount=1 enabled=1
+[147222500] QUEUED kind=0 amount=1 start=147223168
+[147222500] WIRE kind=0 amount=1 enabled=1
+[147222500] QUEUED kind=0 amount=1 start=147223518
+[147222500] WIRE kind=0 amount=1 enabled=1
+[147222500] QUEUED kind=0 amount=1 start=147223868
+[147222500] WIRE kind=0 amount=1 enabled=1
+[147222500] QUEUED kind=0 amount=1 start=147224218
+[147222500] WIRE kind=0 amount=1 enabled=1
+[147222500] QUEUED kind=0 amount=1 start=147222500
+[147222500] WIRE kind=0 amount=1 enabled=1
+[147222500] QUEUED kind=0 amount=1 start=147222850
+[148388046] WIRE kind=0 amount=1 enabled=1
+[148388046] QUEUED kind=0 amount=1 start=148388046
+[148388046] WIRE kind=0 amount=1 enabled=1
+[148388046] QUEUED kind=0 amount=1 start=148388396
+[148388046] WIRE kind=0 amount=1 enabled=1
+[148388046] QUEUED kind=0 amount=1 start=148388746
+[148388046] WIRE kind=0 amount=1 enabled=1
+[148388046] QUEUED kind=0 amount=1 start=148389096
+[148388046] WIRE kind=0 amount=1 enabled=1
+[148388046] QUEUED kind=0 amount=1 start=148389446
+[148388046] WIRE kind=0 amount=1 enabled=1
+[148388046] QUEUED kind=0 amount=1 start=148389796
+[148388046] WIRE kind=0 amount=1 enabled=1
+[148388046] QUEUED kind=0 amount=1 start=148388046
+[148388046] WIRE kind=0 amount=1 enabled=1
+[148388046] QUEUED kind=0 amount=1 start=148388396
+[149713609] WIRE kind=0 amount=1 enabled=1
+[149713609] QUEUED kind=0 amount=1 start=149713609
+[149713609] WIRE kind=0 amount=1 enabled=1
+[149713609] QUEUED kind=0 amount=1 start=149713959
+[149713609] WIRE kind=0 amount=1 enabled=1
+[149713609] QUEUED kind=0 amount=1 start=149714309
+[149713609] WIRE kind=0 amount=1 enabled=1
+[149713609] QUEUED kind=0 amount=1 start=149714659
+[149713609] WIRE kind=0 amount=1 enabled=1
+[149713609] QUEUED kind=0 amount=1 start=149715009
+[149713609] WIRE kind=0 amount=1 enabled=1
+[149713609] QUEUED kind=0 amount=1 start=149715359
+[149713609] WIRE kind=0 amount=1 enabled=1
+[164178859] PAINT_ENTER enabled=1 x=51292 y=106394 height=130
+[164178859] LOAD ini=1
+[164178890] SPR_READY kind=0 glyph=0 width=24 frames=6
+[164178906] SPR_READY kind=0 glyph=1 width=24 frames=6
+[164178906] SPR_READY kind=0 glyph=2 width=24 frames=6
+[164178906] SPR_READY kind=0 glyph=3 width=24 frames=6
+[164178906] SPR_READY kind=0 glyph=4 width=24 frames=6
+[164178921] SPR_READY kind=0 glyph=5 width=24 frames=6
+[164178921] SPR_READY kind=0 glyph=6 width=24 frames=6
+[164178921] SPR_READY kind=0 glyph=7 width=24 frames=6
+[164178937] SPR_READY kind=0 glyph=8 width=24 frames=6
+[164178937] SPR_READY kind=0 glyph=9 width=24 frames=6
+[164178937] SPR_READY kind=0 glyph=10 width=24 frames=6
+[164178953] SPR_READY kind=0 glyph=11 width=83 frames=6
+[164178953] SPR_READY kind=1 glyph=0 width=24 frames=6
+[164178953] SPR_READY kind=1 glyph=1 width=24 frames=6
+[164178953] SPR_READY kind=1 glyph=2 width=24 frames=6
+[164178968] SPR_READY kind=1 glyph=3 width=24 frames=6
+[164178968] SPR_READY kind=1 glyph=4 width=24 frames=6
+[164178968] SPR_READY kind=1 glyph=5 width=24 frames=6
+[164178968] SPR_READY kind=1 glyph=6 width=24 frames=6
+[164178984] SPR_READY kind=1 glyph=7 width=24 frames=6
+[164178984] SPR_READY kind=1 glyph=8 width=24 frames=6
+[164178984] SPR_READY kind=1 glyph=9 width=24 frames=6
+[164178984] SPR_READY kind=1 glyph=10 width=24 frames=6
+[164178984] SPR_READY kind=1 glyph=11 width=30 frames=6
+[164179140] PAINT_ENTER enabled=1 x=51292 y=106394 height=130
+[164221343] WIRE kind=0 amount=1 enabled=1
+[164221343] QUEUED kind=0 amount=1 start=164221343
+[164221359] DRAW kind=0 amount=1 x=51277 y=106366 height=130
+[164221375] DRAW kind=0 amount=1 x=51277 y=106366 height=130
+[164221406] DRAW kind=0 amount=1 x=51277 y=106366 height=130
+[164221453] DRAW kind=0 amount=1 x=51277 y=106366 height=130
+[164221484] DRAW kind=0 amount=1 x=51277 y=106366 height=130
+[164221515] DRAW kind=0 amount=1 x=51277 y=106366 height=130
+[164221546] DRAW kind=0 amount=1 x=51277 y=106366 height=130
+[164221578] DRAW kind=0 amount=1 x=51277 y=106366 height=130
+[164223234] WIRE kind=0 amount=1 enabled=1
+[164223234] QUEUED kind=0 amount=1 start=164223234
+[3671296] PAINT_ENTER enabled=1 x=51680 y=102400 height=130
+[3671312] LOAD ini=1
+[3671468] SPR_READY kind=0 glyph=0 width=24 frames=6
+[3671500] SPR_READY kind=0 glyph=1 width=24 frames=6
+[3671500] SPR_READY kind=0 glyph=2 width=24 frames=6
+[3671515] SPR_READY kind=0 glyph=3 width=24 frames=6
+[3671515] SPR_READY kind=0 glyph=4 width=24 frames=6
+[3671531] SPR_READY kind=0 glyph=5 width=24 frames=6
+[3671531] SPR_READY kind=0 glyph=6 width=24 frames=6
+[3671546] SPR_READY kind=0 glyph=7 width=24 frames=6
+[3671546] SPR_READY kind=0 glyph=8 width=24 frames=6
+[3671593] SPR_READY kind=0 glyph=9 width=24 frames=6
+[3671593] SPR_READY kind=0 glyph=10 width=24 frames=6
+[3671640] SPR_READY kind=0 glyph=11 width=83 frames=6
+[3671656] SPR_READY kind=1 glyph=0 width=24 frames=6
+[3671656] SPR_READY kind=1 glyph=1 width=24 frames=6
+[3671656] SPR_READY kind=1 glyph=2 width=24 frames=6
+[3671656] SPR_READY kind=1 glyph=3 width=24 frames=6
+[3671687] SPR_READY kind=1 glyph=4 width=24 frames=6
+[3671687] SPR_READY kind=1 glyph=5 width=24 frames=6
+[3671687] SPR_READY kind=1 glyph=6 width=24 frames=6
+[3671718] SPR_READY kind=1 glyph=7 width=24 frames=6
+[3671718] SPR_READY kind=1 glyph=8 width=24 frames=6
+[3671718] SPR_READY kind=1 glyph=9 width=24 frames=6
+[3671718] SPR_READY kind=1 glyph=10 width=24 frames=6
+[3671750] SPR_READY kind=1 glyph=11 width=30 frames=6
+[3672234] PAINT_ENTER enabled=1 x=51680 y=102400 height=130
+[4117375] PAINT_ENTER enabled=1 x=51466 y=106646 height=130
+[4117375] LOAD ini=1
+[4117375] SPR_READY kind=0 glyph=0 width=24 frames=6
+[4117375] SPR_READY kind=0 glyph=1 width=24 frames=6
+[4117375] SPR_READY kind=0 glyph=2 width=24 frames=6
+[4117375] SPR_READY kind=0 glyph=3 width=24 frames=6
+[4117375] SPR_READY kind=0 glyph=4 width=24 frames=6
+[4117375] SPR_READY kind=0 glyph=5 width=24 frames=6
+[4117375] SPR_READY kind=0 glyph=6 width=24 frames=6
+[4117375] SPR_READY kind=0 glyph=7 width=320 frames=112
+[4117375] SPR_READY kind=0 glyph=8 width=24 frames=6
+[4117375] SPR_READY kind=0 glyph=9 width=24 frames=6
+[4117375] SPR_READY kind=0 glyph=10 width=24 frames=6
+[4117375] SPR_READY kind=0 glyph=11 width=83 frames=6
+[4117375] SPR_READY kind=1 glyph=0 width=24 frames=6
+[4117375] SPR_READY kind=1 glyph=1 width=24 frames=6
+[4117375] SPR_READY kind=1 glyph=2 width=24 frames=6
+[4117375] SPR_READY kind=1 glyph=3 width=24 frames=6
+[4117375] SPR_READY kind=1 glyph=4 width=24 frames=6
+[4117375] SPR_READY kind=1 glyph=5 width=24 frames=6
+[4117375] SPR_READY kind=1 glyph=6 width=24 frames=6
+[4117375] SPR_READY kind=1 glyph=7 width=24 frames=6
+[4117375] SPR_READY kind=1 glyph=8 width=24 frames=6
+[4117375] SPR_READY kind=1 glyph=9 width=24 frames=6
+[4117375] SPR_READY kind=1 glyph=10 width=24 frames=6
+[4117375] SPR_READY kind=1 glyph=11 width=30 frames=6
+[4117406] PAINT_ENTER enabled=1 x=51466 y=106646 height=130
+[8481765] PAINT_ENTER enabled=1 x=51680 y=102400 height=130
+[8481781] LOAD ini=1
+[8481781] SPR_READY kind=0 glyph=0 width=24 frames=6
+[8481796] SPR_READY kind=0 glyph=1 width=24 frames=6
+[8481796] SPR_READY kind=0 glyph=2 width=24 frames=6
+[8481812] SPR_READY kind=0 glyph=3 width=24 frames=6
+[8481812] SPR_READY kind=0 glyph=4 width=24 frames=6
+[8481812] SPR_READY kind=0 glyph=5 width=24 frames=6
+[8481812] SPR_READY kind=0 glyph=6 width=24 frames=6
+[8481828] SPR_READY kind=0 glyph=7 width=24 frames=6
+[8481828] SPR_READY kind=0 glyph=8 width=24 frames=6
+[8481843] SPR_READY kind=0 glyph=9 width=24 frames=6
+[8481843] SPR_READY kind=0 glyph=10 width=24 frames=6
+[8481843] SPR_READY kind=0 glyph=11 width=83 frames=6
+[8481843] SPR_READY kind=1 glyph=0 width=24 frames=6
+[8481843] SPR_READY kind=1 glyph=1 width=24 frames=6
+[8481843] SPR_READY kind=1 glyph=2 width=24 frames=6
+[8481843] SPR_READY kind=1 glyph=3 width=24 frames=6
+[8481859] SPR_READY kind=1 glyph=4 width=24 frames=6
+[8481859] SPR_READY kind=1 glyph=5 width=24 frames=6
+[8481859] SPR_READY kind=1 glyph=6 width=24 frames=6
+[8481875] SPR_READY kind=1 glyph=7 width=24 frames=6
+[8481875] SPR_READY kind=1 glyph=8 width=24 frames=6
+[8481875] SPR_READY kind=1 glyph=9 width=24 frames=6
+[8481875] SPR_READY kind=1 glyph=10 width=24 frames=6
+[8481875] SPR_READY kind=1 glyph=11 width=30 frames=6
+[8481937] PAINT_ENTER enabled=1 x=51680 y=102400 height=130
+[17929281] PAINT_ENTER enabled=1 x=51494 y=106646 height=130
+[17929281] LOAD ini=1
+[17929281] SPR_READY kind=0 glyph=0 width=24 frames=6
+[17929281] SPR_READY kind=0 glyph=1 width=24 frames=6
+[17929281] SPR_READY kind=0 glyph=2 width=24 frames=6
+[17929281] SPR_READY kind=0 glyph=3 width=24 frames=6
+[17929281] SPR_READY kind=0 glyph=4 width=24 frames=6
+[17929281] SPR_READY kind=0 glyph=5 width=24 frames=6
+[17929281] SPR_READY kind=0 glyph=6 width=24 frames=6
+[17929281] SPR_READY kind=0 glyph=7 width=24 frames=6
+[17929281] SPR_READY kind=0 glyph=8 width=24 frames=6
+[17929281] SPR_READY kind=0 glyph=9 width=24 frames=6
+[17929281] SPR_READY kind=0 glyph=10 width=24 frames=6
+[17929281] SPR_READY kind=0 glyph=11 width=83 frames=6
+[17929281] SPR_READY kind=1 glyph=0 width=24 frames=6
+[17929281] SPR_READY kind=1 glyph=1 width=24 frames=6
+[17929281] SPR_READY kind=1 glyph=2 width=24 frames=6
+[17929281] SPR_READY kind=1 glyph=3 width=24 frames=6
+[17929281] SPR_READY kind=1 glyph=4 width=24 frames=6
+[17929281] SPR_READY kind=1 glyph=5 width=24 frames=6
+[17929281] SPR_READY kind=1 glyph=6 width=24 frames=6
+[17929281] SPR_READY kind=1 glyph=7 width=24 frames=6
+[17929281] SPR_READY kind=1 glyph=8 width=24 frames=6
+[17929281] SPR_READY kind=1 glyph=9 width=24 frames=6
+[17929281] SPR_READY kind=1 glyph=10 width=24 frames=6
+[17929281] SPR_READY kind=1 glyph=11 width=30 frames=6
+[17929437] PAINT_ENTER enabled=1 x=51494 y=106646 height=130
+[89676234] PAINT_ENTER enabled=1 x=50075 y=103612 height=130
+[89676250] LOAD ini=1
+[89676281] SPR_READY kind=0 glyph=0 width=24 frames=6
+[89676281] SPR_READY kind=0 glyph=1 width=24 frames=6
+[89676312] SPR_READY kind=0 glyph=2 width=24 frames=6
+[89676343] SPR_READY kind=0 glyph=3 width=24 frames=6
+[89676343] SPR_READY kind=0 glyph=4 width=24 frames=6
+[89676390] SPR_READY kind=0 glyph=5 width=24 frames=6
+[89676390] SPR_READY kind=0 glyph=6 width=24 frames=6
+[89676421] SPR_READY kind=0 glyph=7 width=24 frames=6
+[89676421] SPR_READY kind=0 glyph=8 width=24 frames=6
+[89676468] SPR_READY kind=0 glyph=9 width=24 frames=6
+[89676468] SPR_READY kind=0 glyph=10 width=24 frames=6
+[89676500] SPR_READY kind=0 glyph=11 width=83 frames=6
+[89676500] SPR_READY kind=1 glyph=0 width=24 frames=6
+[89676500] SPR_READY kind=1 glyph=1 width=24 frames=6
+[89676500] SPR_READY kind=1 glyph=2 width=24 frames=6
+[89676515] SPR_READY kind=1 glyph=3 width=24 frames=6
+[89676546] SPR_READY kind=1 glyph=4 width=24 frames=6
+[89676546] SPR_READY kind=1 glyph=5 width=24 frames=6
+[89676546] SPR_READY kind=1 glyph=6 width=24 frames=6
+[89676593] SPR_READY kind=1 glyph=7 width=24 frames=6
+[89676593] SPR_READY kind=1 glyph=8 width=24 frames=6
+[89676593] SPR_READY kind=1 glyph=9 width=24 frames=6
+[89676593] SPR_READY kind=1 glyph=10 width=24 frames=6
+[89676625] SPR_READY kind=1 glyph=11 width=30 frames=6
+[89676812] PAINT_ENTER enabled=1 x=50075 y=103612 height=130
+[104205140] PAINT_ENTER enabled=1 x=49837 y=103076 height=130
+[104205140] LOAD ini=1
+[104205140] SPR_READY kind=0 glyph=0 width=24 frames=6
+[104205140] SPR_READY kind=0 glyph=1 width=24 frames=6
+[104205140] SPR_READY kind=0 glyph=2 width=24 frames=6
+[104205140] SPR_READY kind=0 glyph=3 width=24 frames=6
+[104205140] SPR_READY kind=0 glyph=4 width=24 frames=6
+[104205140] SPR_READY kind=0 glyph=5 width=24 frames=6
+[104205140] SPR_READY kind=0 glyph=6 width=24 frames=6
+[104205140] SPR_READY kind=0 glyph=7 width=24 frames=6
+[104205140] SPR_READY kind=0 glyph=8 width=24 frames=6
+[104205140] SPR_READY kind=0 glyph=9 width=24 frames=6
+[104205140] SPR_READY kind=0 glyph=10 width=24 frames=6
+[104205140] SPR_READY kind=0 glyph=11 width=83 frames=6
+[104205140] SPR_READY kind=1 glyph=0 width=24 frames=6
+[104205140] SPR_READY kind=1 glyph=1 width=24 frames=6
+[104205140] SPR_READY kind=1 glyph=2 width=24 frames=6
+[104205140] SPR_READY kind=1 glyph=3 width=24 frames=6
+[104205140] SPR_READY kind=1 glyph=4 width=24 frames=6
+[104205140] SPR_READY kind=1 glyph=5 width=24 frames=6
+[104205140] SPR_READY kind=1 glyph=6 width=24 frames=6
+[104205140] SPR_READY kind=1 glyph=7 width=24 frames=6
+[104205140] SPR_READY kind=1 glyph=8 width=24 frames=6
+[104205140] SPR_READY kind=1 glyph=9 width=24 frames=6
+[104205140] SPR_READY kind=1 glyph=10 width=24 frames=6
+[104205140] SPR_READY kind=1 glyph=11 width=30 frames=6
+[104205171] PAINT_ENTER enabled=1 x=49837 y=103076 height=130
+[54905031] PAINT_ENTER enabled=1 x=52006 y=101833 height=84
+[54905062] LOAD ini=1
+[54905093] SPR_READY kind=0 glyph=0 width=24 frames=6
+[54905093] SPR_READY kind=0 glyph=1 width=24 frames=6
+[54905093] SPR_READY kind=0 glyph=2 width=24 frames=6
+[54905093] SPR_READY kind=0 glyph=3 width=24 frames=6
+[54905093] SPR_READY kind=0 glyph=4 width=24 frames=6
+[54905109] SPR_READY kind=0 glyph=5 width=24 frames=6
+[54905109] SPR_READY kind=0 glyph=6 width=24 frames=6
+[54905156] SPR_READY kind=0 glyph=7 width=24 frames=6
+[54905156] SPR_READY kind=0 glyph=8 width=24 frames=6
+[54905156] SPR_READY kind=0 glyph=9 width=24 frames=6
+[54905156] SPR_READY kind=0 glyph=10 width=24 frames=6
+[54905171] SPR_READY kind=0 glyph=11 width=83 frames=6
+[54905171] SPR_READY kind=1 glyph=0 width=24 frames=6
+[54905171] SPR_READY kind=1 glyph=1 width=24 frames=6
+[54905171] SPR_READY kind=1 glyph=2 width=24 frames=6
+[54905171] SPR_READY kind=1 glyph=3 width=24 frames=6
+[54905187] SPR_READY kind=1 glyph=4 width=24 frames=6
+[54905187] SPR_READY kind=1 glyph=5 width=24 frames=6
+[54905250] SPR_READY kind=1 glyph=6 width=24 frames=6
+[54905312] SPR_READY kind=1 glyph=7 width=24 frames=6
+[54905312] SPR_READY kind=1 glyph=8 width=24 frames=6
+[54905312] SPR_READY kind=1 glyph=9 width=24 frames=6
+[54905312] SPR_READY kind=1 glyph=10 width=24 frames=6
+[54905312] SPR_READY kind=1 glyph=11 width=30 frames=6
+[54905359] PAINT_ENTER enabled=1 x=51995 y=101892 height=92
+[55949296] PAINT_ENTER enabled=1 x=54220 y=105200 height=92
+[55949312] LOAD ini=1
+[55949328] SPR_READY kind=0 glyph=0 width=24 frames=6
+[55949343] SPR_READY kind=0 glyph=1 width=24 frames=6
+[55949343] SPR_READY kind=0 glyph=2 width=24 frames=6
+[55949343] SPR_READY kind=0 glyph=3 width=24 frames=6
+[55949343] SPR_READY kind=0 glyph=4 width=24 frames=6
+[55949359] SPR_READY kind=0 glyph=5 width=24 frames=6
+[55949359] SPR_READY kind=0 glyph=6 width=24 frames=6
+[55949375] SPR_READY kind=0 glyph=7 width=24 frames=6
+[55949375] SPR_READY kind=0 glyph=8 width=24 frames=6
+[55949390] SPR_READY kind=0 glyph=9 width=24 frames=6
+[55949390] SPR_READY kind=0 glyph=10 width=24 frames=6
+[55949390] SPR_READY kind=0 glyph=11 width=83 frames=6
+[55949390] SPR_READY kind=1 glyph=0 width=24 frames=6
+[55949390] SPR_READY kind=1 glyph=1 width=24 frames=6
+[55949390] SPR_READY kind=1 glyph=2 width=24 frames=6
+[55949390] SPR_READY kind=1 glyph=3 width=24 frames=6
+[55949406] SPR_READY kind=1 glyph=4 width=24 frames=6
+[55949406] SPR_READY kind=1 glyph=5 width=24 frames=6
+[55949406] SPR_READY kind=1 glyph=6 width=24 frames=6
+[55949421] SPR_READY kind=1 glyph=7 width=24 frames=6
+[55949421] SPR_READY kind=1 glyph=8 width=24 frames=6
+[55949421] SPR_READY kind=1 glyph=9 width=24 frames=6
+[55949421] SPR_READY kind=1 glyph=10 width=24 frames=6
+[55949421] SPR_READY kind=1 glyph=11 width=30 frames=6
+[55949437] PAINT_ENTER enabled=1 x=54220 y=105200 height=92
+[80844781] PAINT_ENTER enabled=1 x=54124 y=107486 height=92
+[80844796] LOAD ini=1
+[80844828] SPR_READY kind=0 glyph=0 width=24 frames=6
+[80844843] SPR_READY kind=0 glyph=1 width=24 frames=6
+[80844843] SPR_READY kind=0 glyph=2 width=24 frames=6
+[80844843] SPR_READY kind=0 glyph=3 width=24 frames=6
+[80844843] SPR_READY kind=0 glyph=4 width=24 frames=6
+[80844859] SPR_READY kind=0 glyph=5 width=24 frames=6
+[80844859] SPR_READY kind=0 glyph=6 width=24 frames=6
+[80844875] SPR_READY kind=0 glyph=7 width=24 frames=6
+[80844875] SPR_READY kind=0 glyph=8 width=24 frames=6
+[80844890] SPR_READY kind=0 glyph=9 width=24 frames=6
+[80844890] SPR_READY kind=0 glyph=10 width=24 frames=6
+[80844890] SPR_READY kind=0 glyph=11 width=83 frames=6
+[80844890] SPR_READY kind=1 glyph=0 width=24 frames=6
+[80844890] SPR_READY kind=1 glyph=1 width=24 frames=6
+[80844890] SPR_READY kind=1 glyph=2 width=24 frames=6
+[80844890] SPR_READY kind=1 glyph=3 width=24 frames=6
+[80844906] SPR_READY kind=1 glyph=4 width=24 frames=6
+[80844906] SPR_READY kind=1 glyph=5 width=24 frames=6
+[80844906] SPR_READY kind=1 glyph=6 width=24 frames=6
+[80844906] SPR_READY kind=1 glyph=7 width=24 frames=6
+[80844906] SPR_READY kind=1 glyph=8 width=24 frames=6
+[80844906] SPR_READY kind=1 glyph=9 width=24 frames=6
+[80844906] SPR_READY kind=1 glyph=10 width=24 frames=6
+[80844921] SPR_READY kind=1 glyph=11 width=30 frames=6
+[80845125] PAINT_ENTER enabled=1 x=54124 y=107486 height=92
+[84009000] PAINT_ENTER enabled=1 x=51790 y=102974 height=92
+[84009000] LOAD ini=1
+[84009000] SPR_READY kind=0 glyph=0 width=24 frames=6
+[84009000] SPR_READY kind=0 glyph=1 width=24 frames=6
+[84009000] SPR_READY kind=0 glyph=2 width=24 frames=6
+[84009000] SPR_READY kind=0 glyph=3 width=24 frames=6
+[84009000] SPR_READY kind=0 glyph=4 width=24 frames=6
+[84009000] SPR_READY kind=0 glyph=5 width=24 frames=6
+[84009000] SPR_READY kind=0 glyph=6 width=24 frames=6
+[84009000] SPR_READY kind=0 glyph=7 width=24 frames=6
+[84009000] SPR_READY kind=0 glyph=8 width=24 frames=6
+[84009000] SPR_READY kind=0 glyph=9 width=24 frames=6
+[84009000] SPR_READY kind=0 glyph=10 width=24 frames=6
+[84009000] SPR_READY kind=0 glyph=11 width=83 frames=6
+[84009015] SPR_READY kind=1 glyph=0 width=24 frames=6
+[84009015] SPR_READY kind=1 glyph=1 width=24 frames=6
+[84009015] SPR_READY kind=1 glyph=2 width=24 frames=6
+[84009015] SPR_READY kind=1 glyph=3 width=24 frames=6
+[84009015] SPR_READY kind=1 glyph=4 width=24 frames=6
+[84009015] SPR_READY kind=1 glyph=5 width=24 frames=6
+[84009015] SPR_READY kind=1 glyph=6 width=24 frames=6
+[84009015] SPR_READY kind=1 glyph=7 width=24 frames=6
+[84009015] SPR_READY kind=1 glyph=8 width=24 frames=6
+[84009015] SPR_READY kind=1 glyph=9 width=24 frames=6
+[84009015] SPR_READY kind=1 glyph=10 width=24 frames=6
+[84009015] SPR_READY kind=1 glyph=11 width=30 frames=6
+[84009046] PAINT_ENTER enabled=1 x=51790 y=102974 height=92
+[98223843] PAINT_ENTER enabled=1 x=51790 y=102630 height=92
+[98223859] LOAD ini=1
+[98223875] SPR_READY kind=0 glyph=0 width=24 frames=6
+[98223890] SPR_READY kind=0 glyph=1 width=24 frames=6
+[98223890] SPR_READY kind=0 glyph=2 width=24 frames=6
+[98223906] SPR_READY kind=0 glyph=3 width=24 frames=6
+[98223906] SPR_READY kind=0 glyph=4 width=24 frames=6
+[98223906] SPR_READY kind=0 glyph=5 width=24 frames=6
+[98223906] SPR_READY kind=0 glyph=6 width=24 frames=6
+[98223921] SPR_READY kind=0 glyph=7 width=24 frames=6
+[98223921] SPR_READY kind=0 glyph=8 width=24 frames=6
+[98223937] SPR_READY kind=0 glyph=9 width=24 frames=6
+[98223937] SPR_READY kind=0 glyph=10 width=24 frames=6
+[98223953] SPR_READY kind=0 glyph=11 width=83 frames=6
+[98223953] SPR_READY kind=1 glyph=0 width=24 frames=6
+[98223953] SPR_READY kind=1 glyph=1 width=24 frames=6
+[98223953] SPR_READY kind=1 glyph=2 width=24 frames=6
+[98223953] SPR_READY kind=1 glyph=3 width=24 frames=6
+[98223953] SPR_READY kind=1 glyph=4 width=24 frames=6
+[98223953] SPR_READY kind=1 glyph=5 width=24 frames=6
+[98223953] SPR_READY kind=1 glyph=6 width=24 frames=6
+[98223968] SPR_READY kind=1 glyph=7 width=24 frames=6
+[98223968] SPR_READY kind=1 glyph=8 width=24 frames=6
+[98223968] SPR_READY kind=1 glyph=9 width=24 frames=6
+[98223968] SPR_READY kind=1 glyph=10 width=24 frames=6
+[98223984] SPR_READY kind=1 glyph=11 width=30 frames=6
+[98224218] PAINT_ENTER enabled=1 x=51790 y=102630 height=92
+[129140015] PAINT_ENTER enabled=1 x=51551 y=101842 height=92
+[129140031] LOAD ini=1
+[129140062] SPR_READY kind=0 glyph=0 width=24 frames=6
+[129140062] SPR_READY kind=0 glyph=1 width=24 frames=6
+[129140062] SPR_READY kind=0 glyph=2 width=24 frames=6
+[129140062] SPR_READY kind=0 glyph=3 width=24 frames=6
+[129140062] SPR_READY kind=0 glyph=4 width=24 frames=6
+[129140078] SPR_READY kind=0 glyph=5 width=24 frames=6
+[129140078] SPR_READY kind=0 glyph=6 width=24 frames=6
+[129140093] SPR_READY kind=0 glyph=7 width=24 frames=6
+[129140093] SPR_READY kind=0 glyph=8 width=24 frames=6
+[129140109] SPR_READY kind=0 glyph=9 width=24 frames=6
+[129140109] SPR_READY kind=0 glyph=10 width=24 frames=6
+[129140109] SPR_READY kind=0 glyph=11 width=83 frames=6
+[129140125] SPR_READY kind=1 glyph=0 width=24 frames=6
+[129140125] SPR_READY kind=1 glyph=1 width=24 frames=6
+[129140125] SPR_READY kind=1 glyph=2 width=24 frames=6
+[129140125] SPR_READY kind=1 glyph=3 width=24 frames=6
+[129140125] SPR_READY kind=1 glyph=4 width=24 frames=6
+[129140125] SPR_READY kind=1 glyph=5 width=24 frames=6
+[129140125] SPR_READY kind=1 glyph=6 width=24 frames=6
+[129140140] SPR_READY kind=1 glyph=7 width=24 frames=6
+[129140140] SPR_READY kind=1 glyph=8 width=24 frames=6
+[129140140] SPR_READY kind=1 glyph=9 width=24 frames=6
+[129140140] SPR_READY kind=1 glyph=10 width=24 frames=6
+[129140156] SPR_READY kind=1 glyph=11 width=30 frames=6
+[129140437] PAINT_ENTER enabled=1 x=51551 y=101842 height=92
+[129305046] PAINT_ENTER enabled=1 x=52032 y=101696 height=92
+[129305046] LOAD ini=1
+[129305046] SPR_READY kind=0 glyph=0 width=24 frames=6
+[129305046] SPR_READY kind=0 glyph=1 width=24 frames=6
+[129305046] SPR_READY kind=0 glyph=2 width=24 frames=6
+[129305046] SPR_READY kind=0 glyph=3 width=24 frames=6
+[129305046] SPR_READY kind=0 glyph=4 width=24 frames=6
+[129305046] SPR_READY kind=0 glyph=5 width=24 frames=6
+[129305046] SPR_READY kind=0 glyph=6 width=24 frames=6
+[129305046] SPR_READY kind=0 glyph=7 width=24 frames=6
+[129305046] SPR_READY kind=0 glyph=8 width=24 frames=6
+[129305046] SPR_READY kind=0 glyph=9 width=24 frames=6
+[129305046] SPR_READY kind=0 glyph=10 width=24 frames=6
+[129305046] SPR_READY kind=0 glyph=11 width=83 frames=6
+[129305046] SPR_READY kind=1 glyph=0 width=24 frames=6
+[129305046] SPR_READY kind=1 glyph=1 width=24 frames=6
+[129305046] SPR_READY kind=1 glyph=2 width=24 frames=6
+[129305046] SPR_READY kind=1 glyph=3 width=24 frames=6
+[129305046] SPR_READY kind=1 glyph=4 width=24 frames=6
+[129305046] SPR_READY kind=1 glyph=5 width=24 frames=6
+[129305046] SPR_READY kind=1 glyph=6 width=24 frames=6
+[129305046] SPR_READY kind=1 glyph=7 width=24 frames=6
+[129305046] SPR_READY kind=1 glyph=8 width=24 frames=6
+[129305046] SPR_READY kind=1 glyph=9 width=24 frames=6
+[129305046] SPR_READY kind=1 glyph=10 width=24 frames=6
+[129305046] SPR_READY kind=1 glyph=11 width=30 frames=6
+[129305062] PAINT_ENTER enabled=1 x=52032 y=101696 height=92
+[136286359] PAINT_ENTER enabled=1 x=46374 y=103554 height=92
+[136286375] LOAD ini=1
+[136286375] SPR_READY kind=0 glyph=0 width=24 frames=6
+[136286390] SPR_READY kind=0 glyph=1 width=24 frames=6
+[136286437] SPR_READY kind=0 glyph=2 width=24 frames=6
+[136286484] SPR_READY kind=0 glyph=3 width=24 frames=6
+[136286484] SPR_READY kind=0 glyph=4 width=24 frames=6
+[136286500] SPR_READY kind=0 glyph=5 width=24 frames=6
+[136286515] SPR_READY kind=0 glyph=6 width=24 frames=6
+[136286531] SPR_READY kind=0 glyph=7 width=24 frames=6
+[136286531] SPR_READY kind=0 glyph=8 width=24 frames=6
+[136286546] SPR_READY kind=0 glyph=9 width=24 frames=6
+[136286578] SPR_READY kind=0 glyph=10 width=24 frames=6
+[136286593] SPR_READY kind=0 glyph=11 width=83 frames=6
+[136286593] SPR_READY kind=1 glyph=0 width=24 frames=6
+[136286593] SPR_READY kind=1 glyph=1 width=24 frames=6
+[136286593] SPR_READY kind=1 glyph=2 width=24 frames=6
+[136286593] SPR_READY kind=1 glyph=3 width=24 frames=6
+[136286593] SPR_READY kind=1 glyph=4 width=24 frames=6
+[136286593] SPR_READY kind=1 glyph=5 width=24 frames=6
+[136286593] SPR_READY kind=1 glyph=6 width=24 frames=6
+[136286609] SPR_READY kind=1 glyph=7 width=24 frames=6
+[136286640] SPR_READY kind=1 glyph=8 width=24 frames=6
+[136286640] SPR_READY kind=1 glyph=9 width=24 frames=6
+[136286640] SPR_READY kind=1 glyph=10 width=24 frames=6
+[136286656] SPR_READY kind=1 glyph=11 width=30 frames=6
+[136286859] PAINT_ENTER enabled=1 x=46374 y=103554 height=92
+[136313468] PAINT_ENTER enabled=1 x=52042 y=102894 height=84
+[136313468] LOAD ini=1
+[136313468] SPR_READY kind=0 glyph=0 width=24 frames=6
+[136313468] SPR_READY kind=0 glyph=1 width=24 frames=6
+[136313468] SPR_READY kind=0 glyph=2 width=24 frames=6
+[136313468] SPR_READY kind=0 glyph=3 width=24 frames=6
+[136313468] SPR_READY kind=0 glyph=4 width=24 frames=6
+[136313468] SPR_READY kind=0 glyph=5 width=24 frames=6
+[136313468] SPR_READY kind=0 glyph=6 width=24 frames=6
+[136313468] SPR_READY kind=0 glyph=7 width=24 frames=6
+[136313468] SPR_READY kind=0 glyph=8 width=24 frames=6
+[136313468] SPR_READY kind=0 glyph=9 width=24 frames=6
+[136313468] SPR_READY kind=0 glyph=10 width=24 frames=6
+[136313468] SPR_READY kind=0 glyph=11 width=83 frames=6
+[136313468] SPR_READY kind=1 glyph=0 width=24 frames=6
+[136313468] SPR_READY kind=1 glyph=1 width=24 frames=6
+[136313468] SPR_READY kind=1 glyph=2 width=24 frames=6
+[136313468] SPR_READY kind=1 glyph=3 width=24 frames=6
+[136313468] SPR_READY kind=1 glyph=4 width=24 frames=6
+[136313468] SPR_READY kind=1 glyph=5 width=24 frames=6
+[136313468] SPR_READY kind=1 glyph=6 width=24 frames=6
+[136313468] SPR_READY kind=1 glyph=7 width=24 frames=6
+[136313468] SPR_READY kind=1 glyph=8 width=24 frames=6
+[136313468] SPR_READY kind=1 glyph=9 width=24 frames=6
+[136313468] SPR_READY kind=1 glyph=10 width=24 frames=6
+[136313468] SPR_READY kind=1 glyph=11 width=30 frames=6
+[136313515] PAINT_ENTER enabled=1 x=52042 y=102894 height=84
+[136913859] PAINT_ENTER enabled=1 x=46596 y=103768 height=92
+[136913859] LOAD ini=1
+[136913859] SPR_READY kind=0 glyph=0 width=24 frames=6
+[136913859] SPR_READY kind=0 glyph=1 width=24 frames=6
+[136913859] SPR_READY kind=0 glyph=2 width=24 frames=6
+[136913859] SPR_READY kind=0 glyph=3 width=24 frames=6
+[136913859] SPR_READY kind=0 glyph=4 width=24 frames=6
+[136913859] SPR_READY kind=0 glyph=5 width=24 frames=6
+[136913859] SPR_READY kind=0 glyph=6 width=24 frames=6
+[136913859] SPR_READY kind=0 glyph=7 width=24 frames=6
+[136913859] SPR_READY kind=0 glyph=8 width=24 frames=6
+[136913859] SPR_READY kind=0 glyph=9 width=24 frames=6
+[136913859] SPR_READY kind=0 glyph=10 width=24 frames=6
+[136913859] SPR_READY kind=0 glyph=11 width=83 frames=6
+[136913859] SPR_READY kind=1 glyph=0 width=24 frames=6
+[136913859] SPR_READY kind=1 glyph=1 width=24 frames=6
+[136913859] SPR_READY kind=1 glyph=2 width=24 frames=6
+[136913859] SPR_READY kind=1 glyph=3 width=24 frames=6
+[136913859] SPR_READY kind=1 glyph=4 width=24 frames=6
+[136913859] SPR_READY kind=1 glyph=5 width=24 frames=6
+[136913859] SPR_READY kind=1 glyph=6 width=24 frames=6
+[136913859] SPR_READY kind=1 glyph=7 width=24 frames=6
+[136913859] SPR_READY kind=1 glyph=8 width=24 frames=6
+[136913859] SPR_READY kind=1 glyph=9 width=24 frames=6
+[136913859] SPR_READY kind=1 glyph=10 width=24 frames=6
+[136913859] SPR_READY kind=1 glyph=11 width=30 frames=6
+[136913859] PAINT_ENTER enabled=1 x=46596 y=103768 height=92
+[137001640] PAINT_ENTER enabled=1 x=46534 y=103764 height=92
+[137001640] LOAD ini=1
+[137001640] SPR_READY kind=0 glyph=0 width=24 frames=6
+[137001640] SPR_READY kind=0 glyph=1 width=24 frames=6
+[137001640] SPR_READY kind=0 glyph=2 width=24 frames=6
+[137001640] SPR_READY kind=0 glyph=3 width=24 frames=6
+[137001640] SPR_READY kind=0 glyph=4 width=24 frames=6
+[137001640] SPR_READY kind=0 glyph=5 width=24 frames=6
+[137001640] SPR_READY kind=0 glyph=6 width=24 frames=6
+[137001640] SPR_READY kind=0 glyph=7 width=24 frames=6
+[137001640] SPR_READY kind=0 glyph=8 width=24 frames=6
+[137001640] SPR_READY kind=0 glyph=9 width=24 frames=6
+[137001640] SPR_READY kind=0 glyph=10 width=24 frames=6
+[137001640] SPR_READY kind=0 glyph=11 width=83 frames=6
+[137001640] SPR_READY kind=1 glyph=0 width=24 frames=6
+[137001640] SPR_READY kind=1 glyph=1 width=24 frames=6
+[137001640] SPR_READY kind=1 glyph=2 width=24 frames=6
+[137001640] SPR_READY kind=1 glyph=3 width=24 frames=6
+[137001640] SPR_READY kind=1 glyph=4 width=24 frames=6
+[137001640] SPR_READY kind=1 glyph=5 width=24 frames=6
+[137001640] SPR_READY kind=1 glyph=6 width=24 frames=6
+[137001640] SPR_READY kind=1 glyph=7 width=24 frames=6
+[137001640] SPR_READY kind=1 glyph=8 width=24 frames=6
+[137001640] SPR_READY kind=1 glyph=9 width=24 frames=6
+[137001640] SPR_READY kind=1 glyph=10 width=24 frames=6
+[137001640] SPR_READY kind=1 glyph=11 width=30 frames=6
+[137001656] PAINT_ENTER enabled=1 x=46534 y=103764 height=92
+[138468000] PAINT_ENTER enabled=1 x=46534 y=103764 height=92
+[138468000] LOAD ini=1
+[138468000] SPR_READY kind=0 glyph=0 width=24 frames=6
+[138468000] SPR_READY kind=0 glyph=1 width=24 frames=6
+[138468000] SPR_READY kind=0 glyph=2 width=24 frames=6
+[138468000] SPR_READY kind=0 glyph=3 width=24 frames=6
+[138468000] SPR_READY kind=0 glyph=4 width=24 frames=6
+[138468000] SPR_READY kind=0 glyph=5 width=24 frames=6
+[138468000] SPR_READY kind=0 glyph=6 width=24 frames=6
+[138468000] SPR_READY kind=0 glyph=7 width=24 frames=6
+[138468000] SPR_READY kind=0 glyph=8 width=24 frames=6
+[138468000] SPR_READY kind=0 glyph=9 width=24 frames=6
+[138468000] SPR_READY kind=0 glyph=10 width=24 frames=6
+[138468000] SPR_READY kind=0 glyph=11 width=83 frames=6
+[138468000] SPR_READY kind=1 glyph=0 width=24 frames=6
+[138468000] SPR_READY kind=1 glyph=1 width=24 frames=6
+[138468000] SPR_READY kind=1 glyph=2 width=24 frames=6
+[138468000] SPR_READY kind=1 glyph=3 width=24 frames=6
+[138468000] SPR_READY kind=1 glyph=4 width=24 frames=6
+[138468000] SPR_READY kind=1 glyph=5 width=24 frames=6
+[138468000] SPR_READY kind=1 glyph=6 width=24 frames=6
+[138468000] SPR_READY kind=1 glyph=7 width=24 frames=6
+[138468000] SPR_READY kind=1 glyph=8 width=24 frames=6
+[138468000] SPR_READY kind=1 glyph=9 width=24 frames=6
+[138468000] SPR_READY kind=1 glyph=10 width=24 frames=6
+[138468000] SPR_READY kind=1 glyph=11 width=30 frames=6
+[138468015] PAINT_ENTER enabled=1 x=46534 y=103764 height=92
+[179002781] PAINT_ENTER enabled=1 x=46115 y=103456 height=92
+[179002796] LOAD ini=1
+[179002828] SPR_READY kind=0 glyph=0 width=24 frames=6
+[179002828] SPR_READY kind=0 glyph=1 width=24 frames=6
+[179002828] SPR_READY kind=0 glyph=2 width=24 frames=6
+[179002828] SPR_READY kind=0 glyph=3 width=24 frames=6
+[179002828] SPR_READY kind=0 glyph=4 width=24 frames=6
+[179002843] SPR_READY kind=0 glyph=5 width=24 frames=6
+[179002843] SPR_READY kind=0 glyph=6 width=24 frames=6
+[179002859] SPR_READY kind=0 glyph=7 width=24 frames=6
+[179002859] SPR_READY kind=0 glyph=8 width=24 frames=6
+[179002875] SPR_READY kind=0 glyph=9 width=24 frames=6
+[179002875] SPR_READY kind=0 glyph=10 width=24 frames=6
+[179002875] SPR_READY kind=0 glyph=11 width=83 frames=6
+[179002890] SPR_READY kind=1 glyph=0 width=24 frames=6
+[179002890] SPR_READY kind=1 glyph=1 width=24 frames=6
+[179002890] SPR_READY kind=1 glyph=2 width=24 frames=6
+[179002890] SPR_READY kind=1 glyph=3 width=24 frames=6
+[179002890] SPR_READY kind=1 glyph=4 width=24 frames=6
+[179002890] SPR_READY kind=1 glyph=5 width=24 frames=6
+[179002890] SPR_READY kind=1 glyph=6 width=24 frames=6
+[179002906] SPR_READY kind=1 glyph=7 width=24 frames=6
+[179002906] SPR_READY kind=1 glyph=8 width=24 frames=6
+[179002906] SPR_READY kind=1 glyph=9 width=24 frames=6
+[179002906] SPR_READY kind=1 glyph=10 width=24 frames=6
+[179002921] SPR_READY kind=1 glyph=11 width=30 frames=6
+[179003109] PAINT_ENTER enabled=1 x=46115 y=103456 height=92
+[211873312] PAINT_ENTER enabled=1 x=52032 y=101696 height=92
+[211873312] LOAD ini=1
+[211873343] SPR_READY kind=0 glyph=0 width=24 frames=6
+[211873343] SPR_READY kind=0 glyph=1 width=24 frames=6
+[211873359] SPR_READY kind=0 glyph=2 width=24 frames=6
+[211873359] SPR_READY kind=0 glyph=3 width=24 frames=6
+[211873359] SPR_READY kind=0 glyph=4 width=24 frames=6
+[211873375] SPR_READY kind=0 glyph=5 width=24 frames=6
+[211873375] SPR_READY kind=0 glyph=6 width=24 frames=6
+[211873390] SPR_READY kind=0 glyph=7 width=24 frames=6
+[211873390] SPR_READY kind=0 glyph=8 width=24 frames=6
+[211873406] SPR_READY kind=0 glyph=9 width=24 frames=6
+[211873406] SPR_READY kind=0 glyph=10 width=24 frames=6
+[211873406] SPR_READY kind=0 glyph=11 width=83 frames=6
+[211873421] SPR_READY kind=1 glyph=0 width=24 frames=6
+[211873421] SPR_READY kind=1 glyph=1 width=24 frames=6
+[211873421] SPR_READY kind=1 glyph=2 width=24 frames=6
+[211873421] SPR_READY kind=1 glyph=3 width=24 frames=6
+[211873437] SPR_READY kind=1 glyph=4 width=24 frames=6
+[211873437] SPR_READY kind=1 glyph=5 width=24 frames=6
+[211873437] SPR_READY kind=1 glyph=6 width=24 frames=6
+[211873437] SPR_READY kind=1 glyph=7 width=24 frames=6
+[211873437] SPR_READY kind=1 glyph=8 width=24 frames=6
+[211873437] SPR_READY kind=1 glyph=9 width=24 frames=6
+[211873453] SPR_READY kind=1 glyph=10 width=24 frames=6
+[211873453] SPR_READY kind=1 glyph=11 width=30 frames=6
+[211873812] PAINT_ENTER enabled=1 x=52032 y=101696 height=92
+[214417109] PAINT_ENTER enabled=1 x=51538 y=106650 height=92
+[214417109] LOAD ini=1
+[214417109] SPR_READY kind=0 glyph=0 width=24 frames=6
+[214417109] SPR_READY kind=0 glyph=1 width=24 frames=6
+[214417109] SPR_READY kind=0 glyph=2 width=24 frames=6
+[214417109] SPR_READY kind=0 glyph=3 width=24 frames=6
+[214417109] SPR_READY kind=0 glyph=4 width=24 frames=6
+[214417109] SPR_READY kind=0 glyph=5 width=24 frames=6
+[214417109] SPR_READY kind=0 glyph=6 width=24 frames=6
+[214417109] SPR_READY kind=0 glyph=7 width=24 frames=6
+[214417109] SPR_READY kind=0 glyph=8 width=24 frames=6
+[214417109] SPR_READY kind=0 glyph=9 width=24 frames=6
+[214417109] SPR_READY kind=0 glyph=10 width=24 frames=6
+[214417109] SPR_READY kind=0 glyph=11 width=83 frames=6
+[214417125] SPR_READY kind=1 glyph=0 width=24 frames=6
+[214417125] SPR_READY kind=1 glyph=1 width=24 frames=6
+[214417125] SPR_READY kind=1 glyph=2 width=24 frames=6
+[214417125] SPR_READY kind=1 glyph=3 width=24 frames=6
+[214417125] SPR_READY kind=1 glyph=4 width=24 frames=6
+[214417125] SPR_READY kind=1 glyph=5 width=24 frames=6
+[214417125] SPR_READY kind=1 glyph=6 width=24 frames=6
+[214417125] SPR_READY kind=1 glyph=7 width=24 frames=6
+[214417125] SPR_READY kind=1 glyph=8 width=24 frames=6
+[214417125] SPR_READY kind=1 glyph=9 width=24 frames=6
+[214417125] SPR_READY kind=1 glyph=10 width=24 frames=6
+[214417125] SPR_READY kind=1 glyph=11 width=30 frames=6
+[214417156] PAINT_ENTER enabled=1 x=51538 y=106650 height=92
+[217160500] PAINT_ENTER enabled=1 x=51647 y=106708 height=92
+[217160531] LOAD ini=1
+[217160531] SPR_READY kind=0 glyph=0 width=24 frames=6
+[217160562] SPR_READY kind=0 glyph=1 width=24 frames=6
+[217160578] SPR_READY kind=0 glyph=2 width=24 frames=6
+[217160593] SPR_READY kind=0 glyph=3 width=24 frames=6
+[217160593] SPR_READY kind=0 glyph=4 width=24 frames=6
+[217160609] SPR_READY kind=0 glyph=5 width=24 frames=6
+[217160609] SPR_READY kind=0 glyph=6 width=24 frames=6
+[217160640] SPR_READY kind=0 glyph=7 width=24 frames=6
+[217160640] SPR_READY kind=0 glyph=8 width=24 frames=6
+[217160671] SPR_READY kind=0 glyph=9 width=24 frames=6
+[217160671] SPR_READY kind=0 glyph=10 width=24 frames=6
+[217160671] SPR_READY kind=0 glyph=11 width=83 frames=6
+[217160687] SPR_READY kind=1 glyph=0 width=24 frames=6
+[217160687] SPR_READY kind=1 glyph=1 width=24 frames=6
+[217160687] SPR_READY kind=1 glyph=2 width=24 frames=6
+[217160687] SPR_READY kind=1 glyph=3 width=24 frames=6
+[217160703] SPR_READY kind=1 glyph=4 width=24 frames=6
+[217160703] SPR_READY kind=1 glyph=5 width=24 frames=6
+[217160703] SPR_READY kind=1 glyph=6 width=24 frames=6
+[217160718] SPR_READY kind=1 glyph=7 width=24 frames=6
+[217160718] SPR_READY kind=1 glyph=8 width=24 frames=6
+[217160718] SPR_READY kind=1 glyph=9 width=24 frames=6
+[217160718] SPR_READY kind=1 glyph=10 width=24 frames=6
+[217160765] SPR_READY kind=1 glyph=11 width=30 frames=6
+[217160937] PAINT_ENTER enabled=1 x=51647 y=106708 height=92
+[218458234] PAINT_ENTER enabled=1 x=52042 y=102894 height=84
+[218458234] LOAD ini=1
+[218458234] SPR_READY kind=0 glyph=0 width=24 frames=6
+[218458234] SPR_READY kind=0 glyph=1 width=24 frames=6
+[218458234] SPR_READY kind=0 glyph=2 width=24 frames=6
+[218458234] SPR_READY kind=0 glyph=3 width=24 frames=6
+[218458234] SPR_READY kind=0 glyph=4 width=24 frames=6
+[218458234] SPR_READY kind=0 glyph=5 width=24 frames=6
+[218458234] SPR_READY kind=0 glyph=6 width=24 frames=6
+[218458234] SPR_READY kind=0 glyph=7 width=24 frames=6
+[218458234] SPR_READY kind=0 glyph=8 width=24 frames=6
+[218458234] SPR_READY kind=0 glyph=9 width=24 frames=6
+[218458234] SPR_READY kind=0 glyph=10 width=24 frames=6
+[218458234] SPR_READY kind=0 glyph=11 width=83 frames=6
+[218458234] SPR_READY kind=1 glyph=0 width=24 frames=6
+[218458234] SPR_READY kind=1 glyph=1 width=24 frames=6
+[218458234] SPR_READY kind=1 glyph=2 width=24 frames=6
+[218458234] SPR_READY kind=1 glyph=3 width=24 frames=6
+[218458234] SPR_READY kind=1 glyph=4 width=24 frames=6
+[218458234] SPR_READY kind=1 glyph=5 width=24 frames=6
+[218458234] SPR_READY kind=1 glyph=6 width=24 frames=6
+[218458234] SPR_READY kind=1 glyph=7 width=24 frames=6
+[218458234] SPR_READY kind=1 glyph=8 width=24 frames=6
+[218458250] SPR_READY kind=1 glyph=9 width=24 frames=6
+[218458250] SPR_READY kind=1 glyph=10 width=24 frames=6
+[218458250] SPR_READY kind=1 glyph=11 width=30 frames=6
+[218458265] PAINT_ENTER enabled=1 x=52042 y=102894 height=84
+[220378062] PAINT_ENTER enabled=1 x=51906 y=107014 height=92
+[220378062] LOAD ini=1
+[220378062] SPR_READY kind=0 glyph=0 width=24 frames=6
+[220378062] SPR_READY kind=0 glyph=1 width=24 frames=6
+[220378062] SPR_READY kind=0 glyph=2 width=24 frames=6
+[220378062] SPR_READY kind=0 glyph=3 width=24 frames=6
+[220378062] SPR_READY kind=0 glyph=4 width=24 frames=6
+[220378062] SPR_READY kind=0 glyph=5 width=24 frames=6
+[220378062] SPR_READY kind=0 glyph=6 width=24 frames=6
+[220378062] SPR_READY kind=0 glyph=7 width=24 frames=6
+[220378062] SPR_READY kind=0 glyph=8 width=24 frames=6
+[220378062] SPR_READY kind=0 glyph=9 width=24 frames=6
+[220378062] SPR_READY kind=0 glyph=10 width=24 frames=6
+[220378062] SPR_READY kind=0 glyph=11 width=83 frames=6
+[220378062] SPR_READY kind=1 glyph=0 width=24 frames=6
+[220378062] SPR_READY kind=1 glyph=1 width=24 frames=6
+[220378062] SPR_READY kind=1 glyph=2 width=24 frames=6
+[220378062] SPR_READY kind=1 glyph=3 width=24 frames=6
+[220378062] SPR_READY kind=1 glyph=4 width=24 frames=6
+[220378062] SPR_READY kind=1 glyph=5 width=24 frames=6
+[220378062] SPR_READY kind=1 glyph=6 width=24 frames=6
+[220378062] SPR_READY kind=1 glyph=7 width=24 frames=6
+[220378062] SPR_READY kind=1 glyph=8 width=24 frames=6
+[220378062] SPR_READY kind=1 glyph=9 width=24 frames=6
+[220378062] SPR_READY kind=1 glyph=10 width=24 frames=6
+[220378062] SPR_READY kind=1 glyph=11 width=30 frames=6
+[220378156] PAINT_ENTER enabled=1 x=51906 y=107014 height=92
+[220706781] PAINT_ENTER enabled=1 x=52242 y=101717 height=92
+[220706781] LOAD ini=1
+[220706781] SPR_READY kind=0 glyph=0 width=24 frames=6
+[220706781] SPR_READY kind=0 glyph=1 width=24 frames=6
+[220706781] SPR_READY kind=0 glyph=2 width=24 frames=6
+[220706781] SPR_READY kind=0 glyph=3 width=24 frames=6
+[220706781] SPR_READY kind=0 glyph=4 width=24 frames=6
+[220706781] SPR_READY kind=0 glyph=5 width=24 frames=6
+[220706781] SPR_READY kind=0 glyph=6 width=24 frames=6
+[220706781] SPR_READY kind=0 glyph=7 width=24 frames=6
+[220706781] SPR_READY kind=0 glyph=8 width=24 frames=6
+[220706781] SPR_READY kind=0 glyph=9 width=24 frames=6
+[220706781] SPR_READY kind=0 glyph=10 width=24 frames=6
+[220706781] SPR_READY kind=0 glyph=11 width=83 frames=6
+[220706781] SPR_READY kind=1 glyph=0 width=24 frames=6
+[220706781] SPR_READY kind=1 glyph=1 width=24 frames=6
+[220706781] SPR_READY kind=1 glyph=2 width=24 frames=6
+[220706781] SPR_READY kind=1 glyph=3 width=24 frames=6
+[220706781] SPR_READY kind=1 glyph=4 width=24 frames=6
+[220706781] SPR_READY kind=1 glyph=5 width=24 frames=6
+[220706781] SPR_READY kind=1 glyph=6 width=24 frames=6
+[220706781] SPR_READY kind=1 glyph=7 width=24 frames=6
+[220706781] SPR_READY kind=1 glyph=8 width=24 frames=6
+[220706781] SPR_READY kind=1 glyph=9 width=24 frames=6
+[220706781] SPR_READY kind=1 glyph=10 width=24 frames=6
+[220706781] SPR_READY kind=1 glyph=11 width=30 frames=6
+[220706812] PAINT_ENTER enabled=1 x=52242 y=101717 height=92
+[299362468] PAINT_ENTER enabled=1 x=51436 y=102538 height=92
+[299362484] LOAD ini=1
+[299362484] SPR_READY kind=0 glyph=0 width=24 frames=6
+[299362500] SPR_READY kind=0 glyph=1 width=24 frames=6
+[299362500] SPR_READY kind=0 glyph=2 width=24 frames=6
+[299362500] SPR_READY kind=0 glyph=3 width=24 frames=6
+[299362500] SPR_READY kind=0 glyph=4 width=24 frames=6
+[299362515] SPR_READY kind=0 glyph=5 width=24 frames=6
+[299362515] SPR_READY kind=0 glyph=6 width=24 frames=6
+[299362531] SPR_READY kind=0 glyph=7 width=24 frames=6
+[299362531] SPR_READY kind=0 glyph=8 width=24 frames=6
+[299362546] SPR_READY kind=0 glyph=9 width=24 frames=6
+[299362546] SPR_READY kind=0 glyph=10 width=24 frames=6
+[299362546] SPR_READY kind=0 glyph=11 width=83 frames=6
+[299362546] SPR_READY kind=1 glyph=0 width=24 frames=6
+[299362546] SPR_READY kind=1 glyph=1 width=24 frames=6
+[299362546] SPR_READY kind=1 glyph=2 width=24 frames=6
+[299362546] SPR_READY kind=1 glyph=3 width=24 frames=6
+[299362562] SPR_READY kind=1 glyph=4 width=24 frames=6
+[299362562] SPR_READY kind=1 glyph=5 width=24 frames=6
+[299362562] SPR_READY kind=1 glyph=6 width=24 frames=6
+[299362562] SPR_READY kind=1 glyph=7 width=24 frames=6
+[299362562] SPR_READY kind=1 glyph=8 width=24 frames=6
+[299362562] SPR_READY kind=1 glyph=9 width=24 frames=6
+[299362562] SPR_READY kind=1 glyph=10 width=24 frames=6
+[299362578] SPR_READY kind=1 glyph=11 width=30 frames=6
+[299362765] PAINT_ENTER enabled=1 x=51436 y=102538 height=92
+[300870656] PAINT_ENTER enabled=1 x=46189 y=103142 height=92
+[300870656] LOAD ini=1
+[300870656] SPR_READY kind=0 glyph=0 width=24 frames=6
+[300870656] SPR_READY kind=0 glyph=1 width=24 frames=6
+[300870656] SPR_READY kind=0 glyph=2 width=24 frames=6
+[300870656] SPR_READY kind=0 glyph=3 width=24 frames=6
+[300870656] SPR_READY kind=0 glyph=4 width=24 frames=6
+[300870656] SPR_READY kind=0 glyph=5 width=24 frames=6
+[300870656] SPR_READY kind=0 glyph=6 width=24 frames=6
+[300870656] SPR_READY kind=0 glyph=7 width=24 frames=6
+[300870656] SPR_READY kind=0 glyph=8 width=24 frames=6
+[300870656] SPR_READY kind=0 glyph=9 width=24 frames=6
+[300870656] SPR_READY kind=0 glyph=10 width=24 frames=6
+[300870656] SPR_READY kind=0 glyph=11 width=83 frames=6
+[300870656] SPR_READY kind=1 glyph=0 width=24 frames=6
+[300870656] SPR_READY kind=1 glyph=1 width=24 frames=6
+[300870656] SPR_READY kind=1 glyph=2 width=24 frames=6
+[300870656] SPR_READY kind=1 glyph=3 width=24 frames=6
+[300870656] SPR_READY kind=1 glyph=4 width=24 frames=6
+[300870656] SPR_READY kind=1 glyph=5 width=24 frames=6
+[300870656] SPR_READY kind=1 glyph=6 width=24 frames=6
+[300870656] SPR_READY kind=1 glyph=7 width=24 frames=6
+[300870656] SPR_READY kind=1 glyph=8 width=24 frames=6
+[300870656] SPR_READY kind=1 glyph=9 width=24 frames=6
+[300870656] SPR_READY kind=1 glyph=10 width=24 frames=6
+[300870656] SPR_READY kind=1 glyph=11 width=30 frames=6
+[300870671] PAINT_ENTER enabled=1 x=46189 y=103142 height=92
+[308218468] PAINT_ENTER enabled=1 x=32424 y=74301 height=92
+[308218828] LOAD ini=1
+[308219781] SPR_READY kind=0 glyph=0 width=24 frames=6
+[308219906] SPR_READY kind=0 glyph=1 width=24 frames=6
+[308219906] SPR_READY kind=0 glyph=2 width=24 frames=6
+[308219921] SPR_READY kind=0 glyph=3 width=24 frames=6
+[308219937] SPR_READY kind=0 glyph=4 width=24 frames=6
+[308220031] SPR_READY kind=0 glyph=5 width=24 frames=6
+[308220031] SPR_READY kind=0 glyph=6 width=24 frames=6
+[308220046] SPR_READY kind=0 glyph=7 width=24 frames=6
+[308220046] SPR_READY kind=0 glyph=8 width=24 frames=6
+[308220062] SPR_READY kind=0 glyph=9 width=24 frames=6
+[308220062] SPR_READY kind=0 glyph=10 width=24 frames=6
+[308220062] SPR_READY kind=0 glyph=11 width=83 frames=6
+[308220078] SPR_READY kind=1 glyph=0 width=24 frames=6
+[308220078] SPR_READY kind=1 glyph=1 width=24 frames=6
+[308220078] SPR_READY kind=1 glyph=2 width=24 frames=6
+[308220078] SPR_READY kind=1 glyph=3 width=24 frames=6
+[308220078] SPR_READY kind=1 glyph=4 width=24 frames=6
+[308220078] SPR_READY kind=1 glyph=5 width=24 frames=6
+[308220093] SPR_READY kind=1 glyph=6 width=24 frames=6
+[308220093] SPR_READY kind=1 glyph=7 width=24 frames=6
+[308220093] SPR_READY kind=1 glyph=8 width=24 frames=6
+[308220093] SPR_READY kind=1 glyph=9 width=24 frames=6
+[308220093] SPR_READY kind=1 glyph=10 width=24 frames=6
+[308220109] SPR_READY kind=1 glyph=11 width=30 frames=6
+[308222937] PAINT_ENTER enabled=1 x=32424 y=74301 height=92
+[319148328] PAINT_ENTER enabled=1 x=31353 y=85014 height=92
+[319148343] LOAD ini=1
+[319148375] SPR_READY kind=0 glyph=0 width=24 frames=6
+[319148375] SPR_READY kind=0 glyph=1 width=24 frames=6
+[319148375] SPR_READY kind=0 glyph=2 width=24 frames=6
+[319148375] SPR_READY kind=0 glyph=3 width=24 frames=6
+[319148375] SPR_READY kind=0 glyph=4 width=24 frames=6
+[319148390] SPR_READY kind=0 glyph=5 width=24 frames=6
+[319148390] SPR_READY kind=0 glyph=6 width=24 frames=6
+[319148406] SPR_READY kind=0 glyph=7 width=24 frames=6
+[319148406] SPR_READY kind=0 glyph=8 width=24 frames=6
+[319148421] SPR_READY kind=0 glyph=9 width=24 frames=6
+[319148421] SPR_READY kind=0 glyph=10 width=24 frames=6
+[319148421] SPR_READY kind=0 glyph=11 width=83 frames=6
+[319148421] SPR_READY kind=1 glyph=0 width=24 frames=6
+[319148437] SPR_READY kind=1 glyph=1 width=24 frames=6
+[319148437] SPR_READY kind=1 glyph=2 width=24 frames=6
+[319148437] SPR_READY kind=1 glyph=3 width=24 frames=6
+[319148437] SPR_READY kind=1 glyph=4 width=24 frames=6
+[319148437] SPR_READY kind=1 glyph=5 width=24 frames=6
+[319148437] SPR_READY kind=1 glyph=6 width=24 frames=6
+[319148453] SPR_READY kind=1 glyph=7 width=24 frames=6
+[319148453] SPR_READY kind=1 glyph=8 width=24 frames=6
+[319148453] SPR_READY kind=1 glyph=9 width=24 frames=6
+[319148453] SPR_READY kind=1 glyph=10 width=24 frames=6
+[319148468] SPR_READY kind=1 glyph=11 width=30 frames=6
+[319148671] PAINT_ENTER enabled=1 x=31353 y=85014 height=92
+[320531171] PAINT_ENTER enabled=1 x=31442 y=85713 height=92
+[320531171] LOAD ini=1
+[320531171] SPR_READY kind=0 glyph=0 width=24 frames=6
+[320531171] SPR_READY kind=0 glyph=1 width=24 frames=6
+[320531171] SPR_READY kind=0 glyph=2 width=24 frames=6
+[320531171] SPR_READY kind=0 glyph=3 width=24 frames=6
+[320531171] SPR_READY kind=0 glyph=4 width=24 frames=6
+[320531171] SPR_READY kind=0 glyph=5 width=24 frames=6
+[320531171] SPR_READY kind=0 glyph=6 width=24 frames=6
+[320531171] SPR_READY kind=0 glyph=7 width=24 frames=6
+[320531171] SPR_READY kind=0 glyph=8 width=24 frames=6
+[320531171] SPR_READY kind=0 glyph=9 width=24 frames=6
+[320531171] SPR_READY kind=0 glyph=10 width=24 frames=6
+[320531171] SPR_READY kind=0 glyph=11 width=83 frames=6
+[320531171] SPR_READY kind=1 glyph=0 width=24 frames=6
+[320531171] SPR_READY kind=1 glyph=1 width=24 frames=6
+[320531171] SPR_READY kind=1 glyph=2 width=24 frames=6
+[320531171] SPR_READY kind=1 glyph=3 width=24 frames=6
+[320531171] SPR_READY kind=1 glyph=4 width=24 frames=6
+[320531171] SPR_READY kind=1 glyph=5 width=24 frames=6
+[320531171] SPR_READY kind=1 glyph=6 width=24 frames=6
+[320531171] SPR_READY kind=1 glyph=7 width=24 frames=6
+[320531171] SPR_READY kind=1 glyph=8 width=24 frames=6
+[320531171] SPR_READY kind=1 glyph=9 width=24 frames=6
+[320531171] SPR_READY kind=1 glyph=10 width=24 frames=6
+[320531171] SPR_READY kind=1 glyph=11 width=30 frames=6
+[320531187] PAINT_ENTER enabled=1 x=31442 y=85713 height=92
+[320953906] PAINT_ENTER enabled=1 x=31442 y=85713 height=92
+[320953906] LOAD ini=1
+[320953906] SPR_READY kind=0 glyph=0 width=24 frames=6
+[320953906] SPR_READY kind=0 glyph=1 width=24 frames=6
+[320953906] SPR_READY kind=0 glyph=2 width=24 frames=6
+[320953906] SPR_READY kind=0 glyph=3 width=24 frames=6
+[320953906] SPR_READY kind=0 glyph=4 width=24 frames=6
+[320953906] SPR_READY kind=0 glyph=5 width=24 frames=6
+[320953906] SPR_READY kind=0 glyph=6 width=24 frames=6
+[320953906] SPR_READY kind=0 glyph=7 width=24 frames=6
+[320953906] SPR_READY kind=0 glyph=8 width=24 frames=6
+[320953906] SPR_READY kind=0 glyph=9 width=24 frames=6
+[320953906] SPR_READY kind=0 glyph=10 width=24 frames=6
+[320953906] SPR_READY kind=0 glyph=11 width=83 frames=6
+[320953906] SPR_READY kind=1 glyph=0 width=24 frames=6
+[320953906] SPR_READY kind=1 glyph=1 width=24 frames=6
+[320953906] SPR_READY kind=1 glyph=2 width=24 frames=6
+[320953906] SPR_READY kind=1 glyph=3 width=24 frames=6
+[320953906] SPR_READY kind=1 glyph=4 width=24 frames=6
+[320953906] SPR_READY kind=1 glyph=5 width=24 frames=6
+[320953906] SPR_READY kind=1 glyph=6 width=24 frames=6
+[320953906] SPR_READY kind=1 glyph=7 width=24 frames=6
+[320953906] SPR_READY kind=1 glyph=8 width=24 frames=6
+[320953906] SPR_READY kind=1 glyph=9 width=24 frames=6
+[320953906] SPR_READY kind=1 glyph=10 width=24 frames=6
+[320953906] SPR_READY kind=1 glyph=11 width=30 frames=6
+[320953921] PAINT_ENTER enabled=1 x=31442 y=85713 height=92
+[321550937] PAINT_ENTER enabled=1 x=31799 y=85890 height=92
+[321550937] LOAD ini=1
+[321550937] SPR_READY kind=0 glyph=0 width=24 frames=6
+[321550937] SPR_READY kind=0 glyph=1 width=24 frames=6
+[321550937] SPR_READY kind=0 glyph=2 width=24 frames=6
+[321550937] SPR_READY kind=0 glyph=3 width=24 frames=6
+[321550937] SPR_READY kind=0 glyph=4 width=24 frames=6
+[321550937] SPR_READY kind=0 glyph=5 width=24 frames=6
+[321550937] SPR_READY kind=0 glyph=6 width=24 frames=6
+[321550937] SPR_READY kind=0 glyph=7 width=24 frames=6
+[321550937] SPR_READY kind=0 glyph=8 width=24 frames=6
+[321550937] SPR_READY kind=0 glyph=9 width=24 frames=6
+[321550937] SPR_READY kind=0 glyph=10 width=24 frames=6
+[321550937] SPR_READY kind=0 glyph=11 width=83 frames=6
+[321550937] SPR_READY kind=1 glyph=0 width=24 frames=6
+[321550937] SPR_READY kind=1 glyph=1 width=24 frames=6
+[321550937] SPR_READY kind=1 glyph=2 width=24 frames=6
+[321550937] SPR_READY kind=1 glyph=3 width=24 frames=6
+[321550937] SPR_READY kind=1 glyph=4 width=24 frames=6
+[321550937] SPR_READY kind=1 glyph=5 width=24 frames=6
+[321550937] SPR_READY kind=1 glyph=6 width=24 frames=6
+[321550937] SPR_READY kind=1 glyph=7 width=24 frames=6
+[321550937] SPR_READY kind=1 glyph=8 width=24 frames=6
+[321550937] SPR_READY kind=1 glyph=9 width=24 frames=6
+[321550937] SPR_READY kind=1 glyph=10 width=24 frames=6
+[321550937] SPR_READY kind=1 glyph=11 width=30 frames=6
+[321550968] PAINT_ENTER enabled=1 x=31799 y=85890 height=92
+[323044187] PAINT_ENTER enabled=1 x=32149 y=86064 height=92
+[323044187] LOAD ini=1
+[323044187] SPR_READY kind=0 glyph=0 width=24 frames=6
+[323044187] SPR_READY kind=0 glyph=1 width=24 frames=6
+[323044187] SPR_READY kind=0 glyph=2 width=24 frames=6
+[323044187] SPR_READY kind=0 glyph=3 width=24 frames=6
+[323044187] SPR_READY kind=0 glyph=4 width=24 frames=6
+[323044187] SPR_READY kind=0 glyph=5 width=24 frames=6
+[323044187] SPR_READY kind=0 glyph=6 width=24 frames=6
+[323044187] SPR_READY kind=0 glyph=7 width=24 frames=6
+[323044187] SPR_READY kind=0 glyph=8 width=24 frames=6
+[323044187] SPR_READY kind=0 glyph=9 width=24 frames=6
+[323044187] SPR_READY kind=0 glyph=10 width=24 frames=6
+[323044187] SPR_READY kind=0 glyph=11 width=83 frames=6
+[323044187] SPR_READY kind=1 glyph=0 width=24 frames=6
+[323044187] SPR_READY kind=1 glyph=1 width=24 frames=6
+[323044187] SPR_READY kind=1 glyph=2 width=24 frames=6
+[323044187] SPR_READY kind=1 glyph=3 width=24 frames=6
+[323044187] SPR_READY kind=1 glyph=4 width=24 frames=6
+[323044187] SPR_READY kind=1 glyph=5 width=24 frames=6
+[323044187] SPR_READY kind=1 glyph=6 width=24 frames=6
+[323044187] SPR_READY kind=1 glyph=7 width=24 frames=6
+[323044187] SPR_READY kind=1 glyph=8 width=24 frames=6
+[323044187] SPR_READY kind=1 glyph=9 width=24 frames=6
+[323044187] SPR_READY kind=1 glyph=10 width=24 frames=6
+[323044187] SPR_READY kind=1 glyph=11 width=30 frames=6
+[323044203] PAINT_ENTER enabled=1 x=32149 y=86064 height=92
+[325885468] PAINT_ENTER enabled=1 x=32149 y=86064 height=92
+[325885500] LOAD ini=1
+[325885515] SPR_READY kind=0 glyph=0 width=24 frames=6
+[325885515] SPR_READY kind=0 glyph=1 width=24 frames=6
+[325885515] SPR_READY kind=0 glyph=2 width=24 frames=6
+[325885531] SPR_READY kind=0 glyph=3 width=24 frames=6
+[325885531] SPR_READY kind=0 glyph=4 width=24 frames=6
+[325885531] SPR_READY kind=0 glyph=5 width=24 frames=6
+[325885531] SPR_READY kind=0 glyph=6 width=24 frames=6
+[325885546] SPR_READY kind=0 glyph=7 width=24 frames=6
+[325885546] SPR_READY kind=0 glyph=8 width=24 frames=6
+[325885562] SPR_READY kind=0 glyph=9 width=24 frames=6
+[325885562] SPR_READY kind=0 glyph=10 width=24 frames=6
+[325885562] SPR_READY kind=0 glyph=11 width=83 frames=6
+[325885562] SPR_READY kind=1 glyph=0 width=24 frames=6
+[325885562] SPR_READY kind=1 glyph=1 width=24 frames=6
+[325885562] SPR_READY kind=1 glyph=2 width=24 frames=6
+[325885562] SPR_READY kind=1 glyph=3 width=24 frames=6
+[325885578] SPR_READY kind=1 glyph=4 width=24 frames=6
+[325885640] SPR_READY kind=1 glyph=5 width=24 frames=6
+[325885640] SPR_READY kind=1 glyph=6 width=24 frames=6
+[325885656] SPR_READY kind=1 glyph=7 width=24 frames=6
+[325885656] SPR_READY kind=1 glyph=8 width=24 frames=6
+[325885656] SPR_READY kind=1 glyph=9 width=24 frames=6
+[325885656] SPR_READY kind=1 glyph=10 width=24 frames=6
+[325885671] SPR_READY kind=1 glyph=11 width=30 frames=6
+[325885781] PAINT_ENTER enabled=1 x=32149 y=86064 height=92
+[326432765] PAINT_ENTER enabled=1 x=31905 y=86828 height=92
+[326432765] LOAD ini=1
+[326432765] SPR_READY kind=0 glyph=0 width=24 frames=6
+[326432765] SPR_READY kind=0 glyph=1 width=24 frames=6
+[326432765] SPR_READY kind=0 glyph=2 width=24 frames=6
+[326432765] SPR_READY kind=0 glyph=3 width=24 frames=6
+[326432781] SPR_READY kind=0 glyph=4 width=24 frames=6
+[326432781] SPR_READY kind=0 glyph=5 width=24 frames=6
+[326432781] SPR_READY kind=0 glyph=6 width=24 frames=6
+[326432781] SPR_READY kind=0 glyph=7 width=24 frames=6
+[326432781] SPR_READY kind=0 glyph=8 width=24 frames=6
+[326432781] SPR_READY kind=0 glyph=9 width=24 frames=6
+[326432781] SPR_READY kind=0 glyph=10 width=24 frames=6
+[326432781] SPR_READY kind=0 glyph=11 width=83 frames=6
+[326432781] SPR_READY kind=1 glyph=0 width=24 frames=6
+[326432781] SPR_READY kind=1 glyph=1 width=24 frames=6
+[326432781] SPR_READY kind=1 glyph=2 width=24 frames=6
+[326432781] SPR_READY kind=1 glyph=3 width=24 frames=6
+[326432781] SPR_READY kind=1 glyph=4 width=24 frames=6
+[326432781] SPR_READY kind=1 glyph=5 width=24 frames=6
+[326432781] SPR_READY kind=1 glyph=6 width=24 frames=6
+[326432781] SPR_READY kind=1 glyph=7 width=24 frames=6
+[326432781] SPR_READY kind=1 glyph=8 width=24 frames=6
+[326432781] SPR_READY kind=1 glyph=9 width=24 frames=6
+[326432781] SPR_READY kind=1 glyph=10 width=24 frames=6
+[326432781] SPR_READY kind=1 glyph=11 width=30 frames=6
+[326432812] PAINT_ENTER enabled=1 x=31905 y=86828 height=92
+[326972093] PAINT_ENTER enabled=1 x=31905 y=86828 height=92
+[326972125] LOAD ini=1
+[326972140] SPR_READY kind=0 glyph=0 width=24 frames=6
+[326972140] SPR_READY kind=0 glyph=1 width=24 frames=6
+[326972140] SPR_READY kind=0 glyph=2 width=24 frames=6
+[326972156] SPR_READY kind=0 glyph=3 width=24 frames=6
+[326972156] SPR_READY kind=0 glyph=4 width=24 frames=6
+[326972156] SPR_READY kind=0 glyph=5 width=24 frames=6
+[326972156] SPR_READY kind=0 glyph=6 width=24 frames=6
+[326972171] SPR_READY kind=0 glyph=7 width=24 frames=6
+[326972171] SPR_READY kind=0 glyph=8 width=24 frames=6
+[326972187] SPR_READY kind=0 glyph=9 width=24 frames=6
+[326972187] SPR_READY kind=0 glyph=10 width=24 frames=6
+[326972203] SPR_READY kind=0 glyph=11 width=83 frames=6
+[326972203] SPR_READY kind=1 glyph=0 width=24 frames=6
+[326972203] SPR_READY kind=1 glyph=1 width=24 frames=6
+[326972203] SPR_READY kind=1 glyph=2 width=24 frames=6
+[326972203] SPR_READY kind=1 glyph=3 width=24 frames=6
+[326972218] SPR_READY kind=1 glyph=4 width=24 frames=6
+[326972218] SPR_READY kind=1 glyph=5 width=24 frames=6
+[326972218] SPR_READY kind=1 glyph=6 width=24 frames=6
+[326972234] SPR_READY kind=1 glyph=7 width=24 frames=6
+[326972234] SPR_READY kind=1 glyph=8 width=24 frames=6
+[326972234] SPR_READY kind=1 glyph=9 width=24 frames=6
+[326972234] SPR_READY kind=1 glyph=10 width=24 frames=6
+[326972281] SPR_READY kind=1 glyph=11 width=30 frames=6
+[326972359] PAINT_ENTER enabled=1 x=31905 y=86828 height=92
+[327597109] PAINT_ENTER enabled=1 x=31905 y=86828 height=92
+[327597109] LOAD ini=1
+[327597109] SPR_READY kind=0 glyph=0 width=24 frames=6
+[327597109] SPR_READY kind=0 glyph=1 width=24 frames=6
+[327597109] SPR_READY kind=0 glyph=2 width=24 frames=6
+[327597109] SPR_READY kind=0 glyph=3 width=24 frames=6
+[327597109] SPR_READY kind=0 glyph=4 width=24 frames=6
+[327597109] SPR_READY kind=0 glyph=5 width=24 frames=6
+[327597109] SPR_READY kind=0 glyph=6 width=24 frames=6
+[327597109] SPR_READY kind=0 glyph=7 width=24 frames=6
+[327597109] SPR_READY kind=0 glyph=8 width=24 frames=6
+[327597109] SPR_READY kind=0 glyph=9 width=24 frames=6
+[327597109] SPR_READY kind=0 glyph=10 width=24 frames=6
+[327597109] SPR_READY kind=0 glyph=11 width=83 frames=6
+[327597109] SPR_READY kind=1 glyph=0 width=24 frames=6
+[327597109] SPR_READY kind=1 glyph=1 width=24 frames=6
+[327597109] SPR_READY kind=1 glyph=2 width=24 frames=6
+[327597109] SPR_READY kind=1 glyph=3 width=24 frames=6
+[327597109] SPR_READY kind=1 glyph=4 width=24 frames=6
+[327597109] SPR_READY kind=1 glyph=5 width=24 frames=6
+[327597109] SPR_READY kind=1 glyph=6 width=24 frames=6
+[327597109] SPR_READY kind=1 glyph=7 width=24 frames=6
+[327597109] SPR_READY kind=1 glyph=8 width=24 frames=6
+[327597109] SPR_READY kind=1 glyph=9 width=24 frames=6
+[327597109] SPR_READY kind=1 glyph=10 width=24 frames=6
+[327597109] SPR_READY kind=1 glyph=11 width=30 frames=6
+[327597125] PAINT_ENTER enabled=1 x=31905 y=86828 height=92
+[327835437] PAINT_ENTER enabled=1 x=31905 y=86828 height=92
+[327835437] LOAD ini=1
+[327835437] SPR_READY kind=0 glyph=0 width=24 frames=6
+[327835437] SPR_READY kind=0 glyph=1 width=24 frames=6
+[327835437] SPR_READY kind=0 glyph=2 width=24 frames=6
+[327835437] SPR_READY kind=0 glyph=3 width=24 frames=6
+[327835437] SPR_READY kind=0 glyph=4 width=24 frames=6
+[327835437] SPR_READY kind=0 glyph=5 width=24 frames=6
+[327835437] SPR_READY kind=0 glyph=6 width=24 frames=6
+[327835437] SPR_READY kind=0 glyph=7 width=24 frames=6
+[327835437] SPR_READY kind=0 glyph=8 width=24 frames=6
+[327835437] SPR_READY kind=0 glyph=9 width=24 frames=6
+[327835437] SPR_READY kind=0 glyph=10 width=24 frames=6
+[327835437] SPR_READY kind=0 glyph=11 width=83 frames=6
+[327835437] SPR_READY kind=1 glyph=0 width=24 frames=6
+[327835437] SPR_READY kind=1 glyph=1 width=24 frames=6
+[327835437] SPR_READY kind=1 glyph=2 width=24 frames=6
+[327835437] SPR_READY kind=1 glyph=3 width=24 frames=6
+[327835437] SPR_READY kind=1 glyph=4 width=24 frames=6
+[327835437] SPR_READY kind=1 glyph=5 width=24 frames=6
+[327835437] SPR_READY kind=1 glyph=6 width=24 frames=6
+[327835437] SPR_READY kind=1 glyph=7 width=24 frames=6
+[327835437] SPR_READY kind=1 glyph=8 width=24 frames=6
+[327835437] SPR_READY kind=1 glyph=9 width=24 frames=6
+[327835437] SPR_READY kind=1 glyph=10 width=24 frames=6
+[327835437] SPR_READY kind=1 glyph=11 width=30 frames=6
+[327835453] PAINT_ENTER enabled=1 x=31905 y=86828 height=92
+[327925625] PAINT_ENTER enabled=1 x=32026 y=86890 height=92
+[327925625] LOAD ini=1
+[327925625] SPR_READY kind=0 glyph=0 width=24 frames=6
+[327925625] SPR_READY kind=0 glyph=1 width=24 frames=6
+[327925625] SPR_READY kind=0 glyph=2 width=24 frames=6
+[327925625] SPR_READY kind=0 glyph=3 width=24 frames=6
+[327925625] SPR_READY kind=0 glyph=4 width=24 frames=6
+[327925625] SPR_READY kind=0 glyph=5 width=24 frames=6
+[327925625] SPR_READY kind=0 glyph=6 width=24 frames=6
+[327925625] SPR_READY kind=0 glyph=7 width=24 frames=6
+[327925625] SPR_READY kind=0 glyph=8 width=24 frames=6
+[327925625] SPR_READY kind=0 glyph=9 width=24 frames=6
+[327925625] SPR_READY kind=0 glyph=10 width=24 frames=6
+[327925625] SPR_READY kind=0 glyph=11 width=83 frames=6
+[327925625] SPR_READY kind=1 glyph=0 width=24 frames=6
+[327925625] SPR_READY kind=1 glyph=1 width=24 frames=6
+[327925625] SPR_READY kind=1 glyph=2 width=24 frames=6
+[327925625] SPR_READY kind=1 glyph=3 width=24 frames=6
+[327925625] SPR_READY kind=1 glyph=4 width=24 frames=6
+[327925625] SPR_READY kind=1 glyph=5 width=24 frames=6
+[327925625] SPR_READY kind=1 glyph=6 width=24 frames=6
+[327925625] SPR_READY kind=1 glyph=7 width=24 frames=6
+[327925625] SPR_READY kind=1 glyph=8 width=24 frames=6
+[327925625] SPR_READY kind=1 glyph=9 width=24 frames=6
+[327925625] SPR_READY kind=1 glyph=10 width=24 frames=6
+[327925625] SPR_READY kind=1 glyph=11 width=30 frames=6
+[327925640] PAINT_ENTER enabled=1 x=32026 y=86890 height=92
+[392837187] PAINT_ENTER enabled=1 x=51213 y=100724 height=92
+[392837203] LOAD ini=1
+[392837265] SPR_READY kind=0 glyph=0 width=24 frames=6
+[392837265] SPR_READY kind=0 glyph=1 width=24 frames=6
+[392837265] SPR_READY kind=0 glyph=2 width=24 frames=6
+[392837281] SPR_READY kind=0 glyph=3 width=24 frames=6
+[392837281] SPR_READY kind=0 glyph=4 width=24 frames=6
+[392837296] SPR_READY kind=0 glyph=5 width=24 frames=6
+[392837296] SPR_READY kind=0 glyph=6 width=24 frames=6
+[392837328] SPR_READY kind=0 glyph=7 width=24 frames=6
+[392837328] SPR_READY kind=0 glyph=8 width=24 frames=6
+[392837375] SPR_READY kind=0 glyph=9 width=24 frames=6
+[392837375] SPR_READY kind=0 glyph=10 width=24 frames=6
+[392837390] SPR_READY kind=0 glyph=11 width=83 frames=6
+[392837390] SPR_READY kind=1 glyph=0 width=24 frames=6
+[392837390] SPR_READY kind=1 glyph=1 width=24 frames=6
+[392837390] SPR_READY kind=1 glyph=2 width=24 frames=6
+[392837390] SPR_READY kind=1 glyph=3 width=24 frames=6
+[392837406] SPR_READY kind=1 glyph=4 width=24 frames=6
+[392837468] SPR_READY kind=1 glyph=5 width=24 frames=6
+[392837468] SPR_READY kind=1 glyph=6 width=24 frames=6
+[392837515] SPR_READY kind=1 glyph=7 width=24 frames=6
+[392837515] SPR_READY kind=1 glyph=8 width=24 frames=6
+[392837515] SPR_READY kind=1 glyph=9 width=24 frames=6
+[392837515] SPR_READY kind=1 glyph=10 width=24 frames=6
+[392837625] SPR_READY kind=1 glyph=11 width=30 frames=6
+[392838468] PAINT_ENTER enabled=1 x=51213 y=100724 height=92
+[402158125] PAINT_ENTER enabled=1 x=51262 y=100506 height=92
+[402158140] LOAD ini=1
+[402158156] SPR_READY kind=0 glyph=0 width=24 frames=6
+[402158156] SPR_READY kind=0 glyph=1 width=24 frames=6
+[402158156] SPR_READY kind=0 glyph=2 width=24 frames=6
+[402158171] SPR_READY kind=0 glyph=3 width=24 frames=6
+[402158171] SPR_READY kind=0 glyph=4 width=24 frames=6
+[402158171] SPR_READY kind=0 glyph=5 width=24 frames=6
+[402158171] SPR_READY kind=0 glyph=6 width=24 frames=6
+[402158187] SPR_READY kind=0 glyph=7 width=24 frames=6
+[402158187] SPR_READY kind=0 glyph=8 width=24 frames=6
+[402158203] SPR_READY kind=0 glyph=9 width=24 frames=6
+[402158203] SPR_READY kind=0 glyph=10 width=24 frames=6
+[402158203] SPR_READY kind=0 glyph=11 width=83 frames=6
+[402158203] SPR_READY kind=1 glyph=0 width=24 frames=6
+[402158203] SPR_READY kind=1 glyph=1 width=24 frames=6
+[402158218] SPR_READY kind=1 glyph=2 width=24 frames=6
+[402158218] SPR_READY kind=1 glyph=3 width=24 frames=6
+[402158218] SPR_READY kind=1 glyph=4 width=24 frames=6
+[402158218] SPR_READY kind=1 glyph=5 width=24 frames=6
+[402158218] SPR_READY kind=1 glyph=6 width=24 frames=6
+[402158234] SPR_READY kind=1 glyph=7 width=24 frames=6
+[402158234] SPR_READY kind=1 glyph=8 width=24 frames=6
+[402158234] SPR_READY kind=1 glyph=9 width=24 frames=6
+[402158234] SPR_READY kind=1 glyph=10 width=24 frames=6
+[402158250] SPR_READY kind=1 glyph=11 width=30 frames=6
+[402158421] PAINT_ENTER enabled=1 x=51262 y=100506 height=92
+[491490312] PAINT_ENTER enabled=1 x=51267 y=100860 height=92
+[491490328] LOAD ini=1
+[491490343] SPR_READY kind=0 glyph=0 width=24 frames=6
+[491490343] SPR_READY kind=0 glyph=1 width=24 frames=6
+[491490343] SPR_READY kind=0 glyph=2 width=24 frames=6
+[491490375] SPR_READY kind=0 glyph=3 width=24 frames=6
+[491490375] SPR_READY kind=0 glyph=4 width=24 frames=6
+[491490390] SPR_READY kind=0 glyph=5 width=24 frames=6
+[491490390] SPR_READY kind=0 glyph=6 width=24 frames=6
+[491490390] SPR_READY kind=0 glyph=7 width=24 frames=6
+[491490406] SPR_READY kind=0 glyph=8 width=24 frames=6
+[491490406] SPR_READY kind=0 glyph=9 width=24 frames=6
+[491490406] SPR_READY kind=0 glyph=10 width=24 frames=6
+[491490421] SPR_READY kind=0 glyph=11 width=83 frames=6
+[491490421] SPR_READY kind=1 glyph=0 width=24 frames=6
+[491490421] SPR_READY kind=1 glyph=1 width=24 frames=6
+[491490421] SPR_READY kind=1 glyph=2 width=24 frames=6
+[491490421] SPR_READY kind=1 glyph=3 width=24 frames=6
+[491490421] SPR_READY kind=1 glyph=4 width=24 frames=6
+[491490421] SPR_READY kind=1 glyph=5 width=24 frames=6
+[491490437] SPR_READY kind=1 glyph=6 width=24 frames=6
+[491490437] SPR_READY kind=1 glyph=7 width=24 frames=6
+[491490437] SPR_READY kind=1 glyph=8 width=24 frames=6
+[491490437] SPR_READY kind=1 glyph=9 width=24 frames=6
+[491490437] SPR_READY kind=1 glyph=10 width=24 frames=6
+[491490453] SPR_READY kind=1 glyph=11 width=30 frames=6
+[491490609] PAINT_ENTER enabled=1 x=51267 y=100860 height=92
+[493924468] PAINT_ENTER enabled=1 x=48928 y=102272 height=92
+[493924468] LOAD ini=1
+[493924468] SPR_READY kind=0 glyph=0 width=24 frames=6
+[493924468] SPR_READY kind=0 glyph=1 width=24 frames=6
+[493924468] SPR_READY kind=0 glyph=2 width=24 frames=6
+[493924468] SPR_READY kind=0 glyph=3 width=24 frames=6
+[493924468] SPR_READY kind=0 glyph=4 width=24 frames=6
+[493924468] SPR_READY kind=0 glyph=5 width=24 frames=6
+[493924468] SPR_READY kind=0 glyph=6 width=24 frames=6
+[493924468] SPR_READY kind=0 glyph=7 width=24 frames=6
+[493924468] SPR_READY kind=0 glyph=8 width=24 frames=6
+[493924468] SPR_READY kind=0 glyph=9 width=24 frames=6
+[493924484] SPR_READY kind=0 glyph=10 width=24 frames=6
+[493924484] SPR_READY kind=0 glyph=11 width=83 frames=6
+[493924484] SPR_READY kind=1 glyph=0 width=24 frames=6
+[493924484] SPR_READY kind=1 glyph=1 width=24 frames=6
+[493924484] SPR_READY kind=1 glyph=2 width=24 frames=6
+[493924484] SPR_READY kind=1 glyph=3 width=24 frames=6
+[493924484] SPR_READY kind=1 glyph=4 width=24 frames=6
+[493924484] SPR_READY kind=1 glyph=5 width=24 frames=6
+[493924484] SPR_READY kind=1 glyph=6 width=24 frames=6
+[493924484] SPR_READY kind=1 glyph=7 width=24 frames=6
+[493924484] SPR_READY kind=1 glyph=8 width=24 frames=6
+[493924484] SPR_READY kind=1 glyph=9 width=24 frames=6
+[493924484] SPR_READY kind=1 glyph=10 width=24 frames=6
+[493924484] SPR_READY kind=1 glyph=11 width=30 frames=6
+[493924500] PAINT_ENTER enabled=1 x=48928 y=102272 height=92
+[495077171] PAINT_ENTER enabled=1 x=52232 y=101749 height=92
+[495077171] LOAD ini=1
+[495077171] SPR_READY kind=0 glyph=0 width=24 frames=6
+[495077171] SPR_READY kind=0 glyph=1 width=24 frames=6
+[495077171] SPR_READY kind=0 glyph=2 width=24 frames=6
+[495077171] SPR_READY kind=0 glyph=3 width=24 frames=6
+[495077171] SPR_READY kind=0 glyph=4 width=24 frames=6
+[495077171] SPR_READY kind=0 glyph=5 width=24 frames=6
+[495077171] SPR_READY kind=0 glyph=6 width=24 frames=6
+[495077171] SPR_READY kind=0 glyph=7 width=24 frames=6
+[495077171] SPR_READY kind=0 glyph=8 width=24 frames=6
+[495077171] SPR_READY kind=0 glyph=9 width=24 frames=6
+[495077171] SPR_READY kind=0 glyph=10 width=24 frames=6
+[495077171] SPR_READY kind=0 glyph=11 width=83 frames=6
+[495077171] SPR_READY kind=1 glyph=0 width=24 frames=6
+[495077171] SPR_READY kind=1 glyph=1 width=24 frames=6
+[495077171] SPR_READY kind=1 glyph=2 width=24 frames=6
+[495077171] SPR_READY kind=1 glyph=3 width=24 frames=6
+[495077171] SPR_READY kind=1 glyph=4 width=24 frames=6
+[495077171] SPR_READY kind=1 glyph=5 width=24 frames=6
+[495077171] SPR_READY kind=1 glyph=6 width=24 frames=6
+[495077171] SPR_READY kind=1 glyph=7 width=24 frames=6
+[495077171] SPR_READY kind=1 glyph=8 width=24 frames=6
+[495077171] SPR_READY kind=1 glyph=9 width=24 frames=6
+[495077171] SPR_READY kind=1 glyph=10 width=24 frames=6
+[495077171] SPR_READY kind=1 glyph=11 width=30 frames=6
+[495077203] PAINT_ENTER enabled=1 x=52232 y=101749 height=92
+[562618203] PAINT_ENTER enabled=1 x=47088 y=101362 height=92
+[562618234] LOAD ini=1
+[562618281] SPR_READY kind=0 glyph=0 width=24 frames=6
+[562618281] SPR_READY kind=0 glyph=1 width=24 frames=6
+[562618281] SPR_READY kind=0 glyph=2 width=24 frames=6
+[562618281] SPR_READY kind=0 glyph=3 width=24 frames=6
+[562618281] SPR_READY kind=0 glyph=4 width=24 frames=6
+[562618296] SPR_READY kind=0 glyph=5 width=24 frames=6
+[562618296] SPR_READY kind=0 glyph=6 width=24 frames=6
+[562618312] SPR_READY kind=0 glyph=7 width=24 frames=6
+[562618312] SPR_READY kind=0 glyph=8 width=24 frames=6
+[562618312] SPR_READY kind=0 glyph=9 width=24 frames=6
+[562618328] SPR_READY kind=0 glyph=10 width=24 frames=6
+[562618328] SPR_READY kind=0 glyph=11 width=83 frames=6
+[562618328] SPR_READY kind=1 glyph=0 width=24 frames=6
+[562618343] SPR_READY kind=1 glyph=1 width=24 frames=6
+[562618343] SPR_READY kind=1 glyph=2 width=24 frames=6
+[562618343] SPR_READY kind=1 glyph=3 width=24 frames=6
+[562618359] SPR_READY kind=1 glyph=4 width=24 frames=6
+[562618359] SPR_READY kind=1 glyph=5 width=24 frames=6
+[562618359] SPR_READY kind=1 glyph=6 width=24 frames=6
+[562618359] SPR_READY kind=1 glyph=7 width=24 frames=6
+[562618359] SPR_READY kind=1 glyph=8 width=24 frames=6
+[562618359] SPR_READY kind=1 glyph=9 width=24 frames=6
+[562618375] SPR_READY kind=1 glyph=10 width=24 frames=6
+[562618375] SPR_READY kind=1 glyph=11 width=30 frames=6
+[562618750] PAINT_ENTER enabled=1 x=47088 y=101362 height=92
+[574095109] PAINT_ENTER enabled=1 x=48334 y=101696 height=130
+[574095125] LOAD ini=1
+[574095140] SPR_READY kind=0 glyph=0 width=24 frames=6
+[574095140] SPR_READY kind=0 glyph=1 width=24 frames=6
+[574095140] SPR_READY kind=0 glyph=2 width=24 frames=6
+[574095156] SPR_READY kind=0 glyph=3 width=24 frames=6
+[574095156] SPR_READY kind=0 glyph=4 width=24 frames=6
+[574095171] SPR_READY kind=0 glyph=5 width=24 frames=6
+[574095171] SPR_READY kind=0 glyph=6 width=24 frames=6
+[574095187] SPR_READY kind=0 glyph=7 width=24 frames=6
+[574095187] SPR_READY kind=0 glyph=8 width=24 frames=6
+[574095187] SPR_READY kind=0 glyph=9 width=24 frames=6
+[574095187] SPR_READY kind=0 glyph=10 width=24 frames=6
+[574095203] SPR_READY kind=0 glyph=11 width=83 frames=6
+[574095203] SPR_READY kind=1 glyph=0 width=24 frames=6
+[574095203] SPR_READY kind=1 glyph=1 width=24 frames=6
+[574095203] SPR_READY kind=1 glyph=2 width=24 frames=6
+[574095203] SPR_READY kind=1 glyph=3 width=24 frames=6
+[574095203] SPR_READY kind=1 glyph=4 width=24 frames=6
+[574095203] SPR_READY kind=1 glyph=5 width=24 frames=6
+[574095203] SPR_READY kind=1 glyph=6 width=24 frames=6
+[574095218] SPR_READY kind=1 glyph=7 width=24 frames=6
+[574095218] SPR_READY kind=1 glyph=8 width=24 frames=6
+[574095218] SPR_READY kind=1 glyph=9 width=24 frames=6
+[574095218] SPR_READY kind=1 glyph=10 width=24 frames=6
+[574095234] SPR_READY kind=1 glyph=11 width=30 frames=6
+[574095343] PAINT_ENTER enabled=1 x=48334 y=101696 height=130
+[574287859] PAINT_ENTER enabled=1 x=51630 y=102355 height=130
+[574287859] LOAD ini=1
+[574287859] SPR_READY kind=0 glyph=0 width=24 frames=6
+[574287859] SPR_READY kind=0 glyph=1 width=24 frames=6
+[574287859] SPR_READY kind=0 glyph=2 width=24 frames=6
+[574287859] SPR_READY kind=0 glyph=3 width=24 frames=6
+[574287859] SPR_READY kind=0 glyph=4 width=24 frames=6
+[574287859] SPR_READY kind=0 glyph=5 width=24 frames=6
+[574287859] SPR_READY kind=0 glyph=6 width=24 frames=6
+[574287859] SPR_READY kind=0 glyph=7 width=24 frames=6
+[574287859] SPR_READY kind=0 glyph=8 width=24 frames=6
+[574287859] SPR_READY kind=0 glyph=9 width=24 frames=6
+[574287859] SPR_READY kind=0 glyph=10 width=24 frames=6
+[574287859] SPR_READY kind=0 glyph=11 width=83 frames=6
+[574287859] SPR_READY kind=1 glyph=0 width=24 frames=6
+[574287859] SPR_READY kind=1 glyph=1 width=24 frames=6
+[574287859] SPR_READY kind=1 glyph=2 width=24 frames=6
+[574287859] SPR_READY kind=1 glyph=3 width=24 frames=6
+[574287859] SPR_READY kind=1 glyph=4 width=24 frames=6
+[574287859] SPR_READY kind=1 glyph=5 width=24 frames=6
+[574287859] SPR_READY kind=1 glyph=6 width=24 frames=6
+[574287859] SPR_READY kind=1 glyph=7 width=24 frames=6
+[574287859] SPR_READY kind=1 glyph=8 width=24 frames=6
+[574287859] SPR_READY kind=1 glyph=9 width=24 frames=6
+[574287859] SPR_READY kind=1 glyph=10 width=24 frames=6
+[574287859] SPR_READY kind=1 glyph=11 width=30 frames=6
+[574287890] PAINT_ENTER enabled=1 x=51630 y=102355 height=130
+[575659218] PAINT_ENTER enabled=1 x=51630 y=102355 height=130
+[575659234] LOAD ini=1
+[575659250] SPR_READY kind=0 glyph=0 width=24 frames=6
+[575659265] SPR_READY kind=0 glyph=1 width=24 frames=6
+[575659265] SPR_READY kind=0 glyph=2 width=24 frames=6
+[575659265] SPR_READY kind=0 glyph=3 width=24 frames=6
+[575659265] SPR_READY kind=0 glyph=4 width=24 frames=6
+[575659281] SPR_READY kind=0 glyph=5 width=24 frames=6
+[575659281] SPR_READY kind=0 glyph=6 width=24 frames=6
+[575659296] SPR_READY kind=0 glyph=7 width=24 frames=6
+[575659296] SPR_READY kind=0 glyph=8 width=24 frames=6
+[575659312] SPR_READY kind=0 glyph=9 width=24 frames=6
+[575659312] SPR_READY kind=0 glyph=10 width=24 frames=6
+[575659312] SPR_READY kind=0 glyph=11 width=83 frames=6
+[575659312] SPR_READY kind=1 glyph=0 width=24 frames=6
+[575659312] SPR_READY kind=1 glyph=1 width=24 frames=6
+[575659312] SPR_READY kind=1 glyph=2 width=24 frames=6
+[575659312] SPR_READY kind=1 glyph=3 width=24 frames=6
+[575659328] SPR_READY kind=1 glyph=4 width=24 frames=6
+[575659328] SPR_READY kind=1 glyph=5 width=24 frames=6
+[575659328] SPR_READY kind=1 glyph=6 width=24 frames=6
+[575659343] SPR_READY kind=1 glyph=7 width=24 frames=6
+[575659343] SPR_READY kind=1 glyph=8 width=24 frames=6
+[575659343] SPR_READY kind=1 glyph=9 width=24 frames=6
+[575659359] SPR_READY kind=1 glyph=10 width=24 frames=6
+[575659359] SPR_READY kind=1 glyph=11 width=30 frames=6
+[575659437] PAINT_ENTER enabled=1 x=51630 y=102355 height=130
+[580441468] PAINT_ENTER enabled=1 x=52075 y=101438 height=130
+[580441468] LOAD ini=1
+[580441468] SPR_READY kind=0 glyph=0 width=24 frames=6
+[580441468] SPR_READY kind=0 glyph=1 width=24 frames=6
+[580441468] SPR_READY kind=0 glyph=2 width=24 frames=6
+[580441468] SPR_READY kind=0 glyph=3 width=24 frames=6
+[580441468] SPR_READY kind=0 glyph=4 width=24 frames=6
+[580441468] SPR_READY kind=0 glyph=5 width=24 frames=6
+[580441468] SPR_READY kind=0 glyph=6 width=24 frames=6
+[580441468] SPR_READY kind=0 glyph=7 width=24 frames=6
+[580441468] SPR_READY kind=0 glyph=8 width=24 frames=6
+[580441468] SPR_READY kind=0 glyph=9 width=24 frames=6
+[580441468] SPR_READY kind=0 glyph=10 width=24 frames=6
+[580441468] SPR_READY kind=0 glyph=11 width=83 frames=6
+[580441468] SPR_READY kind=1 glyph=0 width=24 frames=6
+[580441468] SPR_READY kind=1 glyph=1 width=24 frames=6
+[580441468] SPR_READY kind=1 glyph=2 width=24 frames=6
+[580441468] SPR_READY kind=1 glyph=3 width=24 frames=6
+[580441468] SPR_READY kind=1 glyph=4 width=24 frames=6
+[580441468] SPR_READY kind=1 glyph=5 width=24 frames=6
+[580441468] SPR_READY kind=1 glyph=6 width=24 frames=6
+[580441468] SPR_READY kind=1 glyph=7 width=24 frames=6
+[580441468] SPR_READY kind=1 glyph=8 width=24 frames=6
+[580441468] SPR_READY kind=1 glyph=9 width=24 frames=6
+[580441468] SPR_READY kind=1 glyph=10 width=24 frames=6
+[580441468] SPR_READY kind=1 glyph=11 width=30 frames=6
+[580441484] PAINT_ENTER enabled=1 x=52075 y=101438 height=130
+[609741093] PAINT_ENTER enabled=1 x=52022 y=102038 height=130
+[609741093] LOAD ini=1
+[609741093] SPR_READY kind=0 glyph=0 width=24 frames=6
+[609741093] SPR_READY kind=0 glyph=1 width=24 frames=6
+[609741093] SPR_READY kind=0 glyph=2 width=24 frames=6
+[609741093] SPR_READY kind=0 glyph=3 width=24 frames=6
+[609741093] SPR_READY kind=0 glyph=4 width=24 frames=6
+[609741093] SPR_READY kind=0 glyph=5 width=24 frames=6
+[609741093] SPR_READY kind=0 glyph=6 width=24 frames=6
+[609741093] SPR_READY kind=0 glyph=7 width=24 frames=6
+[609741093] SPR_READY kind=0 glyph=8 width=24 frames=6
+[609741093] SPR_READY kind=0 glyph=9 width=24 frames=6
+[609741093] SPR_READY kind=0 glyph=10 width=24 frames=6
+[609741093] SPR_READY kind=0 glyph=11 width=83 frames=6
+[609741093] SPR_READY kind=1 glyph=0 width=24 frames=6
+[609741093] SPR_READY kind=1 glyph=1 width=24 frames=6
+[609741093] SPR_READY kind=1 glyph=2 width=24 frames=6
+[609741093] SPR_READY kind=1 glyph=3 width=24 frames=6
+[609741093] SPR_READY kind=1 glyph=4 width=24 frames=6
+[609741093] SPR_READY kind=1 glyph=5 width=24 frames=6
+[609741093] SPR_READY kind=1 glyph=6 width=24 frames=6
+[609741093] SPR_READY kind=1 glyph=7 width=24 frames=6
+[609741093] SPR_READY kind=1 glyph=8 width=24 frames=6
+[609741093] SPR_READY kind=1 glyph=9 width=24 frames=6
+[609741093] SPR_READY kind=1 glyph=10 width=24 frames=6
+[609741093] SPR_READY kind=1 glyph=11 width=30 frames=6
+[609741109] PAINT_ENTER enabled=1 x=52022 y=102038 height=130
+[610211468] PAINT_ENTER enabled=1 x=52022 y=102038 height=130
+[610211468] LOAD ini=1
+[610211468] SPR_READY kind=0 glyph=0 width=24 frames=6
+[610211468] SPR_READY kind=0 glyph=1 width=24 frames=6
+[610211468] SPR_READY kind=0 glyph=2 width=24 frames=6
+[610211468] SPR_READY kind=0 glyph=3 width=24 frames=6
+[610211468] SPR_READY kind=0 glyph=4 width=24 frames=6
+[610211468] SPR_READY kind=0 glyph=5 width=24 frames=6
+[610211468] SPR_READY kind=0 glyph=6 width=24 frames=6
+[610211468] SPR_READY kind=0 glyph=7 width=24 frames=6
+[610211468] SPR_READY kind=0 glyph=8 width=24 frames=6
+[610211468] SPR_READY kind=0 glyph=9 width=24 frames=6
+[610211468] SPR_READY kind=0 glyph=10 width=24 frames=6
+[610211468] SPR_READY kind=0 glyph=11 width=83 frames=6
+[610211468] SPR_READY kind=1 glyph=0 width=24 frames=6
+[610211468] SPR_READY kind=1 glyph=1 width=24 frames=6
+[610211468] SPR_READY kind=1 glyph=2 width=24 frames=6
+[610211468] SPR_READY kind=1 glyph=3 width=24 frames=6
+[610211468] SPR_READY kind=1 glyph=4 width=24 frames=6
+[610211484] SPR_READY kind=1 glyph=5 width=24 frames=6
+[610211484] SPR_READY kind=1 glyph=6 width=24 frames=6
+[610211484] SPR_READY kind=1 glyph=7 width=24 frames=6
+[610211484] SPR_READY kind=1 glyph=8 width=24 frames=6
+[610211484] SPR_READY kind=1 glyph=9 width=24 frames=6
+[610211484] SPR_READY kind=1 glyph=10 width=24 frames=6
+[610211484] SPR_READY kind=1 glyph=11 width=30 frames=6
+[610211500] PAINT_ENTER enabled=1 x=52022 y=102038 height=130
+[8269656] PAINT_ENTER enabled=1 x=51885 y=102682 height=84
+[8269671] LOAD ini=1
+[8269687] SPR_READY kind=0 glyph=0 width=24 frames=6
+[8269687] SPR_READY kind=0 glyph=1 width=24 frames=6
+[8269687] SPR_READY kind=0 glyph=2 width=24 frames=6
+[8269718] SPR_READY kind=0 glyph=3 width=24 frames=6
+[8269718] SPR_READY kind=0 glyph=4 width=24 frames=6
+[8269718] SPR_READY kind=0 glyph=5 width=24 frames=6
+[8269718] SPR_READY kind=0 glyph=6 width=24 frames=6
+[8269734] SPR_READY kind=0 glyph=7 width=24 frames=6
+[8269734] SPR_READY kind=0 glyph=8 width=24 frames=6
+[8269750] SPR_READY kind=0 glyph=9 width=24 frames=6
+[8269750] SPR_READY kind=0 glyph=10 width=24 frames=6
+[8269750] SPR_READY kind=0 glyph=11 width=83 frames=6
+[8269750] SPR_READY kind=1 glyph=0 width=24 frames=6
+[8269765] SPR_READY kind=1 glyph=1 width=24 frames=6
+[8269765] SPR_READY kind=1 glyph=2 width=24 frames=6
+[8269765] SPR_READY kind=1 glyph=3 width=24 frames=6
+[8269765] SPR_READY kind=1 glyph=4 width=24 frames=6
+[8269765] SPR_READY kind=1 glyph=5 width=24 frames=6
+[8269765] SPR_READY kind=1 glyph=6 width=24 frames=6
+[8269781] SPR_READY kind=1 glyph=7 width=24 frames=6
+[8269781] SPR_READY kind=1 glyph=8 width=24 frames=6
+[8269781] SPR_READY kind=1 glyph=9 width=24 frames=6
+[8269781] SPR_READY kind=1 glyph=10 width=24 frames=6
+[8269796] SPR_READY kind=1 glyph=11 width=30 frames=6
+[8269796] PAINT_ENTER enabled=1 x=51902 y=102718 height=84
+[9899953] PAINT_ENTER enabled=1 x=51917 y=102204 height=130
+[9899953] LOAD ini=1
+[9899953] SPR_READY kind=0 glyph=0 width=24 frames=6
+[9899953] SPR_READY kind=0 glyph=1 width=24 frames=6
+[9899953] SPR_READY kind=0 glyph=2 width=24 frames=6
+[9899953] SPR_READY kind=0 glyph=3 width=24 frames=6
+[9899953] SPR_READY kind=0 glyph=4 width=24 frames=6
+[9899953] SPR_READY kind=0 glyph=5 width=24 frames=6
+[9899953] SPR_READY kind=0 glyph=6 width=24 frames=6
+[9899953] SPR_READY kind=0 glyph=7 width=24 frames=6
+[9899953] SPR_READY kind=0 glyph=8 width=24 frames=6
+[9899953] SPR_READY kind=0 glyph=9 width=24 frames=6
+[9899953] SPR_READY kind=0 glyph=10 width=24 frames=6
+[9899953] SPR_READY kind=0 glyph=11 width=83 frames=6
+[9899953] SPR_READY kind=1 glyph=0 width=24 frames=6
+[9899953] SPR_READY kind=1 glyph=1 width=24 frames=6
+[9899953] SPR_READY kind=1 glyph=2 width=24 frames=6
+[9899953] SPR_READY kind=1 glyph=3 width=24 frames=6
+[9899953] SPR_READY kind=1 glyph=4 width=24 frames=6
+[9899953] SPR_READY kind=1 glyph=5 width=24 frames=6
+[9899953] SPR_READY kind=1 glyph=6 width=24 frames=6
+[9899953] SPR_READY kind=1 glyph=7 width=24 frames=6
+[9899953] SPR_READY kind=1 glyph=8 width=24 frames=6
+[9899953] SPR_READY kind=1 glyph=9 width=24 frames=6
+[9899953] SPR_READY kind=1 glyph=10 width=24 frames=6
+[9899953] SPR_READY kind=1 glyph=11 width=30 frames=6
+[9900015] PAINT_ENTER enabled=1 x=51917 y=102204 height=130
+[10417703] PAINT_ENTER enabled=1 x=51806 y=102636 height=130
+[10417703] LOAD ini=1
+[10417703] SPR_READY kind=0 glyph=0 width=24 frames=6
+[10417703] SPR_READY kind=0 glyph=1 width=24 frames=6
+[10417703] SPR_READY kind=0 glyph=2 width=24 frames=6
+[10417703] SPR_READY kind=0 glyph=3 width=24 frames=6
+[10417703] SPR_READY kind=0 glyph=4 width=24 frames=6
+[10417703] SPR_READY kind=0 glyph=5 width=24 frames=6
+[10417703] SPR_READY kind=0 glyph=6 width=24 frames=6
+[10417703] SPR_READY kind=0 glyph=7 width=24 frames=6
+[10417703] SPR_READY kind=0 glyph=8 width=24 frames=6
+[10417703] SPR_READY kind=0 glyph=9 width=24 frames=6
+[10417703] SPR_READY kind=0 glyph=10 width=24 frames=6
+[10417703] SPR_READY kind=0 glyph=11 width=83 frames=6
+[10417703] SPR_READY kind=1 glyph=0 width=24 frames=6
+[10417703] SPR_READY kind=1 glyph=1 width=24 frames=6
+[10417703] SPR_READY kind=1 glyph=2 width=24 frames=6
+[10417703] SPR_READY kind=1 glyph=3 width=24 frames=6
+[10417703] SPR_READY kind=1 glyph=4 width=24 frames=6
+[10417703] SPR_READY kind=1 glyph=5 width=24 frames=6
+[10417703] SPR_READY kind=1 glyph=6 width=24 frames=6
+[10417703] SPR_READY kind=1 glyph=7 width=24 frames=6
+[10417703] SPR_READY kind=1 glyph=8 width=24 frames=6
+[10417703] SPR_READY kind=1 glyph=9 width=24 frames=6
+[10417703] SPR_READY kind=1 glyph=10 width=24 frames=6
+[10417703] SPR_READY kind=1 glyph=11 width=30 frames=6
+[10417718] PAINT_ENTER enabled=1 x=51806 y=102636 height=130
+[94219312] PAINT_ENTER enabled=1 x=51817 y=102512 height=122
+[94219343] LOAD ini=1
+[94219359] SPR_READY kind=0 glyph=0 width=24 frames=6
+[94219359] SPR_READY kind=0 glyph=1 width=24 frames=6
+[94219359] SPR_READY kind=0 glyph=2 width=24 frames=6
+[94219390] SPR_READY kind=0 glyph=3 width=24 frames=6
+[94219390] SPR_READY kind=0 glyph=4 width=24 frames=6
+[94219406] SPR_READY kind=0 glyph=5 width=24 frames=6
+[94219406] SPR_READY kind=0 glyph=6 width=24 frames=6
+[94219437] SPR_READY kind=0 glyph=7 width=24 frames=6
+[94219437] SPR_READY kind=0 glyph=8 width=24 frames=6
+[94219453] SPR_READY kind=0 glyph=9 width=24 frames=6
+[94219453] SPR_READY kind=0 glyph=10 width=24 frames=6
+[94219453] SPR_READY kind=0 glyph=11 width=83 frames=6
+[94219468] SPR_READY kind=1 glyph=0 width=24 frames=6
+[94219468] SPR_READY kind=1 glyph=1 width=24 frames=6
+[94219468] SPR_READY kind=1 glyph=2 width=24 frames=6
+[94219468] SPR_READY kind=1 glyph=3 width=24 frames=6
+[94219468] SPR_READY kind=1 glyph=4 width=24 frames=6
+[94219468] SPR_READY kind=1 glyph=5 width=24 frames=6
+[94219468] SPR_READY kind=1 glyph=6 width=24 frames=6
+[94219484] SPR_READY kind=1 glyph=7 width=24 frames=6
+[94219484] SPR_READY kind=1 glyph=8 width=24 frames=6
+[94219484] SPR_READY kind=1 glyph=9 width=24 frames=6
+[94219484] SPR_READY kind=1 glyph=10 width=24 frames=6
+[94219500] SPR_READY kind=1 glyph=11 width=30 frames=6
+[94219500] PAINT_ENTER enabled=1 x=51817 y=102512 height=122
+[130130187] PAINT_ENTER enabled=1 x=51636 y=102702 height=122
+[130130187] LOAD ini=1
+[130130187] SPR_READY kind=0 glyph=0 width=24 frames=6
+[130130187] SPR_READY kind=0 glyph=1 width=24 frames=6
+[130130187] SPR_READY kind=0 glyph=2 width=24 frames=6
+[130130187] SPR_READY kind=0 glyph=3 width=24 frames=6
+[130130187] SPR_READY kind=0 glyph=4 width=24 frames=6
+[130130187] SPR_READY kind=0 glyph=5 width=24 frames=6
+[130130187] SPR_READY kind=0 glyph=6 width=24 frames=6
+[130130187] SPR_READY kind=0 glyph=7 width=24 frames=6
+[130130187] SPR_READY kind=0 glyph=8 width=24 frames=6
+[130130187] SPR_READY kind=0 glyph=9 width=24 frames=6
+[130130187] SPR_READY kind=0 glyph=10 width=24 frames=6
+[130130187] SPR_READY kind=0 glyph=11 width=83 frames=6
+[130130187] SPR_READY kind=1 glyph=0 width=24 frames=6
+[130130203] SPR_READY kind=1 glyph=1 width=24 frames=6
+[130130203] SPR_READY kind=1 glyph=2 width=24 frames=6
+[130130203] SPR_READY kind=1 glyph=3 width=24 frames=6
+[130130203] SPR_READY kind=1 glyph=4 width=24 frames=6
+[130130203] SPR_READY kind=1 glyph=5 width=24 frames=6
+[130130203] SPR_READY kind=1 glyph=6 width=24 frames=6
+[130130203] SPR_READY kind=1 glyph=7 width=24 frames=6
+[130130203] SPR_READY kind=1 glyph=8 width=24 frames=6
+[130130203] SPR_READY kind=1 glyph=9 width=24 frames=6
+[130130203] SPR_READY kind=1 glyph=10 width=24 frames=6
+[130130203] SPR_READY kind=1 glyph=11 width=30 frames=6
+[130130218] PAINT_ENTER enabled=1 x=51649 y=102682 height=122
+[131618890] PAINT_ENTER enabled=1 x=51831 y=101767 height=122
+[131618890] LOAD ini=1
+[131618890] SPR_READY kind=0 glyph=0 width=24 frames=6
+[131618906] SPR_READY kind=0 glyph=1 width=24 frames=6
+[131618906] SPR_READY kind=0 glyph=2 width=24 frames=6
+[131618906] SPR_READY kind=0 glyph=3 width=24 frames=6
+[131618906] SPR_READY kind=0 glyph=4 width=24 frames=6
+[131618906] SPR_READY kind=0 glyph=5 width=24 frames=6
+[131618906] SPR_READY kind=0 glyph=6 width=24 frames=6
+[131618906] SPR_READY kind=0 glyph=7 width=24 frames=6
+[131618906] SPR_READY kind=0 glyph=8 width=24 frames=6
+[131618906] SPR_READY kind=0 glyph=9 width=24 frames=6
+[131618906] SPR_READY kind=0 glyph=10 width=24 frames=6
+[131618906] SPR_READY kind=0 glyph=11 width=83 frames=6
+[131618906] SPR_READY kind=1 glyph=0 width=24 frames=6
+[131618906] SPR_READY kind=1 glyph=1 width=24 frames=6
+[131618906] SPR_READY kind=1 glyph=2 width=24 frames=6
+[131618906] SPR_READY kind=1 glyph=3 width=24 frames=6
+[131618906] SPR_READY kind=1 glyph=4 width=24 frames=6
+[131618906] SPR_READY kind=1 glyph=5 width=24 frames=6
+[131618906] SPR_READY kind=1 glyph=6 width=24 frames=6
+[131618906] SPR_READY kind=1 glyph=7 width=24 frames=6
+[131618906] SPR_READY kind=1 glyph=8 width=24 frames=6
+[131618906] SPR_READY kind=1 glyph=9 width=24 frames=6
+[131618906] SPR_READY kind=1 glyph=10 width=24 frames=6
+[131618906] SPR_READY kind=1 glyph=11 width=30 frames=6
+[131618921] PAINT_ENTER enabled=1 x=51827 y=101764 height=122
+[132902031] PAINT_ENTER enabled=1 x=51892 y=101962 height=122
+[132902031] LOAD ini=1
+[132902031] SPR_READY kind=0 glyph=0 width=24 frames=6
+[132902031] SPR_READY kind=0 glyph=1 width=24 frames=6
+[132902031] SPR_READY kind=0 glyph=2 width=24 frames=6
+[132902031] SPR_READY kind=0 glyph=3 width=24 frames=6
+[132902031] SPR_READY kind=0 glyph=4 width=24 frames=6
+[132902031] SPR_READY kind=0 glyph=5 width=24 frames=6
+[132902031] SPR_READY kind=0 glyph=6 width=24 frames=6
+[132902031] SPR_READY kind=0 glyph=7 width=24 frames=6
+[132902031] SPR_READY kind=0 glyph=8 width=24 frames=6
+[132902031] SPR_READY kind=0 glyph=9 width=24 frames=6
+[132902031] SPR_READY kind=0 glyph=10 width=24 frames=6
+[132902031] SPR_READY kind=0 glyph=11 width=83 frames=6
+[132902031] SPR_READY kind=1 glyph=0 width=24 frames=6
+[132902031] SPR_READY kind=1 glyph=1 width=24 frames=6
+[132902031] SPR_READY kind=1 glyph=2 width=24 frames=6
+[132902031] SPR_READY kind=1 glyph=3 width=24 frames=6
+[132902031] SPR_READY kind=1 glyph=4 width=24 frames=6
+[132902031] SPR_READY kind=1 glyph=5 width=24 frames=6
+[132902031] SPR_READY kind=1 glyph=6 width=24 frames=6
+[132902031] SPR_READY kind=1 glyph=7 width=24 frames=6
+[132902046] SPR_READY kind=1 glyph=8 width=24 frames=6
+[132902046] SPR_READY kind=1 glyph=9 width=24 frames=6
+[132902046] SPR_READY kind=1 glyph=10 width=24 frames=6
+[132902046] SPR_READY kind=1 glyph=11 width=30 frames=6
+[132902062] PAINT_ENTER enabled=1 x=51892 y=101962 height=122
+[2220953] PAINT_ENTER enabled=1 x=51962 y=101976 height=122
+[2220953] LOAD ini=1
+[2220953] SPR_READY kind=0 glyph=0 width=24 frames=6
+[2220953] SPR_READY kind=0 glyph=1 width=24 frames=6
+[2220953] SPR_READY kind=0 glyph=2 width=24 frames=6
+[2220953] SPR_READY kind=0 glyph=3 width=24 frames=6
+[2220953] SPR_READY kind=0 glyph=4 width=24 frames=6
+[2220953] SPR_READY kind=0 glyph=5 width=24 frames=6
+[2220953] SPR_READY kind=0 glyph=6 width=24 frames=6
+[2220953] SPR_READY kind=0 glyph=7 width=24 frames=6
+[2220953] SPR_READY kind=0 glyph=8 width=24 frames=6
+[2220968] SPR_READY kind=0 glyph=9 width=24 frames=6
+[2220968] SPR_READY kind=0 glyph=10 width=24 frames=6
+[2220968] SPR_READY kind=0 glyph=11 width=83 frames=6
+[2220968] SPR_READY kind=1 glyph=0 width=24 frames=6
+[2220968] SPR_READY kind=1 glyph=1 width=24 frames=6
+[2220968] SPR_READY kind=1 glyph=2 width=24 frames=6
+[2220968] SPR_READY kind=1 glyph=3 width=24 frames=6
+[2220968] SPR_READY kind=1 glyph=4 width=24 frames=6
+[2220968] SPR_READY kind=1 glyph=5 width=24 frames=6
+[2220968] SPR_READY kind=1 glyph=6 width=24 frames=6
+[2220968] SPR_READY kind=1 glyph=7 width=24 frames=6
+[2220968] SPR_READY kind=1 glyph=8 width=24 frames=6
+[2220968] SPR_READY kind=1 glyph=9 width=24 frames=6
+[2220968] SPR_READY kind=1 glyph=10 width=24 frames=6
+[2220968] SPR_READY kind=1 glyph=11 width=30 frames=6
+[2220984] PAINT_ENTER enabled=1 x=51962 y=101976 height=122
+[2275578] PAINT_ENTER enabled=1 x=51921 y=102105 height=84
+[2275578] LOAD ini=1
+[2275578] SPR_READY kind=0 glyph=0 width=24 frames=6
+[2275578] SPR_READY kind=0 glyph=1 width=24 frames=6
+[2275578] SPR_READY kind=0 glyph=2 width=24 frames=6
+[2275578] SPR_READY kind=0 glyph=3 width=24 frames=6
+[2275578] SPR_READY kind=0 glyph=4 width=24 frames=6
+[2275578] SPR_READY kind=0 glyph=5 width=24 frames=6
+[2275578] SPR_READY kind=0 glyph=6 width=24 frames=6
+[2275578] SPR_READY kind=0 glyph=7 width=24 frames=6
+[2275578] SPR_READY kind=0 glyph=8 width=24 frames=6
+[2275578] SPR_READY kind=0 glyph=9 width=24 frames=6
+[2275578] SPR_READY kind=0 glyph=10 width=24 frames=6
+[2275578] SPR_READY kind=0 glyph=11 width=83 frames=6
+[2275578] SPR_READY kind=1 glyph=0 width=24 frames=6
+[2275578] SPR_READY kind=1 glyph=1 width=24 frames=6
+[2275578] SPR_READY kind=1 glyph=2 width=24 frames=6
+[2275578] SPR_READY kind=1 glyph=3 width=24 frames=6
+[2275578] SPR_READY kind=1 glyph=4 width=24 frames=6
+[2275578] SPR_READY kind=1 glyph=5 width=24 frames=6
+[2275578] SPR_READY kind=1 glyph=6 width=24 frames=6
+[2275578] SPR_READY kind=1 glyph=7 width=24 frames=6
+[2275578] SPR_READY kind=1 glyph=8 width=24 frames=6
+[2275578] SPR_READY kind=1 glyph=9 width=24 frames=6
+[2275578] SPR_READY kind=1 glyph=10 width=24 frames=6
+[2275578] SPR_READY kind=1 glyph=11 width=30 frames=6
+[2275625] PAINT_ENTER enabled=1 x=51921 y=102115 height=84
+[3727000] PAINT_ENTER enabled=1 x=50281 y=102793 height=84
+[3727000] LOAD ini=1
+[3727000] SPR_READY kind=0 glyph=0 width=24 frames=6
+[3727000] SPR_READY kind=0 glyph=1 width=24 frames=6
+[3727000] SPR_READY kind=0 glyph=2 width=24 frames=6
+[3727000] SPR_READY kind=0 glyph=3 width=24 frames=6
+[3727000] SPR_READY kind=0 glyph=4 width=24 frames=6
+[3727000] SPR_READY kind=0 glyph=5 width=24 frames=6
+[3727000] SPR_READY kind=0 glyph=6 width=24 frames=6
+[3727000] SPR_READY kind=0 glyph=7 width=24 frames=6
+[3727000] SPR_READY kind=0 glyph=8 width=24 frames=6
+[3727000] SPR_READY kind=0 glyph=9 width=24 frames=6
+[3727000] SPR_READY kind=0 glyph=10 width=24 frames=6
+[3727000] SPR_READY kind=0 glyph=11 width=83 frames=6
+[3727000] SPR_READY kind=1 glyph=0 width=24 frames=6
+[3727000] SPR_READY kind=1 glyph=1 width=24 frames=6
+[3727000] SPR_READY kind=1 glyph=2 width=24 frames=6
+[3727000] SPR_READY kind=1 glyph=3 width=24 frames=6
+[3727000] SPR_READY kind=1 glyph=4 width=24 frames=6
+[3727000] SPR_READY kind=1 glyph=5 width=24 frames=6
+[3727000] SPR_READY kind=1 glyph=6 width=24 frames=6
+[3727000] SPR_READY kind=1 glyph=7 width=24 frames=6
+[3727000] SPR_READY kind=1 glyph=8 width=24 frames=6
+[3727000] SPR_READY kind=1 glyph=9 width=24 frames=6
+[3727000] SPR_READY kind=1 glyph=10 width=24 frames=6
+[3727000] SPR_READY kind=1 glyph=11 width=30 frames=6
+[3727046] PAINT_ENTER enabled=1 x=50277 y=102802 height=84
+[4405218] PAINT_ENTER enabled=1 x=51878 y=103000 height=122
+[4405218] LOAD ini=1
+[4405218] SPR_READY kind=0 glyph=0 width=24 frames=6
+[4405218] SPR_READY kind=0 glyph=1 width=24 frames=6
+[4405218] SPR_READY kind=0 glyph=2 width=24 frames=6
+[4405218] SPR_READY kind=0 glyph=3 width=24 frames=6
+[4405218] SPR_READY kind=0 glyph=4 width=24 frames=6
+[4405218] SPR_READY kind=0 glyph=5 width=24 frames=6
+[4405218] SPR_READY kind=0 glyph=6 width=24 frames=6
+[4405218] SPR_READY kind=0 glyph=7 width=24 frames=6
+[4405218] SPR_READY kind=0 glyph=8 width=24 frames=6
+[4405218] SPR_READY kind=0 glyph=9 width=24 frames=6
+[4405218] SPR_READY kind=0 glyph=10 width=24 frames=6
+[4405218] SPR_READY kind=0 glyph=11 width=83 frames=6
+[4405218] SPR_READY kind=1 glyph=0 width=24 frames=6
+[4405218] SPR_READY kind=1 glyph=1 width=24 frames=6
+[4405218] SPR_READY kind=1 glyph=2 width=24 frames=6
+[4405218] SPR_READY kind=1 glyph=3 width=24 frames=6
+[4405218] SPR_READY kind=1 glyph=4 width=24 frames=6
+[4405218] SPR_READY kind=1 glyph=5 width=24 frames=6
+[4405218] SPR_READY kind=1 glyph=6 width=24 frames=6
+[4405218] SPR_READY kind=1 glyph=7 width=24 frames=6
+[4405218] SPR_READY kind=1 glyph=8 width=24 frames=6
+[4405218] SPR_READY kind=1 glyph=9 width=24 frames=6
+[4405218] SPR_READY kind=1 glyph=10 width=24 frames=6
+[4405218] SPR_READY kind=1 glyph=11 width=30 frames=6
+[4405234] PAINT_ENTER enabled=1 x=51878 y=103000 height=122
+[4443640] PAINT_ENTER enabled=1 x=51958 y=102930 height=84
+[4443640] LOAD ini=1
+[4443640] SPR_READY kind=0 glyph=0 width=24 frames=6
+[4443640] SPR_READY kind=0 glyph=1 width=24 frames=6
+[4443640] SPR_READY kind=0 glyph=2 width=24 frames=6
+[4443640] SPR_READY kind=0 glyph=3 width=24 frames=6
+[4443640] SPR_READY kind=0 glyph=4 width=24 frames=6
+[4443640] SPR_READY kind=0 glyph=5 width=24 frames=6
+[4443640] SPR_READY kind=0 glyph=6 width=24 frames=6
+[4443640] SPR_READY kind=0 glyph=7 width=24 frames=6
+[4443640] SPR_READY kind=0 glyph=8 width=24 frames=6
+[4443640] SPR_READY kind=0 glyph=9 width=24 frames=6
+[4443640] SPR_READY kind=0 glyph=10 width=24 frames=6
+[4443640] SPR_READY kind=0 glyph=11 width=83 frames=6
+[4443640] SPR_READY kind=1 glyph=0 width=24 frames=6
+[4443640] SPR_READY kind=1 glyph=1 width=24 frames=6
+[4443640] SPR_READY kind=1 glyph=2 width=24 frames=6
+[4443640] SPR_READY kind=1 glyph=3 width=24 frames=6
+[4443640] SPR_READY kind=1 glyph=4 width=24 frames=6
+[4443640] SPR_READY kind=1 glyph=5 width=24 frames=6
+[4443640] SPR_READY kind=1 glyph=6 width=24 frames=6
+[4443640] SPR_READY kind=1 glyph=7 width=24 frames=6
+[4443640] SPR_READY kind=1 glyph=8 width=24 frames=6
+[4443640] SPR_READY kind=1 glyph=9 width=24 frames=6
+[4443640] SPR_READY kind=1 glyph=10 width=24 frames=6
+[4443640] SPR_READY kind=1 glyph=11 width=30 frames=6
+[4443671] PAINT_ENTER enabled=1 x=51958 y=102930 height=84
+[30400281] PAINT_ENTER enabled=1 x=51878 y=102664 height=122
+[30400281] LOAD ini=1
+[30400281] SPR_READY kind=0 glyph=0 width=24 frames=6
+[30400281] SPR_READY kind=0 glyph=1 width=24 frames=6
+[30400281] SPR_READY kind=0 glyph=2 width=24 frames=6
+[30400281] SPR_READY kind=0 glyph=3 width=24 frames=6
+[30400281] SPR_READY kind=0 glyph=4 width=24 frames=6
+[30400281] SPR_READY kind=0 glyph=5 width=24 frames=6
+[30400296] SPR_READY kind=0 glyph=6 width=24 frames=6
+[30400296] SPR_READY kind=0 glyph=7 width=24 frames=6
+[30400296] SPR_READY kind=0 glyph=8 width=24 frames=6
+[30400296] SPR_READY kind=0 glyph=9 width=24 frames=6
+[30400296] SPR_READY kind=0 glyph=10 width=24 frames=6
+[30400296] SPR_READY kind=0 glyph=11 width=83 frames=6
+[30400296] SPR_READY kind=1 glyph=0 width=24 frames=6
+[30400296] SPR_READY kind=1 glyph=1 width=24 frames=6
+[30400296] SPR_READY kind=1 glyph=2 width=24 frames=6
+[30400296] SPR_READY kind=1 glyph=3 width=24 frames=6
+[30400296] SPR_READY kind=1 glyph=4 width=24 frames=6
+[30400296] SPR_READY kind=1 glyph=5 width=24 frames=6
+[30400296] SPR_READY kind=1 glyph=6 width=24 frames=6
+[30400296] SPR_READY kind=1 glyph=7 width=24 frames=6
+[30400296] SPR_READY kind=1 glyph=8 width=24 frames=6
+[30400296] SPR_READY kind=1 glyph=9 width=24 frames=6
+[30400296] SPR_READY kind=1 glyph=10 width=24 frames=6
+[30400296] SPR_READY kind=1 glyph=11 width=30 frames=6
+[30400328] PAINT_ENTER enabled=1 x=51878 y=102640 height=122
+[5969687] PAINT_ENTER enabled=1 x=48115 y=105886 height=130
+[5969687] LOAD ini=1
+[5969687] SPR_READY kind=0 glyph=0 width=24 frames=6
+[5969687] SPR_READY kind=0 glyph=1 width=24 frames=6
+[5969687] SPR_READY kind=0 glyph=2 width=24 frames=6
+[5969703] SPR_READY kind=0 glyph=3 width=24 frames=6
+[5969703] SPR_READY kind=0 glyph=4 width=24 frames=6
+[5969703] SPR_READY kind=0 glyph=5 width=24 frames=6
+[5969703] SPR_READY kind=0 glyph=6 width=24 frames=6
+[5969703] SPR_READY kind=0 glyph=7 width=24 frames=6
+[5969703] SPR_READY kind=0 glyph=8 width=24 frames=6
+[5969703] SPR_READY kind=0 glyph=9 width=24 frames=6
+[5969703] SPR_READY kind=0 glyph=10 width=24 frames=6
+[5969703] SPR_READY kind=0 glyph=11 width=83 frames=6
+[5969703] SPR_READY kind=1 glyph=0 width=24 frames=6
+[5969703] SPR_READY kind=1 glyph=1 width=24 frames=6
+[5969703] SPR_READY kind=1 glyph=2 width=24 frames=6
+[5969703] SPR_READY kind=1 glyph=3 width=24 frames=6
+[5969703] SPR_READY kind=1 glyph=4 width=24 frames=6
+[5969703] SPR_READY kind=1 glyph=5 width=24 frames=6
+[5969703] SPR_READY kind=1 glyph=6 width=24 frames=6
+[5969703] SPR_READY kind=1 glyph=7 width=24 frames=6
+[5969703] SPR_READY kind=1 glyph=8 width=24 frames=6
+[5969703] SPR_READY kind=1 glyph=9 width=24 frames=6
+[5969703] SPR_READY kind=1 glyph=10 width=24 frames=6
+[5969703] SPR_READY kind=1 glyph=11 width=30 frames=6
+[5969718] PAINT_ENTER enabled=1 x=48115 y=105886 height=130
+[25262765] PAINT_ENTER enabled=1 x=52421 y=103294 height=130
+[25262765] LOAD ini=1
+[25262765] SPR_READY kind=0 glyph=0 width=24 frames=6
+[25262781] SPR_READY kind=0 glyph=1 width=24 frames=6
+[25262781] SPR_READY kind=0 glyph=2 width=24 frames=6
+[25262781] SPR_READY kind=0 glyph=3 width=24 frames=6
+[25262781] SPR_READY kind=0 glyph=4 width=24 frames=6
+[25262781] SPR_READY kind=0 glyph=5 width=24 frames=6
+[25262781] SPR_READY kind=0 glyph=6 width=24 frames=6
+[25262781] SPR_READY kind=0 glyph=7 width=24 frames=6
+[25262781] SPR_READY kind=0 glyph=8 width=24 frames=6
+[25262781] SPR_READY kind=0 glyph=9 width=24 frames=6
+[25262781] SPR_READY kind=0 glyph=10 width=24 frames=6
+[25262781] SPR_READY kind=0 glyph=11 width=83 frames=6
+[25262781] SPR_READY kind=1 glyph=0 width=24 frames=6
+[25262781] SPR_READY kind=1 glyph=1 width=24 frames=6
+[25262781] SPR_READY kind=1 glyph=2 width=24 frames=6
+[25262781] SPR_READY kind=1 glyph=3 width=24 frames=6
+[25262781] SPR_READY kind=1 glyph=4 width=24 frames=6
+[25262781] SPR_READY kind=1 glyph=5 width=24 frames=6
+[25262781] SPR_READY kind=1 glyph=6 width=24 frames=6
+[25262781] SPR_READY kind=1 glyph=7 width=24 frames=6
+[25262781] SPR_READY kind=1 glyph=8 width=24 frames=6
+[25262781] SPR_READY kind=1 glyph=9 width=24 frames=6
+[25262781] SPR_READY kind=1 glyph=10 width=24 frames=6
+[25262781] SPR_READY kind=1 glyph=11 width=30 frames=6
+[25262796] PAINT_ENTER enabled=1 x=52421 y=103294 height=130
+[40789250] PAINT_ENTER enabled=1 x=50847 y=106436 height=130
+[40789250] LOAD ini=1
+[40789250] SPR_READY kind=0 glyph=0 width=24 frames=6
+[40789250] SPR_READY kind=0 glyph=1 width=24 frames=6
+[40789250] SPR_READY kind=0 glyph=2 width=24 frames=6
+[40789250] SPR_READY kind=0 glyph=3 width=24 frames=6
+[40789250] SPR_READY kind=0 glyph=4 width=24 frames=6
+[40789250] SPR_READY kind=0 glyph=5 width=24 frames=6
+[40789250] SPR_READY kind=0 glyph=6 width=24 frames=6
+[40789250] SPR_READY kind=0 glyph=7 width=24 frames=6
+[40789250] SPR_READY kind=0 glyph=8 width=24 frames=6
+[40789250] SPR_READY kind=0 glyph=9 width=24 frames=6
+[40789250] SPR_READY kind=0 glyph=10 width=24 frames=6
+[40789250] SPR_READY kind=0 glyph=11 width=83 frames=6
+[40789250] SPR_READY kind=1 glyph=0 width=24 frames=6
+[40789250] SPR_READY kind=1 glyph=1 width=24 frames=6
+[40789250] SPR_READY kind=1 glyph=2 width=24 frames=6
+[40789250] SPR_READY kind=1 glyph=3 width=24 frames=6
+[40789250] SPR_READY kind=1 glyph=4 width=24 frames=6
+[40789250] SPR_READY kind=1 glyph=5 width=24 frames=6
+[40789250] SPR_READY kind=1 glyph=6 width=24 frames=6
+[40789250] SPR_READY kind=1 glyph=7 width=24 frames=6
+[40789250] SPR_READY kind=1 glyph=8 width=24 frames=6
+[40789250] SPR_READY kind=1 glyph=9 width=24 frames=6
+[40789250] SPR_READY kind=1 glyph=10 width=24 frames=6
+[40789250] SPR_READY kind=1 glyph=11 width=30 frames=6
+[40789281] PAINT_ENTER enabled=1 x=50847 y=106436 height=130
+[1995171] PAINT_ENTER enabled=1 x=50883 y=106484 height=130
+[1995171] LOAD ini=1
+[1995171] SPR_READY kind=0 glyph=0 width=24 frames=6
+[1995171] SPR_READY kind=0 glyph=1 width=24 frames=6
+[1995171] SPR_READY kind=0 glyph=2 width=24 frames=6
+[1995171] SPR_READY kind=0 glyph=3 width=24 frames=6
+[1995171] SPR_READY kind=0 glyph=4 width=24 frames=6
+[1995171] SPR_READY kind=0 glyph=5 width=24 frames=6
+[1995171] SPR_READY kind=0 glyph=6 width=24 frames=6
+[1995171] SPR_READY kind=0 glyph=7 width=24 frames=6
+[1995171] SPR_READY kind=0 glyph=8 width=24 frames=6
+[1995171] SPR_READY kind=0 glyph=9 width=24 frames=6
+[1995171] SPR_READY kind=0 glyph=10 width=24 frames=6
+[1995171] SPR_READY kind=0 glyph=11 width=83 frames=6
+[1995171] SPR_READY kind=1 glyph=0 width=24 frames=6
+[1995187] SPR_READY kind=1 glyph=1 width=24 frames=6
+[1995187] SPR_READY kind=1 glyph=2 width=24 frames=6
+[1995187] SPR_READY kind=1 glyph=3 width=24 frames=6
+[1995187] SPR_READY kind=1 glyph=4 width=24 frames=6
+[1995187] SPR_READY kind=1 glyph=5 width=24 frames=6
+[1995187] SPR_READY kind=1 glyph=6 width=24 frames=6
+[1995187] SPR_READY kind=1 glyph=7 width=24 frames=6
+[1995187] SPR_READY kind=1 glyph=8 width=24 frames=6
+[1995187] SPR_READY kind=1 glyph=9 width=24 frames=6
+[1995187] SPR_READY kind=1 glyph=10 width=24 frames=6
+[1995187] SPR_READY kind=1 glyph=11 width=30 frames=6
+[1995218] PAINT_ENTER enabled=1 x=50883 y=106484 height=130
+[3641296] PAINT_ENTER enabled=1 x=50781 y=103522 height=92
+[3641296] LOAD ini=1
+[3641296] SPR_READY kind=0 glyph=0 width=24 frames=6
+[3641296] SPR_READY kind=0 glyph=1 width=24 frames=6
+[3641296] SPR_READY kind=0 glyph=2 width=24 frames=6
+[3641296] SPR_READY kind=0 glyph=3 width=24 frames=6
+[3641296] SPR_READY kind=0 glyph=4 width=24 frames=6
+[3641296] SPR_READY kind=0 glyph=5 width=24 frames=6
+[3641296] SPR_READY kind=0 glyph=6 width=24 frames=6
+[3641296] SPR_READY kind=0 glyph=7 width=24 frames=6
+[3641296] SPR_READY kind=0 glyph=8 width=24 frames=6
+[3641296] SPR_READY kind=0 glyph=9 width=24 frames=6
+[3641312] SPR_READY kind=0 glyph=10 width=24 frames=6
+[3641312] SPR_READY kind=0 glyph=11 width=83 frames=6
+[3641312] SPR_READY kind=1 glyph=0 width=24 frames=6
+[3641312] SPR_READY kind=1 glyph=1 width=24 frames=6
+[3641312] SPR_READY kind=1 glyph=2 width=24 frames=6
+[3641312] SPR_READY kind=1 glyph=3 width=24 frames=6
+[3641312] SPR_READY kind=1 glyph=4 width=24 frames=6
+[3641312] SPR_READY kind=1 glyph=5 width=24 frames=6
+[3641312] SPR_READY kind=1 glyph=6 width=24 frames=6
+[3641312] SPR_READY kind=1 glyph=7 width=24 frames=6
+[3641312] SPR_READY kind=1 glyph=8 width=24 frames=6
+[3641312] SPR_READY kind=1 glyph=9 width=24 frames=6
+[3641312] SPR_READY kind=1 glyph=10 width=24 frames=6
+[3641312] SPR_READY kind=1 glyph=11 width=30 frames=6
+[3641328] PAINT_ENTER enabled=1 x=50781 y=103522 height=92
+[3877984] PAINT_ENTER enabled=1 x=51885 y=102944 height=130
+[3877984] LOAD ini=1
+[3877984] SPR_READY kind=0 glyph=0 width=24 frames=6
+[3877984] SPR_READY kind=0 glyph=1 width=24 frames=6
+[3877984] SPR_READY kind=0 glyph=2 width=24 frames=6
+[3877984] SPR_READY kind=0 glyph=3 width=24 frames=6
+[3877984] SPR_READY kind=0 glyph=4 width=24 frames=6
+[3877984] SPR_READY kind=0 glyph=5 width=24 frames=6
+[3877984] SPR_READY kind=0 glyph=6 width=24 frames=6
+[3877984] SPR_READY kind=0 glyph=7 width=24 frames=6
+[3877984] SPR_READY kind=0 glyph=8 width=24 frames=6
+[3877984] SPR_READY kind=0 glyph=9 width=24 frames=6
+[3877984] SPR_READY kind=0 glyph=10 width=24 frames=6
+[3877984] SPR_READY kind=0 glyph=11 width=83 frames=6
+[3877984] SPR_READY kind=1 glyph=0 width=24 frames=6
+[3877984] SPR_READY kind=1 glyph=1 width=24 frames=6
+[3877984] SPR_READY kind=1 glyph=2 width=24 frames=6
+[3877984] SPR_READY kind=1 glyph=3 width=24 frames=6
+[3877984] SPR_READY kind=1 glyph=4 width=24 frames=6
+[3877984] SPR_READY kind=1 glyph=5 width=24 frames=6
+[3877984] SPR_READY kind=1 glyph=6 width=24 frames=6
+[3877984] SPR_READY kind=1 glyph=7 width=24 frames=6
+[3877984] SPR_READY kind=1 glyph=8 width=24 frames=6
+[3877984] SPR_READY kind=1 glyph=9 width=24 frames=6
+[3877984] SPR_READY kind=1 glyph=10 width=24 frames=6
+[3877984] SPR_READY kind=1 glyph=11 width=30 frames=6
+[3878000] PAINT_ENTER enabled=1 x=51885 y=102944 height=130
+[3921250] PAINT_ENTER enabled=1 x=51817 y=102990 height=92
+[3921250] LOAD ini=1
+[3921250] SPR_READY kind=0 glyph=0 width=24 frames=6
+[3921250] SPR_READY kind=0 glyph=1 width=24 frames=6
+[3921250] SPR_READY kind=0 glyph=2 width=24 frames=6
+[3921250] SPR_READY kind=0 glyph=3 width=24 frames=6
+[3921250] SPR_READY kind=0 glyph=4 width=24 frames=6
+[3921250] SPR_READY kind=0 glyph=5 width=24 frames=6
+[3921250] SPR_READY kind=0 glyph=6 width=24 frames=6
+[3921250] SPR_READY kind=0 glyph=7 width=24 frames=6
+[3921250] SPR_READY kind=0 glyph=8 width=24 frames=6
+[3921250] SPR_READY kind=0 glyph=9 width=24 frames=6
+[3921250] SPR_READY kind=0 glyph=10 width=24 frames=6
+[3921250] SPR_READY kind=0 glyph=11 width=83 frames=6
+[3921250] SPR_READY kind=1 glyph=0 width=24 frames=6
+[3921250] SPR_READY kind=1 glyph=1 width=24 frames=6
+[3921250] SPR_READY kind=1 glyph=2 width=24 frames=6
+[3921250] SPR_READY kind=1 glyph=3 width=24 frames=6
+[3921250] SPR_READY kind=1 glyph=4 width=24 frames=6
+[3921250] SPR_READY kind=1 glyph=5 width=24 frames=6
+[3921250] SPR_READY kind=1 glyph=6 width=24 frames=6
+[3921250] SPR_READY kind=1 glyph=7 width=24 frames=6
+[3921250] SPR_READY kind=1 glyph=8 width=24 frames=6
+[3921250] SPR_READY kind=1 glyph=9 width=24 frames=6
+[3921250] SPR_READY kind=1 glyph=10 width=24 frames=6
+[3921250] SPR_READY kind=1 glyph=11 width=30 frames=6
+[3921265] PAINT_ENTER enabled=1 x=51817 y=102990 height=92
+[49923703] PAINT_ENTER enabled=1 x=53659 y=104420 height=92
+[49923703] LOAD ini=1
+[49923703] SPR_READY kind=0 glyph=0 width=24 frames=6
+[49923703] SPR_READY kind=0 glyph=1 width=24 frames=6
+[49923703] SPR_READY kind=0 glyph=2 width=24 frames=6
+[49923703] SPR_READY kind=0 glyph=3 width=24 frames=6
+[49923703] SPR_READY kind=0 glyph=4 width=24 frames=6
+[49923703] SPR_READY kind=0 glyph=5 width=24 frames=6
+[49923703] SPR_READY kind=0 glyph=6 width=24 frames=6
+[49923703] SPR_READY kind=0 glyph=7 width=24 frames=6
+[49923703] SPR_READY kind=0 glyph=8 width=24 frames=6
+[49923703] SPR_READY kind=0 glyph=9 width=24 frames=6
+[49923703] SPR_READY kind=0 glyph=10 width=24 frames=6
+[49923703] SPR_READY kind=0 glyph=11 width=83 frames=6
+[49923703] SPR_READY kind=1 glyph=0 width=24 frames=6
+[49923703] SPR_READY kind=1 glyph=1 width=24 frames=6
+[49923703] SPR_READY kind=1 glyph=2 width=24 frames=6
+[49923703] SPR_READY kind=1 glyph=3 width=24 frames=6
+[49923703] SPR_READY kind=1 glyph=4 width=24 frames=6
+[49923703] SPR_READY kind=1 glyph=5 width=24 frames=6
+[49923703] SPR_READY kind=1 glyph=6 width=24 frames=6
+[49923703] SPR_READY kind=1 glyph=7 width=24 frames=6
+[49923703] SPR_READY kind=1 glyph=8 width=24 frames=6
+[49923703] SPR_READY kind=1 glyph=9 width=24 frames=6
+[49923703] SPR_READY kind=1 glyph=10 width=24 frames=6
+[49923703] SPR_READY kind=1 glyph=11 width=30 frames=6
+[49923718] PAINT_ENTER enabled=1 x=53659 y=104420 height=92
+[49950062] PAINT_ENTER enabled=1 x=53659 y=104420 height=92
+[49950062] LOAD ini=1
+[49950062] SPR_READY kind=0 glyph=0 width=24 frames=6
+[49950062] SPR_READY kind=0 glyph=1 width=24 frames=6
+[49950062] SPR_READY kind=0 glyph=2 width=24 frames=6
+[49950062] SPR_READY kind=0 glyph=3 width=24 frames=6
+[49950062] SPR_READY kind=0 glyph=4 width=24 frames=6
+[49950062] SPR_READY kind=0 glyph=5 width=24 frames=6
+[49950062] SPR_READY kind=0 glyph=6 width=24 frames=6
+[49950062] SPR_READY kind=0 glyph=7 width=24 frames=6
+[49950062] SPR_READY kind=0 glyph=8 width=24 frames=6
+[49950062] SPR_READY kind=0 glyph=9 width=24 frames=6
+[49950062] SPR_READY kind=0 glyph=10 width=24 frames=6
+[49950062] SPR_READY kind=0 glyph=11 width=83 frames=6
+[49950062] SPR_READY kind=1 glyph=0 width=24 frames=6
+[49950062] SPR_READY kind=1 glyph=1 width=24 frames=6
+[49950062] SPR_READY kind=1 glyph=2 width=24 frames=6
+[49950062] SPR_READY kind=1 glyph=3 width=24 frames=6
+[49950062] SPR_READY kind=1 glyph=4 width=24 frames=6
+[49950062] SPR_READY kind=1 glyph=5 width=24 frames=6
+[49950062] SPR_READY kind=1 glyph=6 width=24 frames=6
+[49950062] SPR_READY kind=1 glyph=7 width=24 frames=6
+[49950062] SPR_READY kind=1 glyph=8 width=24 frames=6
+[49950062] SPR_READY kind=1 glyph=9 width=24 frames=6
+[49950062] SPR_READY kind=1 glyph=10 width=24 frames=6
+[49950062] SPR_READY kind=1 glyph=11 width=30 frames=6
+[49950078] PAINT_ENTER enabled=1 x=53659 y=104420 height=92
+[52308703] PAINT_ENTER enabled=1 x=46532 y=102717 height=130
+[52308703] LOAD ini=1
+[52308703] SPR_READY kind=0 glyph=0 width=24 frames=6
+[52308703] SPR_READY kind=0 glyph=1 width=24 frames=6
+[52308703] SPR_READY kind=0 glyph=2 width=24 frames=6
+[52308703] SPR_READY kind=0 glyph=3 width=24 frames=6
+[52308703] SPR_READY kind=0 glyph=4 width=24 frames=6
+[52308703] SPR_READY kind=0 glyph=5 width=24 frames=6
+[52308703] SPR_READY kind=0 glyph=6 width=24 frames=6
+[52308703] SPR_READY kind=0 glyph=7 width=24 frames=6
+[52308703] SPR_READY kind=0 glyph=8 width=24 frames=6
+[52308703] SPR_READY kind=0 glyph=9 width=24 frames=6
+[52308703] SPR_READY kind=0 glyph=10 width=24 frames=6
+[52308703] SPR_READY kind=0 glyph=11 width=83 frames=6
+[52308703] SPR_READY kind=1 glyph=0 width=24 frames=6
+[52308703] SPR_READY kind=1 glyph=1 width=24 frames=6
+[52308703] SPR_READY kind=1 glyph=2 width=24 frames=6
+[52308703] SPR_READY kind=1 glyph=3 width=24 frames=6
+[52308703] SPR_READY kind=1 glyph=4 width=24 frames=6
+[52308703] SPR_READY kind=1 glyph=5 width=24 frames=6
+[52308703] SPR_READY kind=1 glyph=6 width=24 frames=6
+[52308703] SPR_READY kind=1 glyph=7 width=24 frames=6
+[52308703] SPR_READY kind=1 glyph=8 width=24 frames=6
+[52308703] SPR_READY kind=1 glyph=9 width=24 frames=6
+[52308703] SPR_READY kind=1 glyph=10 width=24 frames=6
+[52308703] SPR_READY kind=1 glyph=11 width=30 frames=6
+[52308718] PAINT_ENTER enabled=1 x=46532 y=102717 height=130
+[5677703] PAINT_ENTER enabled=1 x=51873 y=103040 height=92
+[5677703] LOAD ini=1
+[5677703] SPR_READY kind=0 glyph=0 width=24 frames=6
+[5677703] SPR_READY kind=0 glyph=1 width=24 frames=6
+[5677703] SPR_READY kind=0 glyph=2 width=24 frames=6
+[5677703] SPR_READY kind=0 glyph=3 width=24 frames=6
+[5677703] SPR_READY kind=0 glyph=4 width=24 frames=6
+[5677703] SPR_READY kind=0 glyph=5 width=24 frames=6
+[5677703] SPR_READY kind=0 glyph=6 width=24 frames=6
+[5677703] SPR_READY kind=0 glyph=7 width=24 frames=6
+[5677703] SPR_READY kind=0 glyph=8 width=24 frames=6
+[5677703] SPR_READY kind=0 glyph=9 width=24 frames=6
+[5677703] SPR_READY kind=0 glyph=10 width=24 frames=6
+[5677703] SPR_READY kind=0 glyph=11 width=83 frames=6
+[5677703] SPR_READY kind=1 glyph=0 width=24 frames=6
+[5677718] SPR_READY kind=1 glyph=1 width=24 frames=6
+[5677718] SPR_READY kind=1 glyph=2 width=24 frames=6
+[5677718] SPR_READY kind=1 glyph=3 width=24 frames=6
+[5677718] SPR_READY kind=1 glyph=4 width=24 frames=6
+[5677718] SPR_READY kind=1 glyph=5 width=24 frames=6
+[5677718] SPR_READY kind=1 glyph=6 width=24 frames=6
+[5677718] SPR_READY kind=1 glyph=7 width=24 frames=6
+[5677718] SPR_READY kind=1 glyph=8 width=24 frames=6
+[5677718] SPR_READY kind=1 glyph=9 width=24 frames=6
+[5677718] SPR_READY kind=1 glyph=10 width=24 frames=6
+[5677718] SPR_READY kind=1 glyph=11 width=30 frames=6
+[5677734] PAINT_ENTER enabled=1 x=51873 y=103040 height=92
+[6122062] PAINT_ENTER enabled=1 x=51837 y=102852 height=130
+[6122062] LOAD ini=1
+[6122062] SPR_READY kind=0 glyph=0 width=24 frames=6
+[6122062] SPR_READY kind=0 glyph=1 width=24 frames=6
+[6122062] SPR_READY kind=0 glyph=2 width=24 frames=6
+[6122062] SPR_READY kind=0 glyph=3 width=24 frames=6
+[6122062] SPR_READY kind=0 glyph=4 width=24 frames=6
+[6122062] SPR_READY kind=0 glyph=5 width=24 frames=6
+[6122062] SPR_READY kind=0 glyph=6 width=24 frames=6
+[6122062] SPR_READY kind=0 glyph=7 width=24 frames=6
+[6122062] SPR_READY kind=0 glyph=8 width=24 frames=6
+[6122062] SPR_READY kind=0 glyph=9 width=24 frames=6
+[6122062] SPR_READY kind=0 glyph=10 width=24 frames=6
+[6122062] SPR_READY kind=0 glyph=11 width=83 frames=6
+[6122062] SPR_READY kind=1 glyph=0 width=24 frames=6
+[6122062] SPR_READY kind=1 glyph=1 width=24 frames=6
+[6122062] SPR_READY kind=1 glyph=2 width=24 frames=6
+[6122062] SPR_READY kind=1 glyph=3 width=24 frames=6
+[6122062] SPR_READY kind=1 glyph=4 width=24 frames=6
+[6122062] SPR_READY kind=1 glyph=5 width=24 frames=6
+[6122062] SPR_READY kind=1 glyph=6 width=24 frames=6
+[6122062] SPR_READY kind=1 glyph=7 width=24 frames=6
+[6122062] SPR_READY kind=1 glyph=8 width=24 frames=6
+[6122062] SPR_READY kind=1 glyph=9 width=24 frames=6
+[6122062] SPR_READY kind=1 glyph=10 width=24 frames=6
+[6122062] SPR_READY kind=1 glyph=11 width=30 frames=6
+[6122093] PAINT_ENTER enabled=1 x=51837 y=102852 height=130
+[6201687] PAINT_ENTER enabled=1 x=52387 y=103252 height=130
+[6201687] LOAD ini=1
+[6201687] SPR_READY kind=0 glyph=0 width=24 frames=6
+[6201687] SPR_READY kind=0 glyph=1 width=24 frames=6
+[6201687] SPR_READY kind=0 glyph=2 width=24 frames=6
+[6201687] SPR_READY kind=0 glyph=3 width=24 frames=6
+[6201687] SPR_READY kind=0 glyph=4 width=24 frames=6
+[6201687] SPR_READY kind=0 glyph=5 width=24 frames=6
+[6201687] SPR_READY kind=0 glyph=6 width=24 frames=6
+[6201687] SPR_READY kind=0 glyph=7 width=24 frames=6
+[6201687] SPR_READY kind=0 glyph=8 width=24 frames=6
+[6201687] SPR_READY kind=0 glyph=9 width=24 frames=6
+[6201687] SPR_READY kind=0 glyph=10 width=24 frames=6
+[6201687] SPR_READY kind=0 glyph=11 width=83 frames=6
+[6201687] SPR_READY kind=1 glyph=0 width=24 frames=6
+[6201687] SPR_READY kind=1 glyph=1 width=24 frames=6
+[6201687] SPR_READY kind=1 glyph=2 width=24 frames=6
+[6201687] SPR_READY kind=1 glyph=3 width=24 frames=6
+[6201687] SPR_READY kind=1 glyph=4 width=24 frames=6
+[6201687] SPR_READY kind=1 glyph=5 width=24 frames=6
+[6201687] SPR_READY kind=1 glyph=6 width=24 frames=6
+[6201687] SPR_READY kind=1 glyph=7 width=24 frames=6
+[6201687] SPR_READY kind=1 glyph=8 width=24 frames=6
+[6201687] SPR_READY kind=1 glyph=9 width=24 frames=6
+[6201687] SPR_READY kind=1 glyph=10 width=24 frames=6
+[6201687] SPR_READY kind=1 glyph=11 width=30 frames=6
+[6201703] PAINT_ENTER enabled=1 x=52387 y=103252 height=130
+[6245703] PAINT_ENTER enabled=1 x=31322 y=74654 height=130
+[6245703] LOAD ini=1
+[6245703] SPR_READY kind=0 glyph=0 width=24 frames=6
+[6245703] SPR_READY kind=0 glyph=1 width=24 frames=6
+[6245703] SPR_READY kind=0 glyph=2 width=24 frames=6
+[6245703] SPR_READY kind=0 glyph=3 width=24 frames=6
+[6245703] SPR_READY kind=0 glyph=4 width=24 frames=6
+[6245703] SPR_READY kind=0 glyph=5 width=24 frames=6
+[6245703] SPR_READY kind=0 glyph=6 width=24 frames=6
+[6245703] SPR_READY kind=0 glyph=7 width=24 frames=6
+[6245703] SPR_READY kind=0 glyph=8 width=24 frames=6
+[6245703] SPR_READY kind=0 glyph=9 width=24 frames=6
+[6245703] SPR_READY kind=0 glyph=10 width=24 frames=6
+[6245703] SPR_READY kind=0 glyph=11 width=83 frames=6
+[6245703] SPR_READY kind=1 glyph=0 width=24 frames=6
+[6245703] SPR_READY kind=1 glyph=1 width=24 frames=6
+[6245703] SPR_READY kind=1 glyph=2 width=24 frames=6
+[6245703] SPR_READY kind=1 glyph=3 width=24 frames=6
+[6245703] SPR_READY kind=1 glyph=4 width=24 frames=6
+[6245703] SPR_READY kind=1 glyph=5 width=24 frames=6
+[6245703] SPR_READY kind=1 glyph=6 width=24 frames=6
+[6245703] SPR_READY kind=1 glyph=7 width=24 frames=6
+[6245703] SPR_READY kind=1 glyph=8 width=24 frames=6
+[6245703] SPR_READY kind=1 glyph=9 width=24 frames=6
+[6245703] SPR_READY kind=1 glyph=10 width=24 frames=6
+[6245703] SPR_READY kind=1 glyph=11 width=30 frames=6
+[6245734] PAINT_ENTER enabled=1 x=31322 y=74654 height=130
+[6499906] PAINT_ENTER enabled=1 x=50214 y=101846 height=130
+[6499906] LOAD ini=1
+[6499906] SPR_READY kind=0 glyph=0 width=24 frames=6
+[6499921] SPR_READY kind=0 glyph=1 width=24 frames=6
+[6499921] SPR_READY kind=0 glyph=2 width=24 frames=6
+[6499921] SPR_READY kind=0 glyph=3 width=24 frames=6
+[6499921] SPR_READY kind=0 glyph=4 width=24 frames=6
+[6499921] SPR_READY kind=0 glyph=5 width=24 frames=6
+[6499921] SPR_READY kind=0 glyph=6 width=24 frames=6
+[6499921] SPR_READY kind=0 glyph=7 width=24 frames=6
+[6499921] SPR_READY kind=0 glyph=8 width=24 frames=6
+[6499921] SPR_READY kind=0 glyph=9 width=24 frames=6
+[6499921] SPR_READY kind=0 glyph=10 width=24 frames=6
+[6499921] SPR_READY kind=0 glyph=11 width=83 frames=6
+[6499921] SPR_READY kind=1 glyph=0 width=24 frames=6
+[6499921] SPR_READY kind=1 glyph=1 width=24 frames=6
+[6499921] SPR_READY kind=1 glyph=2 width=24 frames=6
+[6499921] SPR_READY kind=1 glyph=3 width=24 frames=6
+[6499921] SPR_READY kind=1 glyph=4 width=24 frames=6
+[6499921] SPR_READY kind=1 glyph=5 width=24 frames=6
+[6499921] SPR_READY kind=1 glyph=6 width=24 frames=6
+[6499921] SPR_READY kind=1 glyph=7 width=24 frames=6
+[6499921] SPR_READY kind=1 glyph=8 width=24 frames=6
+[6499921] SPR_READY kind=1 glyph=9 width=24 frames=6
+[6499921] SPR_READY kind=1 glyph=10 width=24 frames=6
+[6499921] SPR_READY kind=1 glyph=11 width=30 frames=6
+[6499921] PAINT_ENTER enabled=1 x=50214 y=101846 height=130
+[6880562] PAINT_ENTER enabled=1 x=50390 y=101744 height=130
+[6880562] LOAD ini=1
+[6880562] SPR_READY kind=0 glyph=0 width=24 frames=6
+[6880562] SPR_READY kind=0 glyph=1 width=24 frames=6
+[6880562] SPR_READY kind=0 glyph=2 width=24 frames=6
+[6880562] SPR_READY kind=0 glyph=3 width=24 frames=6
+[6880562] SPR_READY kind=0 glyph=4 width=24 frames=6
+[6880562] SPR_READY kind=0 glyph=5 width=24 frames=6
+[6880562] SPR_READY kind=0 glyph=6 width=24 frames=6
+[6880562] SPR_READY kind=0 glyph=7 width=24 frames=6
+[6880562] SPR_READY kind=0 glyph=8 width=24 frames=6
+[6880562] SPR_READY kind=0 glyph=9 width=24 frames=6
+[6880562] SPR_READY kind=0 glyph=10 width=24 frames=6
+[6880562] SPR_READY kind=0 glyph=11 width=83 frames=6
+[6880562] SPR_READY kind=1 glyph=0 width=24 frames=6
+[6880562] SPR_READY kind=1 glyph=1 width=24 frames=6
+[6880562] SPR_READY kind=1 glyph=2 width=24 frames=6
+[6880562] SPR_READY kind=1 glyph=3 width=24 frames=6
+[6880562] SPR_READY kind=1 glyph=4 width=24 frames=6
+[6880562] SPR_READY kind=1 glyph=5 width=24 frames=6
+[6880562] SPR_READY kind=1 glyph=6 width=24 frames=6
+[6880562] SPR_READY kind=1 glyph=7 width=24 frames=6
+[6880562] SPR_READY kind=1 glyph=8 width=24 frames=6
+[6880562] SPR_READY kind=1 glyph=9 width=24 frames=6
+[6880562] SPR_READY kind=1 glyph=10 width=24 frames=6
+[6880562] SPR_READY kind=1 glyph=11 width=30 frames=6
+[6880578] PAINT_ENTER enabled=1 x=50390 y=101744 height=130
+[14379062] PAINT_ENTER enabled=1 x=46757 y=104053 height=130
+[14379062] LOAD ini=1
+[14379062] SPR_READY kind=0 glyph=0 width=24 frames=6
+[14379062] SPR_READY kind=0 glyph=1 width=24 frames=6
+[14379062] SPR_READY kind=0 glyph=2 width=24 frames=6
+[14379062] SPR_READY kind=0 glyph=3 width=24 frames=6
+[14379062] SPR_READY kind=0 glyph=4 width=24 frames=6
+[14379062] SPR_READY kind=0 glyph=5 width=24 frames=6
+[14379062] SPR_READY kind=0 glyph=6 width=24 frames=6
+[14379062] SPR_READY kind=0 glyph=7 width=24 frames=6
+[14379062] SPR_READY kind=0 glyph=8 width=24 frames=6
+[14379062] SPR_READY kind=0 glyph=9 width=24 frames=6
+[14379062] SPR_READY kind=0 glyph=10 width=24 frames=6
+[14379062] SPR_READY kind=0 glyph=11 width=83 frames=6
+[14379062] SPR_READY kind=1 glyph=0 width=24 frames=6
+[14379062] SPR_READY kind=1 glyph=1 width=24 frames=6
+[14379062] SPR_READY kind=1 glyph=2 width=24 frames=6
+[14379062] SPR_READY kind=1 glyph=3 width=24 frames=6
+[14379062] SPR_READY kind=1 glyph=4 width=24 frames=6
+[14379062] SPR_READY kind=1 glyph=5 width=24 frames=6
+[14379062] SPR_READY kind=1 glyph=6 width=24 frames=6
+[14379062] SPR_READY kind=1 glyph=7 width=24 frames=6
+[14379062] SPR_READY kind=1 glyph=8 width=24 frames=6
+[14379062] SPR_READY kind=1 glyph=9 width=24 frames=6
+[14379062] SPR_READY kind=1 glyph=10 width=24 frames=6
+[14379062] SPR_READY kind=1 glyph=11 width=30 frames=6
+[14379078] PAINT_ENTER enabled=1 x=46757 y=104053 height=130
+[15520515] PAINT_ENTER enabled=1 x=52075 y=101488 height=130
+[15520515] LOAD ini=1
+[15520515] SPR_READY kind=0 glyph=0 width=24 frames=6
+[15520515] SPR_READY kind=0 glyph=1 width=24 frames=6
+[15520515] SPR_READY kind=0 glyph=2 width=24 frames=6
+[15520515] SPR_READY kind=0 glyph=3 width=24 frames=6
+[15520515] SPR_READY kind=0 glyph=4 width=24 frames=6
+[15520515] SPR_READY kind=0 glyph=5 width=24 frames=6
+[15520515] SPR_READY kind=0 glyph=6 width=24 frames=6
+[15520515] SPR_READY kind=0 glyph=7 width=24 frames=6
+[15520515] SPR_READY kind=0 glyph=8 width=24 frames=6
+[15520515] SPR_READY kind=0 glyph=9 width=24 frames=6
+[15520515] SPR_READY kind=0 glyph=10 width=24 frames=6
+[15520515] SPR_READY kind=0 glyph=11 width=83 frames=6
+[15520515] SPR_READY kind=1 glyph=0 width=24 frames=6
+[15520515] SPR_READY kind=1 glyph=1 width=24 frames=6
+[15520515] SPR_READY kind=1 glyph=2 width=24 frames=6
+[15520515] SPR_READY kind=1 glyph=3 width=24 frames=6
+[15520515] SPR_READY kind=1 glyph=4 width=24 frames=6
+[15520515] SPR_READY kind=1 glyph=5 width=24 frames=6
+[15520515] SPR_READY kind=1 glyph=6 width=24 frames=6
+[15520515] SPR_READY kind=1 glyph=7 width=24 frames=6
+[15520515] SPR_READY kind=1 glyph=8 width=24 frames=6
+[15520515] SPR_READY kind=1 glyph=9 width=24 frames=6
+[15520515] SPR_READY kind=1 glyph=10 width=24 frames=6
+[15520515] SPR_READY kind=1 glyph=11 width=30 frames=6
+[15520546] PAINT_ENTER enabled=1 x=52075 y=101488 height=130
+[15548593] PAINT_ENTER enabled=1 x=52075 y=101488 height=130
+[15548593] LOAD ini=1
+[15548593] SPR_READY kind=0 glyph=0 width=24 frames=6
+[15548593] SPR_READY kind=0 glyph=1 width=24 frames=6
+[15548593] SPR_READY kind=0 glyph=2 width=24 frames=6
+[15548593] SPR_READY kind=0 glyph=3 width=24 frames=6
+[15548593] SPR_READY kind=0 glyph=4 width=24 frames=6
+[15548593] SPR_READY kind=0 glyph=5 width=24 frames=6
+[15548593] SPR_READY kind=0 glyph=6 width=24 frames=6
+[15548593] SPR_READY kind=0 glyph=7 width=24 frames=6
+[15548593] SPR_READY kind=0 glyph=8 width=24 frames=6
+[15548593] SPR_READY kind=0 glyph=9 width=24 frames=6
+[15548593] SPR_READY kind=0 glyph=10 width=24 frames=6
+[15548593] SPR_READY kind=0 glyph=11 width=83 frames=6
+[15548593] SPR_READY kind=1 glyph=0 width=24 frames=6
+[15548593] SPR_READY kind=1 glyph=1 width=24 frames=6
+[15548593] SPR_READY kind=1 glyph=2 width=24 frames=6
+[15548593] SPR_READY kind=1 glyph=3 width=24 frames=6
+[15548593] SPR_READY kind=1 glyph=4 width=24 frames=6
+[15548593] SPR_READY kind=1 glyph=5 width=24 frames=6
+[15548593] SPR_READY kind=1 glyph=6 width=24 frames=6
+[15548593] SPR_READY kind=1 glyph=7 width=24 frames=6
+[15548593] SPR_READY kind=1 glyph=8 width=24 frames=6
+[15548593] SPR_READY kind=1 glyph=9 width=24 frames=6
+[15548593] SPR_READY kind=1 glyph=10 width=24 frames=6
+[15548593] SPR_READY kind=1 glyph=11 width=30 frames=6
+[15548609] PAINT_ENTER enabled=1 x=52075 y=101488 height=130
+[17481343] PAINT_ENTER enabled=1 x=32078 y=73878 height=130
+[17481343] LOAD ini=1
+[17481343] SPR_READY kind=0 glyph=0 width=24 frames=6
+[17481343] SPR_READY kind=0 glyph=1 width=24 frames=6
+[17481343] SPR_READY kind=0 glyph=2 width=24 frames=6
+[17481343] SPR_READY kind=0 glyph=3 width=24 frames=6
+[17481343] SPR_READY kind=0 glyph=4 width=24 frames=6
+[17481343] SPR_READY kind=0 glyph=5 width=24 frames=6
+[17481343] SPR_READY kind=0 glyph=6 width=24 frames=6
+[17481343] SPR_READY kind=0 glyph=7 width=24 frames=6
+[17481343] SPR_READY kind=0 glyph=8 width=24 frames=6
+[17481343] SPR_READY kind=0 glyph=9 width=24 frames=6
+[17481343] SPR_READY kind=0 glyph=10 width=24 frames=6
+[17481343] SPR_READY kind=0 glyph=11 width=83 frames=6
+[17481343] SPR_READY kind=1 glyph=0 width=24 frames=6
+[17481343] SPR_READY kind=1 glyph=1 width=24 frames=6
+[17481343] SPR_READY kind=1 glyph=2 width=24 frames=6
+[17481343] SPR_READY kind=1 glyph=3 width=24 frames=6
+[17481343] SPR_READY kind=1 glyph=4 width=24 frames=6
+[17481343] SPR_READY kind=1 glyph=5 width=24 frames=6
+[17481343] SPR_READY kind=1 glyph=6 width=24 frames=6
+[17481343] SPR_READY kind=1 glyph=7 width=24 frames=6
+[17481343] SPR_READY kind=1 glyph=8 width=24 frames=6
+[17481343] SPR_READY kind=1 glyph=9 width=24 frames=6
+[17481343] SPR_READY kind=1 glyph=10 width=24 frames=6
+[17481343] SPR_READY kind=1 glyph=11 width=30 frames=6
+[17481359] PAINT_ENTER enabled=1 x=32078 y=73878 height=130
+[17506812] PAINT_ENTER enabled=1 x=31940 y=74038 height=130
+[17506812] LOAD ini=1
+[17506812] SPR_READY kind=0 glyph=0 width=24 frames=6
+[17506812] SPR_READY kind=0 glyph=1 width=24 frames=6
+[17506812] SPR_READY kind=0 glyph=2 width=24 frames=6
+[17506812] SPR_READY kind=0 glyph=3 width=24 frames=6
+[17506812] SPR_READY kind=0 glyph=4 width=24 frames=6
+[17506812] SPR_READY kind=0 glyph=5 width=24 frames=6
+[17506812] SPR_READY kind=0 glyph=6 width=24 frames=6
+[17506812] SPR_READY kind=0 glyph=7 width=24 frames=6
+[17506812] SPR_READY kind=0 glyph=8 width=24 frames=6
+[17506812] SPR_READY kind=0 glyph=9 width=24 frames=6
+[17506812] SPR_READY kind=0 glyph=10 width=24 frames=6
+[17506812] SPR_READY kind=0 glyph=11 width=83 frames=6
+[17506812] SPR_READY kind=1 glyph=0 width=24 frames=6
+[17506812] SPR_READY kind=1 glyph=1 width=24 frames=6
+[17506812] SPR_READY kind=1 glyph=2 width=24 frames=6
+[17506812] SPR_READY kind=1 glyph=3 width=24 frames=6
+[17506812] SPR_READY kind=1 glyph=4 width=24 frames=6
+[17506812] SPR_READY kind=1 glyph=5 width=24 frames=6
+[17506812] SPR_READY kind=1 glyph=6 width=24 frames=6
+[17506812] SPR_READY kind=1 glyph=7 width=24 frames=6
+[17506812] SPR_READY kind=1 glyph=8 width=24 frames=6
+[17506812] SPR_READY kind=1 glyph=9 width=24 frames=6
+[17506812] SPR_READY kind=1 glyph=10 width=24 frames=6
+[17506812] SPR_READY kind=1 glyph=11 width=30 frames=6
+[17506828] PAINT_ENTER enabled=1 x=31940 y=74038 height=130
+[17543218] PAINT_ENTER enabled=1 x=32142 y=74084 height=130
+[17543218] LOAD ini=1
+[17543218] SPR_READY kind=0 glyph=0 width=24 frames=6
+[17543218] SPR_READY kind=0 glyph=1 width=24 frames=6
+[17543218] SPR_READY kind=0 glyph=2 width=24 frames=6
+[17543218] SPR_READY kind=0 glyph=3 width=24 frames=6
+[17543218] SPR_READY kind=0 glyph=4 width=24 frames=6
+[17543218] SPR_READY kind=0 glyph=5 width=24 frames=6
+[17543218] SPR_READY kind=0 glyph=6 width=24 frames=6
+[17543218] SPR_READY kind=0 glyph=7 width=24 frames=6
+[17543218] SPR_READY kind=0 glyph=8 width=24 frames=6
+[17543218] SPR_READY kind=0 glyph=9 width=24 frames=6
+[17543218] SPR_READY kind=0 glyph=10 width=24 frames=6
+[17543218] SPR_READY kind=0 glyph=11 width=83 frames=6
+[17543218] SPR_READY kind=1 glyph=0 width=24 frames=6
+[17543218] SPR_READY kind=1 glyph=1 width=24 frames=6
+[17543218] SPR_READY kind=1 glyph=2 width=24 frames=6
+[17543218] SPR_READY kind=1 glyph=3 width=24 frames=6
+[17543218] SPR_READY kind=1 glyph=4 width=24 frames=6
+[17543218] SPR_READY kind=1 glyph=5 width=24 frames=6
+[17543218] SPR_READY kind=1 glyph=6 width=24 frames=6
+[17543218] SPR_READY kind=1 glyph=7 width=24 frames=6
+[17543218] SPR_READY kind=1 glyph=8 width=24 frames=6
+[17543218] SPR_READY kind=1 glyph=9 width=24 frames=6
+[17543218] SPR_READY kind=1 glyph=10 width=24 frames=6
+[17543218] SPR_READY kind=1 glyph=11 width=30 frames=6
+[17543234] PAINT_ENTER enabled=1 x=32142 y=74084 height=130
+[18796265] PAINT_ENTER enabled=1 x=32003 y=73825 height=130
+[18796265] LOAD ini=1
+[18796265] SPR_READY kind=0 glyph=0 width=24 frames=6
+[18796265] SPR_READY kind=0 glyph=1 width=24 frames=6
+[18796265] SPR_READY kind=0 glyph=2 width=24 frames=6
+[18796265] SPR_READY kind=0 glyph=3 width=24 frames=6
+[18796265] SPR_READY kind=0 glyph=4 width=24 frames=6
+[18796265] SPR_READY kind=0 glyph=5 width=24 frames=6
+[18796265] SPR_READY kind=0 glyph=6 width=24 frames=6
+[18796265] SPR_READY kind=0 glyph=7 width=24 frames=6
+[18796265] SPR_READY kind=0 glyph=8 width=24 frames=6
+[18796265] SPR_READY kind=0 glyph=9 width=24 frames=6
+[18796265] SPR_READY kind=0 glyph=10 width=24 frames=6
+[18796265] SPR_READY kind=0 glyph=11 width=83 frames=6
+[18796265] SPR_READY kind=1 glyph=0 width=24 frames=6
+[18796265] SPR_READY kind=1 glyph=1 width=24 frames=6
+[18796265] SPR_READY kind=1 glyph=2 width=24 frames=6
+[18796265] SPR_READY kind=1 glyph=3 width=24 frames=6
+[18796265] SPR_READY kind=1 glyph=4 width=24 frames=6
+[18796265] SPR_READY kind=1 glyph=5 width=24 frames=6
+[18796265] SPR_READY kind=1 glyph=6 width=24 frames=6
+[18796265] SPR_READY kind=1 glyph=7 width=24 frames=6
+[18796265] SPR_READY kind=1 glyph=8 width=24 frames=6
+[18796265] SPR_READY kind=1 glyph=9 width=24 frames=6
+[18796265] SPR_READY kind=1 glyph=10 width=24 frames=6
+[18796265] SPR_READY kind=1 glyph=11 width=30 frames=6
+[18796281] PAINT_ENTER enabled=1 x=32003 y=73825 height=130
+[19726984] PAINT_ENTER enabled=1 x=32179 y=74221 height=130
+[19726984] LOAD ini=1
+[19726984] SPR_READY kind=0 glyph=0 width=24 frames=6
+[19726984] SPR_READY kind=0 glyph=1 width=24 frames=6
+[19726984] SPR_READY kind=0 glyph=2 width=24 frames=6
+[19726984] SPR_READY kind=0 glyph=3 width=24 frames=6
+[19726984] SPR_READY kind=0 glyph=4 width=24 frames=6
+[19726984] SPR_READY kind=0 glyph=5 width=24 frames=6
+[19726984] SPR_READY kind=0 glyph=6 width=24 frames=6
+[19726984] SPR_READY kind=0 glyph=7 width=24 frames=6
+[19726984] SPR_READY kind=0 glyph=8 width=24 frames=6
+[19726984] SPR_READY kind=0 glyph=9 width=24 frames=6
+[19726984] SPR_READY kind=0 glyph=10 width=24 frames=6
+[19726984] SPR_READY kind=0 glyph=11 width=83 frames=6
+[19726984] SPR_READY kind=1 glyph=0 width=24 frames=6
+[19726984] SPR_READY kind=1 glyph=1 width=24 frames=6
+[19726984] SPR_READY kind=1 glyph=2 width=24 frames=6
+[19726984] SPR_READY kind=1 glyph=3 width=24 frames=6
+[19726984] SPR_READY kind=1 glyph=4 width=24 frames=6
+[19726984] SPR_READY kind=1 glyph=5 width=24 frames=6
+[19726984] SPR_READY kind=1 glyph=6 width=24 frames=6
+[19726984] SPR_READY kind=1 glyph=7 width=24 frames=6
+[19726984] SPR_READY kind=1 glyph=8 width=24 frames=6
+[19726984] SPR_READY kind=1 glyph=9 width=24 frames=6
+[19726984] SPR_READY kind=1 glyph=10 width=24 frames=6
+[19726984] SPR_READY kind=1 glyph=11 width=30 frames=6
+[19727000] PAINT_ENTER enabled=1 x=32179 y=74221 height=130
+[20089437] PAINT_ENTER enabled=1 x=32280 y=74044 height=130
+[20089437] LOAD ini=1
+[20089437] SPR_READY kind=0 glyph=0 width=24 frames=6
+[20089437] SPR_READY kind=0 glyph=1 width=24 frames=6
+[20089437] SPR_READY kind=0 glyph=2 width=24 frames=6
+[20089437] SPR_READY kind=0 glyph=3 width=24 frames=6
+[20089437] SPR_READY kind=0 glyph=4 width=24 frames=6
+[20089437] SPR_READY kind=0 glyph=5 width=24 frames=6
+[20089437] SPR_READY kind=0 glyph=6 width=24 frames=6
+[20089437] SPR_READY kind=0 glyph=7 width=24 frames=6
+[20089437] SPR_READY kind=0 glyph=8 width=24 frames=6
+[20089437] SPR_READY kind=0 glyph=9 width=24 frames=6
+[20089437] SPR_READY kind=0 glyph=10 width=24 frames=6
+[20089437] SPR_READY kind=0 glyph=11 width=83 frames=6
+[20089437] SPR_READY kind=1 glyph=0 width=24 frames=6
+[20089437] SPR_READY kind=1 glyph=1 width=24 frames=6
+[20089437] SPR_READY kind=1 glyph=2 width=24 frames=6
+[20089437] SPR_READY kind=1 glyph=3 width=24 frames=6
+[20089437] SPR_READY kind=1 glyph=4 width=24 frames=6
+[20089437] SPR_READY kind=1 glyph=5 width=24 frames=6
+[20089437] SPR_READY kind=1 glyph=6 width=24 frames=6
+[20089437] SPR_READY kind=1 glyph=7 width=24 frames=6
+[20089437] SPR_READY kind=1 glyph=8 width=24 frames=6
+[20089437] SPR_READY kind=1 glyph=9 width=24 frames=6
+[20089437] SPR_READY kind=1 glyph=10 width=24 frames=6
+[20089437] SPR_READY kind=1 glyph=11 width=30 frames=6
+[20089453] PAINT_ENTER enabled=1 x=32280 y=74044 height=130
+[54118937] PAINT_ENTER enabled=1 x=49565 y=104772 height=130
+[54118937] LOAD ini=1
+[54118937] SPR_READY kind=0 glyph=0 width=24 frames=6
+[54118937] SPR_READY kind=0 glyph=1 width=24 frames=6
+[54118937] SPR_READY kind=0 glyph=2 width=24 frames=6
+[54118937] SPR_READY kind=0 glyph=3 width=24 frames=6
+[54118937] SPR_READY kind=0 glyph=4 width=24 frames=6
+[54118937] SPR_READY kind=0 glyph=5 width=24 frames=6
+[54118937] SPR_READY kind=0 glyph=6 width=24 frames=6
+[54118937] SPR_READY kind=0 glyph=7 width=24 frames=6
+[54118937] SPR_READY kind=0 glyph=8 width=24 frames=6
+[54118937] SPR_READY kind=0 glyph=9 width=24 frames=6
+[54118937] SPR_READY kind=0 glyph=10 width=24 frames=6
+[54118937] SPR_READY kind=0 glyph=11 width=83 frames=6
+[54118937] SPR_READY kind=1 glyph=0 width=24 frames=6
+[54118937] SPR_READY kind=1 glyph=1 width=24 frames=6
+[54118937] SPR_READY kind=1 glyph=2 width=24 frames=6
+[54118937] SPR_READY kind=1 glyph=3 width=24 frames=6
+[54118937] SPR_READY kind=1 glyph=4 width=24 frames=6
+[54118937] SPR_READY kind=1 glyph=5 width=24 frames=6
+[54118937] SPR_READY kind=1 glyph=6 width=24 frames=6
+[54118937] SPR_READY kind=1 glyph=7 width=24 frames=6
+[54118937] SPR_READY kind=1 glyph=8 width=24 frames=6
+[54118937] SPR_READY kind=1 glyph=9 width=24 frames=6
+[54118937] SPR_READY kind=1 glyph=10 width=24 frames=6
+[54118937] SPR_READY kind=1 glyph=11 width=30 frames=6
+[54118968] PAINT_ENTER enabled=1 x=49565 y=104772 height=130
+[54812765] PAINT_ENTER enabled=1 x=51193 y=102067 height=130
+[54812765] LOAD ini=1
+[54812765] SPR_READY kind=0 glyph=0 width=24 frames=6
+[54812765] SPR_READY kind=0 glyph=1 width=24 frames=6
+[54812765] SPR_READY kind=0 glyph=2 width=24 frames=6
+[54812765] SPR_READY kind=0 glyph=3 width=24 frames=6
+[54812765] SPR_READY kind=0 glyph=4 width=24 frames=6
+[54812765] SPR_READY kind=0 glyph=5 width=24 frames=6
+[54812765] SPR_READY kind=0 glyph=6 width=24 frames=6
+[54812765] SPR_READY kind=0 glyph=7 width=24 frames=6
+[54812765] SPR_READY kind=0 glyph=8 width=24 frames=6
+[54812765] SPR_READY kind=0 glyph=9 width=24 frames=6
+[54812765] SPR_READY kind=0 glyph=10 width=24 frames=6
+[54812765] SPR_READY kind=0 glyph=11 width=83 frames=6
+[54812765] SPR_READY kind=1 glyph=0 width=24 frames=6
+[54812765] SPR_READY kind=1 glyph=1 width=24 frames=6
+[54812765] SPR_READY kind=1 glyph=2 width=24 frames=6
+[54812765] SPR_READY kind=1 glyph=3 width=24 frames=6
+[54812765] SPR_READY kind=1 glyph=4 width=24 frames=6
+[54812765] SPR_READY kind=1 glyph=5 width=24 frames=6
+[54812765] SPR_READY kind=1 glyph=6 width=24 frames=6
+[54812765] SPR_READY kind=1 glyph=7 width=24 frames=6
+[54812765] SPR_READY kind=1 glyph=8 width=24 frames=6
+[54812765] SPR_READY kind=1 glyph=9 width=24 frames=6
+[54812765] SPR_READY kind=1 glyph=10 width=24 frames=6
+[54812765] SPR_READY kind=1 glyph=11 width=30 frames=6
+[54812781] PAINT_ENTER enabled=1 x=51193 y=102067 height=130
+[104855281] PAINT_ENTER enabled=1 x=51325 y=101184 height=130
+[104855281] LOAD ini=1
+[104855281] SPR_READY kind=0 glyph=0 width=24 frames=6
+[104855281] SPR_READY kind=0 glyph=1 width=24 frames=6
+[104855296] SPR_READY kind=0 glyph=2 width=24 frames=6
+[104855296] SPR_READY kind=0 glyph=3 width=24 frames=6
+[104855296] SPR_READY kind=0 glyph=4 width=24 frames=6
+[104855296] SPR_READY kind=0 glyph=5 width=24 frames=6
+[104855296] SPR_READY kind=0 glyph=6 width=24 frames=6
+[104855296] SPR_READY kind=0 glyph=7 width=24 frames=6
+[104855296] SPR_READY kind=0 glyph=8 width=24 frames=6
+[104855296] SPR_READY kind=0 glyph=9 width=24 frames=6
+[104855296] SPR_READY kind=0 glyph=10 width=24 frames=6
+[104855296] SPR_READY kind=0 glyph=11 width=83 frames=6
+[104855296] SPR_READY kind=1 glyph=0 width=24 frames=6
+[104855296] SPR_READY kind=1 glyph=1 width=24 frames=6
+[104855296] SPR_READY kind=1 glyph=2 width=24 frames=6
+[104855296] SPR_READY kind=1 glyph=3 width=24 frames=6
+[104855296] SPR_READY kind=1 glyph=4 width=24 frames=6
+[104855296] SPR_READY kind=1 glyph=5 width=24 frames=6
+[104855296] SPR_READY kind=1 glyph=6 width=24 frames=6
+[104855296] SPR_READY kind=1 glyph=7 width=24 frames=6
+[104855296] SPR_READY kind=1 glyph=8 width=24 frames=6
+[104855296] SPR_READY kind=1 glyph=9 width=24 frames=6
+[104855296] SPR_READY kind=1 glyph=10 width=24 frames=6
+[104855296] SPR_READY kind=1 glyph=11 width=30 frames=6
+[104855312] PAINT_ENTER enabled=1 x=51325 y=101184 height=130
+[104995078] PAINT_ENTER enabled=1 x=31712 y=73952 height=130
+[104995078] LOAD ini=1
+[104995078] SPR_READY kind=0 glyph=0 width=24 frames=6
+[104995078] SPR_READY kind=0 glyph=1 width=24 frames=6
+[104995078] SPR_READY kind=0 glyph=2 width=24 frames=6
+[104995078] SPR_READY kind=0 glyph=3 width=24 frames=6
+[104995078] SPR_READY kind=0 glyph=4 width=24 frames=6
+[104995078] SPR_READY kind=0 glyph=5 width=24 frames=6
+[104995078] SPR_READY kind=0 glyph=6 width=24 frames=6
+[104995078] SPR_READY kind=0 glyph=7 width=24 frames=6
+[104995078] SPR_READY kind=0 glyph=8 width=24 frames=6
+[104995078] SPR_READY kind=0 glyph=9 width=24 frames=6
+[104995078] SPR_READY kind=0 glyph=10 width=24 frames=6
+[104995078] SPR_READY kind=0 glyph=11 width=83 frames=6
+[104995078] SPR_READY kind=1 glyph=0 width=24 frames=6
+[104995078] SPR_READY kind=1 glyph=1 width=24 frames=6
+[104995078] SPR_READY kind=1 glyph=2 width=24 frames=6
+[104995078] SPR_READY kind=1 glyph=3 width=24 frames=6
+[104995078] SPR_READY kind=1 glyph=4 width=24 frames=6
+[104995078] SPR_READY kind=1 glyph=5 width=24 frames=6
+[104995078] SPR_READY kind=1 glyph=6 width=24 frames=6
+[104995078] SPR_READY kind=1 glyph=7 width=24 frames=6
+[104995078] SPR_READY kind=1 glyph=8 width=24 frames=6
+[104995078] SPR_READY kind=1 glyph=9 width=24 frames=6
+[104995078] SPR_READY kind=1 glyph=10 width=24 frames=6
+[104995078] SPR_READY kind=1 glyph=11 width=30 frames=6
+[104995093] PAINT_ENTER enabled=1 x=31712 y=73952 height=130
+[147503468] PAINT_ENTER enabled=1 x=32060 y=73850 height=130
+[147503468] LOAD ini=1
+[147503468] SPR_READY kind=0 glyph=0 width=24 frames=6
+[147503468] SPR_READY kind=0 glyph=1 width=24 frames=6
+[147503468] SPR_READY kind=0 glyph=2 width=24 frames=6
+[147503468] SPR_READY kind=0 glyph=3 width=24 frames=6
+[147503468] SPR_READY kind=0 glyph=4 width=24 frames=6
+[147503468] SPR_READY kind=0 glyph=5 width=24 frames=6
+[147503468] SPR_READY kind=0 glyph=6 width=24 frames=6
+[147503468] SPR_READY kind=0 glyph=7 width=24 frames=6
+[147503468] SPR_READY kind=0 glyph=8 width=24 frames=6
+[147503468] SPR_READY kind=0 glyph=9 width=24 frames=6
+[147503468] SPR_READY kind=0 glyph=10 width=24 frames=6
+[147503468] SPR_READY kind=0 glyph=11 width=83 frames=6
+[147503468] SPR_READY kind=1 glyph=0 width=24 frames=6
+[147503468] SPR_READY kind=1 glyph=1 width=24 frames=6
+[147503468] SPR_READY kind=1 glyph=2 width=24 frames=6
+[147503468] SPR_READY kind=1 glyph=3 width=24 frames=6
+[147503468] SPR_READY kind=1 glyph=4 width=24 frames=6
+[147503468] SPR_READY kind=1 glyph=5 width=24 frames=6
+[147503468] SPR_READY kind=1 glyph=6 width=24 frames=6
+[147503468] SPR_READY kind=1 glyph=7 width=24 frames=6
+[147503468] SPR_READY kind=1 glyph=8 width=24 frames=6
+[147503468] SPR_READY kind=1 glyph=9 width=24 frames=6
+[147503484] SPR_READY kind=1 glyph=10 width=24 frames=6
+[147503484] SPR_READY kind=1 glyph=11 width=30 frames=6
+[147503500] PAINT_ENTER enabled=1 x=32060 y=73850 height=130
+[193864109] PAINT_ENTER enabled=1 x=31922 y=73612 height=130
+[193864109] LOAD ini=1
+[193864109] SPR_READY kind=0 glyph=0 width=24 frames=6
+[193864109] SPR_READY kind=0 glyph=1 width=24 frames=6
+[193864109] SPR_READY kind=0 glyph=2 width=24 frames=6
+[193864109] SPR_READY kind=0 glyph=3 width=24 frames=6
+[193864109] SPR_READY kind=0 glyph=4 width=24 frames=6
+[193864109] SPR_READY kind=0 glyph=5 width=24 frames=6
+[193864109] SPR_READY kind=0 glyph=6 width=24 frames=6
+[193864109] SPR_READY kind=0 glyph=7 width=24 frames=6
+[193864109] SPR_READY kind=0 glyph=8 width=24 frames=6
+[193864125] SPR_READY kind=0 glyph=9 width=24 frames=6
+[193864125] SPR_READY kind=0 glyph=10 width=24 frames=6
+[193864125] SPR_READY kind=0 glyph=11 width=83 frames=6
+[193864125] SPR_READY kind=1 glyph=0 width=24 frames=6
+[193864125] SPR_READY kind=1 glyph=1 width=24 frames=6
+[193864125] SPR_READY kind=1 glyph=2 width=24 frames=6
+[193864125] SPR_READY kind=1 glyph=3 width=24 frames=6
+[193864125] SPR_READY kind=1 glyph=4 width=24 frames=6
+[193864125] SPR_READY kind=1 glyph=5 width=24 frames=6
+[193864125] SPR_READY kind=1 glyph=6 width=24 frames=6
+[193864125] SPR_READY kind=1 glyph=7 width=24 frames=6
+[193864125] SPR_READY kind=1 glyph=8 width=24 frames=6
+[193864125] SPR_READY kind=1 glyph=9 width=24 frames=6
+[193864125] SPR_READY kind=1 glyph=10 width=24 frames=6
+[193864125] SPR_READY kind=1 glyph=11 width=30 frames=6
+[193864140] PAINT_ENTER enabled=1 x=31922 y=73612 height=130
+[195024531] PAINT_ENTER enabled=1 x=53164 y=104126 height=92
+[195024531] LOAD ini=1
+[195024531] SPR_READY kind=0 glyph=0 width=24 frames=6
+[195024531] SPR_READY kind=0 glyph=1 width=24 frames=6
+[195024531] SPR_READY kind=0 glyph=2 width=24 frames=6
+[195024531] SPR_READY kind=0 glyph=3 width=24 frames=6
+[195024531] SPR_READY kind=0 glyph=4 width=24 frames=6
+[195024531] SPR_READY kind=0 glyph=5 width=24 frames=6
+[195024531] SPR_READY kind=0 glyph=6 width=24 frames=6
+[195024531] SPR_READY kind=0 glyph=7 width=24 frames=6
+[195024531] SPR_READY kind=0 glyph=8 width=24 frames=6
+[195024531] SPR_READY kind=0 glyph=9 width=24 frames=6
+[195024531] SPR_READY kind=0 glyph=10 width=24 frames=6
+[195024531] SPR_READY kind=0 glyph=11 width=83 frames=6
+[195024531] SPR_READY kind=1 glyph=0 width=24 frames=6
+[195024531] SPR_READY kind=1 glyph=1 width=24 frames=6
+[195024531] SPR_READY kind=1 glyph=2 width=24 frames=6
+[195024531] SPR_READY kind=1 glyph=3 width=24 frames=6
+[195024531] SPR_READY kind=1 glyph=4 width=24 frames=6
+[195024531] SPR_READY kind=1 glyph=5 width=24 frames=6
+[195024531] SPR_READY kind=1 glyph=6 width=24 frames=6
+[195024531] SPR_READY kind=1 glyph=7 width=24 frames=6
+[195024531] SPR_READY kind=1 glyph=8 width=24 frames=6
+[195024531] SPR_READY kind=1 glyph=9 width=24 frames=6
+[195024531] SPR_READY kind=1 glyph=10 width=24 frames=6
+[195024531] SPR_READY kind=1 glyph=11 width=30 frames=6
+[195024546] PAINT_ENTER enabled=1 x=53164 y=104126 height=92
+[26964250] PAINT_ENTER enabled=1 x=46190 y=102965 height=130
+[26964265] LOAD ini=1
+[26964265] SPR_READY kind=0 glyph=0 width=24 frames=6
+[26964265] SPR_READY kind=0 glyph=1 width=24 frames=6
+[26964265] SPR_READY kind=0 glyph=2 width=24 frames=6
+[26964265] SPR_READY kind=0 glyph=3 width=24 frames=6
+[26964265] SPR_READY kind=0 glyph=4 width=24 frames=6
+[26964265] SPR_READY kind=0 glyph=5 width=24 frames=6
+[26964265] SPR_READY kind=0 glyph=6 width=24 frames=6
+[26964265] SPR_READY kind=0 glyph=7 width=24 frames=6
+[26964265] SPR_READY kind=0 glyph=8 width=24 frames=6
+[26964265] SPR_READY kind=0 glyph=9 width=24 frames=6
+[26964265] SPR_READY kind=0 glyph=10 width=24 frames=6
+[26964265] SPR_READY kind=0 glyph=11 width=83 frames=6
+[26964265] SPR_READY kind=1 glyph=0 width=24 frames=6
+[26964265] SPR_READY kind=1 glyph=1 width=24 frames=6
+[26964265] SPR_READY kind=1 glyph=2 width=24 frames=6
+[26964265] SPR_READY kind=1 glyph=3 width=24 frames=6
+[26964265] SPR_READY kind=1 glyph=4 width=24 frames=6
+[26964265] SPR_READY kind=1 glyph=5 width=24 frames=6
+[26964265] SPR_READY kind=1 glyph=6 width=24 frames=6
+[26964265] SPR_READY kind=1 glyph=7 width=24 frames=6
+[26964265] SPR_READY kind=1 glyph=8 width=24 frames=6
+[26964265] SPR_READY kind=1 glyph=9 width=24 frames=6
+[26964265] SPR_READY kind=1 glyph=10 width=24 frames=6
+[26964265] SPR_READY kind=1 glyph=11 width=30 frames=6
+[26964296] PAINT_ENTER enabled=1 x=46190 y=102965 height=130
+[34932609] PAINT_ENTER enabled=1 x=53156 y=104208 height=130
+[34932609] LOAD ini=1
+[34932609] SPR_READY kind=0 glyph=0 width=24 frames=6
+[34932609] SPR_READY kind=0 glyph=1 width=24 frames=6
+[34932609] SPR_READY kind=0 glyph=2 width=24 frames=6
+[34932625] SPR_READY kind=0 glyph=3 width=24 frames=6
+[34932625] SPR_READY kind=0 glyph=4 width=24 frames=6
+[34932625] SPR_READY kind=0 glyph=5 width=24 frames=6
+[34932625] SPR_READY kind=0 glyph=6 width=24 frames=6
+[34932625] SPR_READY kind=0 glyph=7 width=24 frames=6
+[34932625] SPR_READY kind=0 glyph=8 width=24 frames=6
+[34932625] SPR_READY kind=0 glyph=9 width=24 frames=6
+[34932625] SPR_READY kind=0 glyph=10 width=24 frames=6
+[34932625] SPR_READY kind=0 glyph=11 width=83 frames=6
+[34932625] SPR_READY kind=1 glyph=0 width=24 frames=6
+[34932625] SPR_READY kind=1 glyph=1 width=24 frames=6
+[34932625] SPR_READY kind=1 glyph=2 width=24 frames=6
+[34932625] SPR_READY kind=1 glyph=3 width=24 frames=6
+[34932625] SPR_READY kind=1 glyph=4 width=24 frames=6
+[34932625] SPR_READY kind=1 glyph=5 width=24 frames=6
+[34932625] SPR_READY kind=1 glyph=6 width=24 frames=6
+[34932625] SPR_READY kind=1 glyph=7 width=24 frames=6
+[34932625] SPR_READY kind=1 glyph=8 width=24 frames=6
+[34932625] SPR_READY kind=1 glyph=9 width=24 frames=6
+[34932625] SPR_READY kind=1 glyph=10 width=24 frames=6
+[34932625] SPR_READY kind=1 glyph=11 width=30 frames=6
+[34932640] PAINT_ENTER enabled=1 x=53156 y=104208 height=130
+[37691296] PAINT_ENTER enabled=1 x=53505 y=104522 height=130
+[37691296] LOAD ini=1
+[37691296] SPR_READY kind=0 glyph=0 width=24 frames=6
+[37691296] SPR_READY kind=0 glyph=1 width=24 frames=6
+[37691312] SPR_READY kind=0 glyph=2 width=24 frames=6
+[37691312] SPR_READY kind=0 glyph=3 width=24 frames=6
+[37691312] SPR_READY kind=0 glyph=4 width=24 frames=6
+[37691312] SPR_READY kind=0 glyph=5 width=24 frames=6
+[37691312] SPR_READY kind=0 glyph=6 width=24 frames=6
+[37691312] SPR_READY kind=0 glyph=7 width=24 frames=6
+[37691312] SPR_READY kind=0 glyph=8 width=24 frames=6
+[37691312] SPR_READY kind=0 glyph=9 width=24 frames=6
+[37691312] SPR_READY kind=0 glyph=10 width=24 frames=6
+[37691312] SPR_READY kind=0 glyph=11 width=83 frames=6
+[37691312] SPR_READY kind=1 glyph=0 width=24 frames=6
+[37691312] SPR_READY kind=1 glyph=1 width=24 frames=6
+[37691312] SPR_READY kind=1 glyph=2 width=24 frames=6
+[37691312] SPR_READY kind=1 glyph=3 width=24 frames=6
+[37691312] SPR_READY kind=1 glyph=4 width=24 frames=6
+[37691312] SPR_READY kind=1 glyph=5 width=24 frames=6
+[37691312] SPR_READY kind=1 glyph=6 width=24 frames=6
+[37691312] SPR_READY kind=1 glyph=7 width=24 frames=6
+[37691312] SPR_READY kind=1 glyph=8 width=24 frames=6
+[37691312] SPR_READY kind=1 glyph=9 width=24 frames=6
+[37691312] SPR_READY kind=1 glyph=10 width=24 frames=6
+[37691312] SPR_READY kind=1 glyph=11 width=30 frames=6
+[37691343] PAINT_ENTER enabled=1 x=53505 y=104522 height=130
+[92680359] PAINT_ENTER enabled=1 x=51961 y=102010 height=84
+[92680359] LOAD ini=1
+[92680359] SPR_READY kind=0 glyph=0 width=24 frames=6
+[92680375] SPR_READY kind=0 glyph=1 width=24 frames=6
+[92680375] SPR_READY kind=0 glyph=2 width=24 frames=6
+[92680375] SPR_READY kind=0 glyph=3 width=24 frames=6
+[92680375] SPR_READY kind=0 glyph=4 width=24 frames=6
+[92680375] SPR_READY kind=0 glyph=5 width=24 frames=6
+[92680375] SPR_READY kind=0 glyph=6 width=24 frames=6
+[92680375] SPR_READY kind=0 glyph=7 width=24 frames=6
+[92680375] SPR_READY kind=0 glyph=8 width=24 frames=6
+[92680375] SPR_READY kind=0 glyph=9 width=24 frames=6
+[92680375] SPR_READY kind=0 glyph=10 width=24 frames=6
+[92680375] SPR_READY kind=0 glyph=11 width=83 frames=6
+[92680375] SPR_READY kind=1 glyph=0 width=24 frames=6
+[92680375] SPR_READY kind=1 glyph=1 width=24 frames=6
+[92680375] SPR_READY kind=1 glyph=2 width=24 frames=6
+[92680375] SPR_READY kind=1 glyph=3 width=24 frames=6
+[92680375] SPR_READY kind=1 glyph=4 width=24 frames=6
+[92680375] SPR_READY kind=1 glyph=5 width=24 frames=6
+[92680375] SPR_READY kind=1 glyph=6 width=24 frames=6
+[92680375] SPR_READY kind=1 glyph=7 width=24 frames=6
+[92680375] SPR_READY kind=1 glyph=8 width=24 frames=6
+[92680375] SPR_READY kind=1 glyph=9 width=24 frames=6
+[92680375] SPR_READY kind=1 glyph=10 width=24 frames=6
+[92680390] SPR_READY kind=1 glyph=11 width=30 frames=6
+[92680390] PAINT_ENTER enabled=1 x=51957 y=102005 height=84
+[45136296] PAINT_ENTER enabled=1 x=50276 y=103356 height=130
+[45136296] LOAD ini=1
+[45136296] SPR_READY kind=0 glyph=0 width=24 frames=6
+[45136296] SPR_READY kind=0 glyph=1 width=24 frames=6
+[45136296] SPR_READY kind=0 glyph=2 width=24 frames=6
+[45136296] SPR_READY kind=0 glyph=3 width=24 frames=6
+[45136296] SPR_READY kind=0 glyph=4 width=24 frames=6
+[45136296] SPR_READY kind=0 glyph=5 width=24 frames=6
+[45136296] SPR_READY kind=0 glyph=6 width=24 frames=6
+[45136296] SPR_READY kind=0 glyph=7 width=24 frames=6
+[45136312] SPR_READY kind=0 glyph=8 width=24 frames=6
+[45136312] SPR_READY kind=0 glyph=9 width=24 frames=6
+[45136312] SPR_READY kind=0 glyph=10 width=24 frames=6
+[45136312] SPR_READY kind=0 glyph=11 width=83 frames=6
+[45136312] SPR_READY kind=1 glyph=0 width=24 frames=6
+[45136312] SPR_READY kind=1 glyph=1 width=24 frames=6
+[45136312] SPR_READY kind=1 glyph=2 width=24 frames=6
+[45136312] SPR_READY kind=1 glyph=3 width=24 frames=6
+[45136312] SPR_READY kind=1 glyph=4 width=24 frames=6
+[45136312] SPR_READY kind=1 glyph=5 width=24 frames=6
+[45136312] SPR_READY kind=1 glyph=6 width=24 frames=6
+[45136312] SPR_READY kind=1 glyph=7 width=24 frames=6
+[45136312] SPR_READY kind=1 glyph=8 width=24 frames=6
+[45136312] SPR_READY kind=1 glyph=9 width=24 frames=6
+[45136328] SPR_READY kind=1 glyph=10 width=24 frames=6
+[45136328] SPR_READY kind=1 glyph=11 width=30 frames=6
+[45136375] PAINT_ENTER enabled=1 x=50276 y=103356 height=130
